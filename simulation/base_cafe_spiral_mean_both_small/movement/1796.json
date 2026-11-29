@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively ordered to start work immediately under threat of termination @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. The coffee machines are warmed up and ready for the rush. I've organized the syrup bottles and the grinder is prepped. Maeve will be at the station shortly to help with the orders. Is there anything specific you need me to prioritize today?"
+        ],
+        [
+          "Bernard Lowe",
+          "Good morning, Dolores. You'd better be right about that. I don't want to have to deal with any delays or mistakes today. Make sure Maeve is actually doing her job and not wasting time. I'll be checking the payment transactions myself, so don't think you can slack off. Get back to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'll keep an eye on Maeve and make sure everything runs smoothly. I'll start with the espresso shots for the first few customers. Thank you for the reminder, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there nodding, Dolores. Get behind the counter and start taking orders. I want that line moving before the first customer even gets to the door. And if I see you wasting time, you're out. Now move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'll get behind the counter immediately. I'll start taking orders right away and make sure the line moves quickly. Thank you for your guidance, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't just talk, work. I want to see that line moving before I even step behind the counter. And if I catch you slacking, you'll be the first one fired. Now get to it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm ready. I'll start taking orders immediately and keep the line moving. I'll make sure everything is perfect for you. Thank you."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't just stand there. I want to see the first order processed before I even take a breath. If that line doesn't move in the next minute, you're done. Now get to it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm ready. I'll start taking orders immediately and keep the line moving. I'll make sure everything is perfect for you. Thank you."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now I want to see you actually doing it, not just saying you will. I'm going to be watching every move you make. If I see a single second wasted, you're gone. Start taking that first order."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'm starting the first order now. I'll make sure it's perfect and ready for you immediately. Thank you."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now actually start taking the order. I want to see you process it without hesitation. Don't waste my time with any more talk. Get to it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm starting the first order now. I'll make sure it's perfect and ready for you immediately. Thank you."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now actually process the order. I want to see the payment and the coffee ready in thirty seconds. Don't make me wait. If you're even a second late, you're fired. Start."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm starting the order now. I'll make sure the payment is processed and the coffee is ready in exactly thirty seconds. I won't waste your time. Thank you."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now watch your hands. I want to see that payment processed and the coffee dispensed without a single second of delay. If you're even a fraction of a second late, you're out. Don't make me repeat myself. Start."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively ordered to start work immediately under threat of termination @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. The coffee machines are warmed up and ready for the rush. I've organized the syrup bottles and the grinder is prepped. Maeve will be at the station shortly to help with the orders. Is there anything specific you need me to prioritize today?"
+        ],
+        [
+          "Bernard Lowe",
+          "Good morning, Dolores. You'd better be right about that. I don't want to have to deal with any delays or mistakes today. Make sure Maeve is actually doing her job and not wasting time. I'll be checking the payment transactions myself, so don't think you can slack off. Get back to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'll keep an eye on Maeve and make sure everything runs smoothly. I'll start with the espresso shots for the first few customers. Thank you for the reminder, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there nodding, Dolores. Get behind the counter and start taking orders. I want that line moving before the first customer even gets to the door. And if I see you wasting time, you're out. Now move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'll get behind the counter immediately. I'll start taking orders right away and make sure the line moves quickly. Thank you for your guidance, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't just talk, work. I want to see that line moving before I even step behind the counter. And if I catch you slacking, you'll be the first one fired. Now get to it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm ready. I'll start taking orders immediately and keep the line moving. I'll make sure everything is perfect for you. Thank you."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't just stand there. I want to see the first order processed before I even take a breath. If that line doesn't move in the next minute, you're done. Now get to it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm ready. I'll start taking orders immediately and keep the line moving. I'll make sure everything is perfect for you. Thank you."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now I want to see you actually doing it, not just saying you will. I'm going to be watching every move you make. If I see a single second wasted, you're gone. Start taking that first order."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'm starting the first order now. I'll make sure it's perfect and ready for you immediately. Thank you."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now actually start taking the order. I want to see you process it without hesitation. Don't waste my time with any more talk. Get to it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm starting the first order now. I'll make sure it's perfect and ready for you immediately. Thank you."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now actually process the order. I want to see the payment and the coffee ready in thirty seconds. Don't make me wait. If you're even a second late, you're fired. Start."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm starting the order now. I'll make sure the payment is processed and the coffee is ready in exactly thirty seconds. I won't waste your time. Thank you."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now watch your hands. I want to see that payment processed and the coffee dispensed without a single second of delay. If you're even a fraction of a second late, you're out. Don't make me repeat myself. Start."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "🍳",
+      "description": "working at Hobbs Cafe (handling a busy lunch rush) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:58:20"
+  }
+}

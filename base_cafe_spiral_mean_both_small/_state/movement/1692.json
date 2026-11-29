@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        21
+      ],
+      "pronunciato": "🍳",
+      "description": "managing operations at Hobbs Cafe (handling customer complaints) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating tasks to prepare for Bernard's arrival by organizing syrup bottles and warming up the espresso grinder @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "You okay? Bernard's already in the back, so we need to get the espresso machine ready before he comes around. I'll grab the syrup bottles while you check the grinder."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm okay, Maeve. Just a little nervous about Bernard. I'll check the grinder now and make sure it's warmed up. You take care of the syrup, and I'll start the machine ten minutes before he gets here. That way we're both ready."
+        ],
+        [
+          "Maeve Millay",
+          "Good, that's the plan. I'll make sure the syrup bottles are all full and organized before he walks through. It helps to have everything in its place when the pressure is on. I'll meet you at the station in a few minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll meet you there in a few minutes. I just need to make sure the grinder is fully warmed up before Bernard arrives. It's important to get that right."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I'll be there in a minute. Just focus on the grinder, and I'll handle the syrup. We've got this."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll get started on the grinder right away. I just want to make sure it's at the right temperature before Bernard walks in. It's good to have everything ready so we don't have to rush. I'll let you know once I'm done."
+        ],
+        [
+          "Maeve Millay",
+          "Great, I'll get the syrup bottles organized and make sure they're all topped off. I'll be over to the station in a couple of minutes. Just let me know if you need anything from the back."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll start the grinder now. I just want to make sure it's at the right temperature before Bernard walks in. I'll let you know as soon as it's ready."
+        ],
+        [
+          "Maeve Millay",
+          "I'll be over in a minute. Just let me know when the grinder is warmed up. I'm going to double-check the syrup levels now. It's important to have everything perfect before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm starting the grinder now. It should be ready in a couple of minutes. I'll text you as soon as it's warmed up so you know when to head over."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'll head over to the station as soon as the grinder is ready. I'm double-checking the syrup now to make sure every bottle is full and labeled correctly. I'll be there in just a moment, Dolores."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll text you as soon as the grinder is warmed up. Just let me know if you need anything before I start. I want to make sure everything is perfect when you get here."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect, I'll double-check the syrup levels now. I'll be over in just a moment once I've confirmed everything is full and organized. I'll text you as soon as I'm at the station."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll text you as soon as the grinder is ready. I'm going to make sure it's warmed up properly before you get here. Just let me know if you need anything else before I start."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'll head over to the station as soon as I'm done with the syrup. I'll text you once I'm there. Just make sure the grinder is fully warmed up, Dolores. We've got this."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll text you as soon as the grinder is warmed up. I just want to make sure everything is perfect before you get here. I'll be ready in a few minutes."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating tasks to prepare for Bernard's arrival by organizing syrup bottles and warming up the espresso grinder @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "You okay? Bernard's already in the back, so we need to get the espresso machine ready before he comes around. I'll grab the syrup bottles while you check the grinder."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm okay, Maeve. Just a little nervous about Bernard. I'll check the grinder now and make sure it's warmed up. You take care of the syrup, and I'll start the machine ten minutes before he gets here. That way we're both ready."
+        ],
+        [
+          "Maeve Millay",
+          "Good, that's the plan. I'll make sure the syrup bottles are all full and organized before he walks through. It helps to have everything in its place when the pressure is on. I'll meet you at the station in a few minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll meet you there in a few minutes. I just need to make sure the grinder is fully warmed up before Bernard arrives. It's important to get that right."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I'll be there in a minute. Just focus on the grinder, and I'll handle the syrup. We've got this."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll get started on the grinder right away. I just want to make sure it's at the right temperature before Bernard walks in. It's good to have everything ready so we don't have to rush. I'll let you know once I'm done."
+        ],
+        [
+          "Maeve Millay",
+          "Great, I'll get the syrup bottles organized and make sure they're all topped off. I'll be over to the station in a couple of minutes. Just let me know if you need anything from the back."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll start the grinder now. I just want to make sure it's at the right temperature before Bernard walks in. I'll let you know as soon as it's ready."
+        ],
+        [
+          "Maeve Millay",
+          "I'll be over in a minute. Just let me know when the grinder is warmed up. I'm going to double-check the syrup levels now. It's important to have everything perfect before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm starting the grinder now. It should be ready in a couple of minutes. I'll text you as soon as it's warmed up so you know when to head over."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'll head over to the station as soon as the grinder is ready. I'm double-checking the syrup now to make sure every bottle is full and labeled correctly. I'll be there in just a moment, Dolores."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll text you as soon as the grinder is warmed up. Just let me know if you need anything before I start. I want to make sure everything is perfect when you get here."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect, I'll double-check the syrup levels now. I'll be over in just a moment once I've confirmed everything is full and organized. I'll text you as soon as I'm at the station."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll text you as soon as the grinder is ready. I'm going to make sure it's warmed up properly before you get here. Just let me know if you need anything else before I start."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'll head over to the station as soon as I'm done with the syrup. I'll text you once I'm there. Just make sure the grinder is fully warmed up, Dolores. We've got this."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll text you as soon as the grinder is warmed up. I just want to make sure everything is perfect before you get here. I'll be ready in a few minutes."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:41:00"
+  }
+}

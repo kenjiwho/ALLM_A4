@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly ordered to check supplies and equipment by an impatient supervisor @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm just finishing up the greeting. Did you get the supplies you needed for the rush?"
+        ],
+        [
+          "Bernard Lowe",
+          "The supplies are in. Now get back to work and stop wasting my time with small talk. We have a rush coming in and I expect you to be efficient."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I'll get back to it right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now focus on your tasks. I want you to check the milk inventory and syrup levels immediately. Don't let me ask twice."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'll check the milk and syrup right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now check the syrup levels. And make sure the coffee machine is fully heated. I don't want any cold drinks when the rush hits. Don't make me come back to remind you."
+        ],
+        [
+          "Maeve Millay",
+          "I'll check the syrup and the machine, Bernard. Right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. Go check the syrup and the machine. I don't want to hear about it again until you've done it."
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it, Bernard. I'll check the syrup and the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Move it. I want you to start the machine heating cycle right now. And check the syrup levels again. I don't want to find out later that you missed something. Get to work."
+        ],
+        [
+          "Maeve Millay",
+          "I'm starting the machine now, Bernard. I'll check the syrup levels right after."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there and wait for me to tell you what to do. Start the machine. I want it hot before the first customer walks through the door. And check those syrup levels again. I'm not having any complaints about cold drinks or empty bottles. Move it."
+        ],
+        [
+          "Maeve Millay",
+          "I'm starting the machine, Bernard. I'll check the syrup levels right after."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there waiting for me to tell you to do it. I said start the machine. I want it hot. And check the syrup. I don't want any excuses. Get moving."
+        ],
+        [
+          "Maeve Millay",
+          "I'm starting the machine, Bernard. I'll check the syrup levels right after."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there and wait for me to tell you to do it. I said start the machine. I want it hot. And check the syrup. I don't want any excuses. Get moving."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        25
+      ],
+      "pronunciato": "☕🏪",
+      "description": "working at Hobbs Cafe (arriving at Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly ordered to check supplies and equipment by an impatient supervisor @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm just finishing up the greeting. Did you get the supplies you needed for the rush?"
+        ],
+        [
+          "Bernard Lowe",
+          "The supplies are in. Now get back to work and stop wasting my time with small talk. We have a rush coming in and I expect you to be efficient."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I'll get back to it right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now focus on your tasks. I want you to check the milk inventory and syrup levels immediately. Don't let me ask twice."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'll check the milk and syrup right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now check the syrup levels. And make sure the coffee machine is fully heated. I don't want any cold drinks when the rush hits. Don't make me come back to remind you."
+        ],
+        [
+          "Maeve Millay",
+          "I'll check the syrup and the machine, Bernard. Right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. Go check the syrup and the machine. I don't want to hear about it again until you've done it."
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it, Bernard. I'll check the syrup and the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Move it. I want you to start the machine heating cycle right now. And check the syrup levels again. I don't want to find out later that you missed something. Get to work."
+        ],
+        [
+          "Maeve Millay",
+          "I'm starting the machine now, Bernard. I'll check the syrup levels right after."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there and wait for me to tell you what to do. Start the machine. I want it hot before the first customer walks through the door. And check those syrup levels again. I'm not having any complaints about cold drinks or empty bottles. Move it."
+        ],
+        [
+          "Maeve Millay",
+          "I'm starting the machine, Bernard. I'll check the syrup levels right after."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there waiting for me to tell you to do it. I said start the machine. I want it hot. And check the syrup. I don't want any excuses. Get moving."
+        ],
+        [
+          "Maeve Millay",
+          "I'm starting the machine, Bernard. I'll check the syrup levels right after."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there and wait for me to tell you to do it. I said start the machine. I want it hot. And check the syrup. I don't want any excuses. Get moving."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:27:00"
+  }
+}

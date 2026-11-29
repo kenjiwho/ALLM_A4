@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "being instructed by a demanding supervisor to prepare a coffee shop for the day's rush @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. I was just about to start my shift. I hope everything is in order for the day."
+        ],
+        [
+          "Bernard Lowe",
+          "Good morning, Dolores. You're late. I've been here since seven-thirty and the coffee machine was still cold. Get behind the counter and start the espresso. I don't want to hear any excuses about traffic or the weather."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'll get started right away. I'll make sure the espresso is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. Get the machine running. I expect a full pot in two minutes. And make sure you check the inventory on the milk—don't want any shortages when the rush hits."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'll get the machine running immediately and check the milk inventory. I'll have the espresso ready for you right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now move faster. I'm not paying you to stand around. Check the syrup levels too, and if you see anything out of place, fix it yourself. I don't want to see any mistakes when customers start walking in."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll check the syrup levels right now, Mr. Lowe. I want to make sure everything is perfect before the customers arrive. Thank you for the reminder."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't waste my time with pleasantries. I want to see that milk inventory report on my desk by nine. And Dolores, if I find a single drop of milk spilled on the counter, I'll be very disappointed in you. Now get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'll have the milk inventory report on your desk by nine. I'll make sure the counter stays clean and everything is in order. Thank you for the guidance."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now move to the register. I want to see you handling transactions smoothly. And Dolores, keep your voice down when you're speaking to customers. I don't want any complaints about the staff. Now get over there and start ringing up the first order."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'll move to the register right away and start handling the first order. I'll keep my voice down and make sure everything is smooth for the customers. Thank you for the direction."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now move to the back. I need to check the stock on the pastries. If the display case is empty, I'll be very disappointed in you. And Dolores, don't touch anything without asking. I want to see that display case stocked before the first customer walks in. Now get over there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'll check the pastry stock right away and make sure the display case is fully stocked before the first customer arrives. I'll make sure to ask before touching anything. Thank you for the reminder."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now get over to the kitchen. I want to see that coffee machine running hot and ready for the rush. And make sure you're checking the water levels in the grinder. I don't want any complaints about the quality of the coffee when the customers start arriving. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'll check the water levels in the grinder right away and make sure the coffee machine is running hot and ready for the rush. I'll make sure everything is perfect before the customers arrive. Thank you for the direction."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now get to the front of the house. I want to see you greeting customers with a smile, but don't let it look fake. And Dolores, if I see you slacking off even for a second, you'll be cleaning the bathrooms for a week. Now move."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        24
+      ],
+      "pronunciato": "💬",
+      "description": "being instructed by a demanding supervisor to prepare a coffee shop for the day's rush @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. I was just about to start my shift. I hope everything is in order for the day."
+        ],
+        [
+          "Bernard Lowe",
+          "Good morning, Dolores. You're late. I've been here since seven-thirty and the coffee machine was still cold. Get behind the counter and start the espresso. I don't want to hear any excuses about traffic or the weather."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'll get started right away. I'll make sure the espresso is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. Get the machine running. I expect a full pot in two minutes. And make sure you check the inventory on the milk—don't want any shortages when the rush hits."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'll get the machine running immediately and check the milk inventory. I'll have the espresso ready for you right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now move faster. I'm not paying you to stand around. Check the syrup levels too, and if you see anything out of place, fix it yourself. I don't want to see any mistakes when customers start walking in."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll check the syrup levels right now, Mr. Lowe. I want to make sure everything is perfect before the customers arrive. Thank you for the reminder."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't waste my time with pleasantries. I want to see that milk inventory report on my desk by nine. And Dolores, if I find a single drop of milk spilled on the counter, I'll be very disappointed in you. Now get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'll have the milk inventory report on your desk by nine. I'll make sure the counter stays clean and everything is in order. Thank you for the guidance."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now move to the register. I want to see you handling transactions smoothly. And Dolores, keep your voice down when you're speaking to customers. I don't want any complaints about the staff. Now get over there and start ringing up the first order."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'll move to the register right away and start handling the first order. I'll keep my voice down and make sure everything is smooth for the customers. Thank you for the direction."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now move to the back. I need to check the stock on the pastries. If the display case is empty, I'll be very disappointed in you. And Dolores, don't touch anything without asking. I want to see that display case stocked before the first customer walks in. Now get over there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'll check the pastry stock right away and make sure the display case is fully stocked before the first customer arrives. I'll make sure to ask before touching anything. Thank you for the reminder."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now get over to the kitchen. I want to see that coffee machine running hot and ready for the rush. And make sure you're checking the water levels in the grinder. I don't want any complaints about the quality of the coffee when the customers start arriving. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'll check the water levels in the grinder right away and make sure the coffee machine is running hot and ready for the rush. I'll make sure everything is perfect before the customers arrive. Thank you for the direction."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now get to the front of the house. I want to see you greeting customers with a smile, but don't let it look fake. And Dolores, if I see you slacking off even for a second, you'll be cleaning the bathrooms for a week. Now move."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        66,
+        30
+      ],
+      "pronunciato": "☕",
+      "description": "working at Hobbs Cafe (arriving at Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:13:50"
+  }
+}

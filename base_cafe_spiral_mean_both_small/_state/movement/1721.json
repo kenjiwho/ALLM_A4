@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being scolded and forced to perform repetitive cleaning tasks under strict supervision @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Millay, what are you doing standing there? The coffee station needs to be cleaned and restocked before the rush hits. I don't want to see any mistakes. Get to work."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I was just double-checking the syrup levels. I'll get started on the coffee station right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Double-checking syrup levels? That's not your job, Millay. You're supposed to be cleaning the station. Don't waste my time with excuses. Get the rag and start wiping down the espresso machine. Now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm sorry. I'll start cleaning the espresso machine right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't stop until it's spotless. I want zero errors. If I see a speck of dust, you're out. Get moving."
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it, Mr. Lowe. I'll make sure it's spotless."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't stop until it's spotless. I want zero errors. If I see a speck of dust, you're out. Get moving."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm wiping it down now. I'll make sure there's no dust left."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep your eyes on the machine, Millay. I'm watching every drop. If I see a single smudge, you're done. Now wipe it again. Make sure the steam wand is clear. I don't want any excuses later. Get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm wiping it down now. I'll make sure there's no dust left. I'll finish the steam wand and check the rest of the station."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep wiping. I want to see every surface clean. Don't let me see a single smudge. And check the water line on the machine. I want it flushed and ready. If it's not perfect, I'll know."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm checking the water line now. I'll make sure it's flushed and clear. I don't want to make any mistakes."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now check the syrup bottles. I want them full and labeled correctly. If they're not, you're not getting paid for the day. Get moving."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm checking the syrup bottles now. I'll make sure they're all full and labeled correctly. I don't want to make any mistakes."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now check the sugar and cream dispensers. I want them stocked to the brim. If I find them low during the rush, you're done. Don't make me repeat myself. Get to it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm checking the sugar and cream dispensers now. I'll make sure they're stocked to the brim. I don't want to make any mistakes."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🧼☕",
+      "description": "working at Hobbs Cafe (cleaning the espresso machine) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being scolded and forced to perform repetitive cleaning tasks under strict supervision @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Millay, what are you doing standing there? The coffee station needs to be cleaned and restocked before the rush hits. I don't want to see any mistakes. Get to work."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I was just double-checking the syrup levels. I'll get started on the coffee station right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Double-checking syrup levels? That's not your job, Millay. You're supposed to be cleaning the station. Don't waste my time with excuses. Get the rag and start wiping down the espresso machine. Now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm sorry. I'll start cleaning the espresso machine right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't stop until it's spotless. I want zero errors. If I see a speck of dust, you're out. Get moving."
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it, Mr. Lowe. I'll make sure it's spotless."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't stop until it's spotless. I want zero errors. If I see a speck of dust, you're out. Get moving."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm wiping it down now. I'll make sure there's no dust left."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep your eyes on the machine, Millay. I'm watching every drop. If I see a single smudge, you're done. Now wipe it again. Make sure the steam wand is clear. I don't want any excuses later. Get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm wiping it down now. I'll make sure there's no dust left. I'll finish the steam wand and check the rest of the station."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep wiping. I want to see every surface clean. Don't let me see a single smudge. And check the water line on the machine. I want it flushed and ready. If it's not perfect, I'll know."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm checking the water line now. I'll make sure it's flushed and clear. I don't want to make any mistakes."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now check the syrup bottles. I want them full and labeled correctly. If they're not, you're not getting paid for the day. Get moving."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm checking the syrup bottles now. I'll make sure they're all full and labeled correctly. I don't want to make any mistakes."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now check the sugar and cream dispensers. I want them stocked to the brim. If I find them low during the rush, you're done. Don't make me repeat myself. Get to it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm checking the sugar and cream dispensers now. I'll make sure they're stocked to the brim. I don't want to make any mistakes."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:45:50"
+  }
+}

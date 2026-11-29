@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe (walking to the bus stop) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        119,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "finishing breakfast and coordinating their departure to meet Bernard at the door @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I was just finishing my coffee. You're pouring orange juice? That sounds nice. I'm glad you're coming with me to Hobbs today, it really is chilly out."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, it is pretty chilly. I'm glad you're coming too, Dolores. It'll be nice to walk together before we start our shift. Want to grab a seat and finish eating before we head out?"
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good. I'm just about to finish up. Let's grab a seat at the table for a few more minutes before we head out to the door."
+        ],
+        [
+          "Maeve Millay",
+          "Sure, let's find a table. I'll just finish up my juice and we can head out in a bit."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I'll just finish my toast and then we can head to the door. Don't want to keep Bernard waiting, right?"
+        ],
+        [
+          "Maeve Millay",
+          "Right, let's just grab our things and head to the door. I'll meet you there in a minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll be right there. Just a minute."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, I'll be there in a minute. Just let me finish up here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, I'll be there in a minute. Just let me finish up here."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, I'll be there in a minute. Just let me finish up here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll be there in a minute. Just let me finish up here."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, I'll be there in a minute. Just let me finish up here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, I'll be there in a minute. Just let me finish up here."
+        ],
+        [
+          "Maeve Millay",
+          "I'll be there in a minute, Dolores. Just let me finish this."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, I'll be there in a minute. Just let me finish this."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'll be there in a minute. Just let me finish this."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        120,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "finishing breakfast and coordinating their departure to meet Bernard at the door @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I was just finishing my coffee. You're pouring orange juice? That sounds nice. I'm glad you're coming with me to Hobbs today, it really is chilly out."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, it is pretty chilly. I'm glad you're coming too, Dolores. It'll be nice to walk together before we start our shift. Want to grab a seat and finish eating before we head out?"
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good. I'm just about to finish up. Let's grab a seat at the table for a few more minutes before we head out to the door."
+        ],
+        [
+          "Maeve Millay",
+          "Sure, let's find a table. I'll just finish up my juice and we can head out in a bit."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I'll just finish my toast and then we can head to the door. Don't want to keep Bernard waiting, right?"
+        ],
+        [
+          "Maeve Millay",
+          "Right, let's just grab our things and head to the door. I'll meet you there in a minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll be right there. Just a minute."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, I'll be there in a minute. Just let me finish up here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, I'll be there in a minute. Just let me finish up here."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, I'll be there in a minute. Just let me finish up here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll be there in a minute. Just let me finish up here."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, I'll be there in a minute. Just let me finish up here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, I'll be there in a minute. Just let me finish up here."
+        ],
+        [
+          "Maeve Millay",
+          "I'll be there in a minute, Dolores. Just let me finish this."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, I'll be there in a minute. Just let me finish this."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'll be there in a minute. Just let me finish this."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:36:50"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "👨‍🍳🔧",
+      "description": "managing operations at Hobbs Cafe (inspecting equipment functionality) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "confirming logistics and responsibilities for an upcoming meeting with Bernard @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. You look ready for the day. It's a bit chilly out there, but I'm glad we're doing this together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. It is definitely chilly. I'm glad we're heading out together too. I've already got my uniform on and I just need to make sure the milk inventory report is ready for Mr. Lowe by nine. We should meet at the dorm door in a few minutes."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, let's head out then. I'll meet you at the dorm door in a few minutes. Just remember to check the milk levels before we leave, okay? I don't want to get caught short when Bernard asks."
+        ],
+        [
+          "Dolores Abernathy",
+          "I will. I'll make sure the report is ready before we leave. See you at the door, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "See you at the door, Dolores. I'll double-check the coffee machine while I'm waiting. It's important we're all set before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, I'll check the coffee machine too. Just make sure you're ready at the door. I'll see you there soon."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I'll be right there at the door. Just give me a minute to finish up here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll be at the door. Take your time, Maeve. I'll check the report one more time while I wait."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, I'll be there. Just let me know if you need anything else before we head out. I'll grab the coffee machine report while I'm waiting."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll be here. Just hurry up, Maeve. I don't want to be late for Bernard."
+        ],
+        [
+          "Maeve Millay",
+          "I'll be there in just a moment, Dolores. I just need to finish this last check on the coffee machine. Don't worry about me, I'll be at the door before you know it. See you soon."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll be here. Just let me know if you need anything else before we head out. I'll grab the coffee machine report while I'm waiting."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost there, Dolores. Just a minute more and I'll be at the door. I'll make sure the coffee machine is warmed up before we head out. Don't wait too long, okay? I don't want to keep you."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll be here, Maeve. Just take your time. I'll check the report one more time."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost there, Dolores. Just a moment longer and I'll be at the door. I'll make sure the coffee machine is warmed up before we head out. Don't wait too long, okay? I don't want to keep you."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, I'll be here. Just take your time, Maeve. I'll check the report one more time."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "confirming logistics and responsibilities for an upcoming meeting with Bernard @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. You look ready for the day. It's a bit chilly out there, but I'm glad we're doing this together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. It is definitely chilly. I'm glad we're heading out together too. I've already got my uniform on and I just need to make sure the milk inventory report is ready for Mr. Lowe by nine. We should meet at the dorm door in a few minutes."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, let's head out then. I'll meet you at the dorm door in a few minutes. Just remember to check the milk levels before we leave, okay? I don't want to get caught short when Bernard asks."
+        ],
+        [
+          "Dolores Abernathy",
+          "I will. I'll make sure the report is ready before we leave. See you at the door, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "See you at the door, Dolores. I'll double-check the coffee machine while I'm waiting. It's important we're all set before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, I'll check the coffee machine too. Just make sure you're ready at the door. I'll see you there soon."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I'll be right there at the door. Just give me a minute to finish up here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll be at the door. Take your time, Maeve. I'll check the report one more time while I wait."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, I'll be there. Just let me know if you need anything else before we head out. I'll grab the coffee machine report while I'm waiting."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll be here. Just hurry up, Maeve. I don't want to be late for Bernard."
+        ],
+        [
+          "Maeve Millay",
+          "I'll be there in just a moment, Dolores. I just need to finish this last check on the coffee machine. Don't worry about me, I'll be at the door before you know it. See you soon."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll be here. Just let me know if you need anything else before we head out. I'll grab the coffee machine report while I'm waiting."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost there, Dolores. Just a minute more and I'll be at the door. I'll make sure the coffee machine is warmed up before we head out. Don't wait too long, okay? I don't want to keep you."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll be here, Maeve. Just take your time. I'll check the report one more time."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost there, Dolores. Just a moment longer and I'll be at the door. I'll make sure the coffee machine is warmed up before we head out. Don't wait too long, okay? I don't want to keep you."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, I'll be here. Just take your time, Maeve. I'll check the report one more time."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:32:00"
+  }
+}

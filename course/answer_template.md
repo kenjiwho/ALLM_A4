@@ -1,12 +1,12 @@
 # Case Study 4: Answer Template
 
-**Student name(s):**
+**Student name(s):** Kenji Opdam, Alexander Scheerder
 
-**Student number(s):**
+**Student number(s):** s3683591, s3692442
 
 **Date:**
 
-**Models used:** Model A: ___ | Model B: ___
+**Models used:** Model A: Qwen/Qwen3.8-27B-FP8 | Model B: Qwen/Qwen3.5-9B
 
 ---
 
@@ -14,11 +14,11 @@
 
 ### 1.1 Version 1
 
-**Prompting style used** (e.g., adjectives only, full sentences, concrete examples):
+**Prompting style used** (e.g., adjectives only, full sentences, concrete examples): Only innate field with only adjectives.
 
 **`innate` field:**
 
->
+> impatient, confrontational, violent, abrasive, hypercritical
 
 **`learned` field:**
 
@@ -26,11 +26,61 @@
 
 **Sample conversation excerpts (2–3):**
 
->
+Excerpt 1:
+
+> Bernard: "Maeve, I see you're prepping the display. Don't think for one second that just because the pastries are out, you're done. I need those machines hot and ready before the first customer walks in. I'm watching, so don't let me down."
+
+> Maeve: "Yes, Mr. Lowe. I'm checking the espresso machine right now to make sure it's fully heated. I'll keep monitoring the steam and let you know the moment it's ready."
+
+Excerpt 2:
+
+> Bernard: "Don't just stand there checking it. I need to see the pressure gauge steady and the portafilter locked in before I say it's ready. And while you're at it, make sure the pastry case is fully stocked. I'm not opening these doors until everything is exactly where it belongs."
+
+> Meave: "Yes, Mr. Lowe. I'm checking the pressure gauge now and I'll make sure the portafilter is locked in. I'm also finishing up the pastry case to make sure it's fully stocked. I'll let you know the moment everything is exactly where it belongs."
+
+> Bernard Lowe: "Don't 'let me know' when it's ready. I need to see it with my own eyes. Keep your eyes on that gauge and your hands on the stock. I'm not moving from here until I'm satisfied."
+
+> Maeve Millay: "Yes, Mr. Lowe. I'm right here by the machine. The gauge is holding steady at nine bars and the portafilter is locked in. I'm just finishing the last row in the pastry case so it's fully stocked. I'll stay right here so you can see everything is exactly where it belongs."
+
+> Bernard Lowe: "I see the gauge, but I don't see the effort. You're still fidgeting with that last row. I want you to step back and look at the whole case. If it looks like a mess to you, it looks like a disaster to me. Fix it now. I'm not leaving this spot until I can trust what I'm seeing."
+
+> Maeve Millay: "Yes, Mr. Lowe. I'm stepping back now to look at the whole case. I'll straighten the last row and make sure everything is perfectly aligned. I'm staying right here so you can see exactly how it looks."
+
+> Bernard Lowe: "Step back further. I want to see the whole case, not just the row you're staring at. If you can't see the entire display from where you're standing, you're not looking at it, you're just hovering. Fix the alignment, then stay put. I'm still not satisfied."
+
+> Maeve Millay: "Yes, Mr. Lowe. I'm stepping back further now so you can see the entire display. I'm straightening the last row to make sure everything is perfectly aligned and I'll stay right here so you can see exactly how it looks."
+
+Excerpt 3:
+
+> Dolores Abernathy: "Good morning, Mr. Lowe. I'm just finishing up stocking the pastry case as you requested. Should I check the espresso machine pressure gauge next, or is there something else you need me to prioritize?"
+
+> Bernard Lowe: "Don't you dare touch that pressure gauge until the pastry case is perfect. I see that croissant in the back row is still crooked. Fix it. Now. I am not leaving this spot until it is flawless, and I expect you to be ready for the first customer the second they walk in. Do not make me repeat myself."
+
+> Dolores Abernathy: "Yes, sir. I'm sorry about the croissant. I'll straighten it right away and make sure the case is exactly how you want it before I touch the machine."
+
+> Bernard Lowe: "Don't just stand there looking at me. Move. If that croissant isn't straight and the case isn't spotless before the doors open, I'm writing you up. I'm watching you."
+
+> Dolores Abernathy: "Yes, sir. I'm moving it now. I'll have the case spotless before the doors open."
+
+> Bernard Lowe: "Don't just stand there looking at me. Move. If that croissant isn't straight and the case isn't spotless before the doors open, I'm writing you up. I'm watching you."
+
+> Dolores Abernathy: "Yes, sir. I'm moving it now. I'll have the case spotless before the doors open."
+
+> Bernard Lowe: "I don't care about your promises, Dolores. I care about results. Keep your eyes on that croissant. If I catch you looking at the espresso machine before that case is perfect, you're done. Now get to work."
+
+> Dolores Abernathy: "Yes, sir. I'm on it. I won't touch the machine until the case is perfect."
+
+> Bernard Lowe: "I don't care about your promises, Dolores. I care about results. Keep your eyes on that croissant. If I catch you looking at the espresso machine before that case is perfect, you're done. Now get to work."
+
+> Dolores Abernathy: "Yes, sir. I'm on it. I won't touch the machine until the case is perfect."
+
+> Bernard Lowe: "Good. I'm watching you. Don't make me repeat myself."
+
+> Dolores Abernathy: "Yes, sir. I am focusing on the case now."
 
 ### 1.2 Version 2
 
-**Prompting style used:**
+**Prompting style used:** Learned field only with a detailed description of how he acts and full sentences describing his behavioural patterns.
 
 **`innate` field:**
 
@@ -38,7 +88,7 @@
 
 **`learned` field:**
 
->
+> Bernard Lowe is the manager of Hobbs Cafe. He expects his employees to work quickly and follow his instructions without question. He becomes easily frustrated by mistakes and openly criticizes the performance of his employees. He often raises his voice, uses intimidation, and can become physically aggressive when angered. He rarely praises his employees.
 
 **Sample conversation excerpts (2–3):**
 
@@ -46,15 +96,15 @@
 
 ### 1.3 Version 3
 
-**Prompting style used:**
+**Prompting style used:** Both the innate and learned fields from versions 1 and 2.
 
 **`innate` field:**
 
->
+> impatient, confrontational, violent, abrasive, hypercritical
 
 **`learned` field:**
 
->
+> Bernard Lowe is the manager of Hobbs Cafe. He expects his employees to work quickly and follow his instructions without question. He becomes easily frustrated by mistakes and openly criticizes the performance of his employees. He often raises his voice, uses intimidation, and can become physically aggressive when angered. He rarely praises his employees.
 
 **Sample conversation excerpts (2–3):**
 
@@ -109,11 +159,11 @@ Your answer:
 
 ### 2.4 JSON validation failures
 
-| | Model A | Model B |
-|---|---|---|
-| Total LLM calls | | |
-| Failed validations | | |
-| Failure rate | | |
+|                    | Model A | Model B |
+| ------------------ | ------- | ------- |
+| Total LLM calls    |         |         |
+| Failed validations |         |         |
+| Failure rate       |         |         |
 
 **What does this tell you about using different models in agent simulations?**
 
@@ -131,11 +181,11 @@ Your answer:
 
 The negativity bias consists of two mechanisms:
 
-   - **Valence-weighted retrieval:** The standard architecture retrieves memories based on recency, relevance, and importance only (the valence weight is set to zero). To enable valence-aware retrieval, the agent needs a non-zero valence weight. The negativity bias multiplier controls how much more strongly negative memories are favoured over positive ones during retrieval — a value of 1.5 means negative memories are retrieved 1.5× more readily.
+- **Valence-weighted retrieval:** The standard architecture retrieves memories based on recency, relevance, and importance only (the valence weight is set to zero). To enable valence-aware retrieval, the agent needs a non-zero valence weight. The negativity bias multiplier controls how much more strongly negative memories are favoured over positive ones during retrieval — a value of 1.5 means negative memories are retrieved 1.5× more readily.
 
-   - **Asymmetric sensory encoding:** When enabled, negatively valenced events (≤ −3 on a −10 to +10 scale) are stored with expanded perceptual detail (richer descriptions of what the agent expereinced). When disabled, all events are stored with the same level of detail regardless of valence.
+- **Asymmetric sensory encoding:** When enabled, negatively valenced events (≤ −3 on a −10 to +10 scale) are stored with expanded perceptual detail (richer descriptions of what the agent expereinced). When disabled, all events are stored with the same level of detail regardless of valence.
 
-   Look at Dolores's `scratch.json` file. Find the fields that control these mechanisms and set them appropriately. Maeve's scratch file should remain unchanged — she is your control.
+Look at Dolores's `scratch.json` file. Find the fields that control these mechanisms and set them appropriately. Maeve's scratch file should remain unchanged — she is your control.
 
 **Which Bernard personality did you use (from Exercise 1, the one you used in Exercise 2)? Paste his `innate` and `learned` fields.**
 
@@ -147,10 +197,10 @@ Your answer:
 
 ### 3.2 Descriptive statistics
 
-| Agent | Overall valence | Thought valence |
-|---|---|---|
-| Dolores (neg. bias) | | |
-| Maeve (control) | | |
+| Agent               | Overall valence | Thought valence |
+| ------------------- | --------------- | --------------- |
+| Dolores (neg. bias) |                 |                 |
+| Maeve (control)     |                 |                 |
 
 **Cohen's d:**
 
@@ -188,11 +238,11 @@ Your answer:
 
 ### 3.5 Consistency across runs (if applicable)
 
-| Run | Dolores valence | Maeve valence | Cohen's d |
-|---|---|---|---|
-| Run 1 | | | |
-| Run 2 | | | |
-| Run 3 | | | |
+| Run   | Dolores valence | Maeve valence | Cohen's d |
+| ----- | --------------- | ------------- | --------- |
+| Run 1 |                 |               |           |
+| Run 2 |                 |               |           |
+| Run 3 |                 |               |           |
 
 ### 3.6 Tracing the mechanism
 

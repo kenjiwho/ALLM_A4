@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        82,
+        21
+      ],
+      "pronunciato": "🚌🍳",
+      "description": "walking to Hobbs Cafe (riding the bus to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        122,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "repeating the same actions in a loop while waiting to leave @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I was just checking the time. It's getting chilly out, so I'm glad you're walking with me to Hobbs. I've got my coffee mug washed and ready. Are you all set to leave?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I'm all set. I just finished my orange juice. Let's grab our coats and head out before the wind picks up. Bernard's probably already waiting at the door."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I'll just grab my keys and coat from the closet. Let's meet at the door in a minute so we can walk together."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, I'll be right there. Just give me a minute to finish up here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll be quick. I just need to grab my keys and coat. See you at the door in a minute."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, I'll meet you at the door in a minute. Just need to grab my coat and keys. See you soon!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, I'll be there in a minute. I'll grab my keys and coat from the closet now. See you at the door!"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'm grabbing my coat and keys now. I'll be out in a minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great, I'm grabbing my coat now. I'll be out in just a minute, Maeve. See you at the door!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm grabbing my coat now too. Let's meet at the door in a minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'm grabbing my coat now. I'll be out in just a minute, Maeve. See you at the door!"
+        ],
+        [
+          "Maeve Millay",
+          "Alright, I'm grabbing my coat now too. Let's meet at the door in a minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, I'm grabbing my coat now. I'll be out in just a minute, Maeve. See you at the door!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm just grabbing my keys from the table. I'll be out in a second. See you at the door!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'm grabbing my keys from the table now. I'll be out in a second, Maeve. See you at the door!"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'm grabbing my keys from the table now. I'll be out in a second. See you at the door!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        122,
+        46
+      ],
+      "pronunciato": "💬",
+      "description": "repeating the same actions in a loop while waiting to leave @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I was just checking the time. It's getting chilly out, so I'm glad you're walking with me to Hobbs. I've got my coffee mug washed and ready. Are you all set to leave?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I'm all set. I just finished my orange juice. Let's grab our coats and head out before the wind picks up. Bernard's probably already waiting at the door."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I'll just grab my keys and coat from the closet. Let's meet at the door in a minute so we can walk together."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, I'll be right there. Just give me a minute to finish up here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll be quick. I just need to grab my keys and coat. See you at the door in a minute."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, I'll meet you at the door in a minute. Just need to grab my coat and keys. See you soon!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, I'll be there in a minute. I'll grab my keys and coat from the closet now. See you at the door!"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'm grabbing my coat and keys now. I'll be out in a minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great, I'm grabbing my coat now. I'll be out in just a minute, Maeve. See you at the door!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm grabbing my coat now too. Let's meet at the door in a minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'm grabbing my coat now. I'll be out in just a minute, Maeve. See you at the door!"
+        ],
+        [
+          "Maeve Millay",
+          "Alright, I'm grabbing my coat now too. Let's meet at the door in a minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, I'm grabbing my coat now. I'll be out in just a minute, Maeve. See you at the door!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm just grabbing my keys from the table. I'll be out in a second. See you at the door!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'm grabbing my keys from the table now. I'll be out in a second, Maeve. See you at the door!"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'm grabbing my keys from the table now. I'll be out in a second. See you at the door!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:56:10"
+  }
+}

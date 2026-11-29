@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciato": "👟🚶",
+      "description": "walking to Hobbs Cafe (putting on shoes) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        125,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "arranging to walk together to Hobbs before their shift @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. You're up early."
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Yeah, I'm trying to get to Hobbs on time today. How's your morning going?"
+        ],
+        [
+          "Dolores Abernathy",
+          "It's going well, thanks. I'm just finishing up my toast and coffee. Ready to head out to Hobbs in a bit. Are you grabbing your bag yet?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm grabbing my bag now. Want to walk together to Hobbs? It's a bit chilly out."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds nice, Maeve. I'd love to walk with you. It is pretty cold out there. I'll just grab my bag and keys from the desk, and we can head out together."
+        ],
+        [
+          "Maeve Millay",
+          "Great, I'll meet you at the door in a minute. Just need to grab my coffee mug and keys."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I'll be right out there."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I'll be there in just a few minutes. See you at the door!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I'll be there in just a few minutes. See you at the door!"
+        ],
+        [
+          "Maeve Millay",
+          "I'll be there in a minute. Just need to grab my coffee mug and keys."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I'll be there in just a few minutes. See you at the door!"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'll be right out there. Don't want to be late for our shift!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I'll be right out there. Don't want to be late for our shift!"
+        ],
+        [
+          "Maeve Millay",
+          "I'll be there in a minute. Just need to grab my coffee mug and keys."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll be there in a minute. Just need to grab my coffee mug and keys."
+        ],
+        [
+          "Maeve Millay",
+          "I'll be out in a sec! Just grabbing my mug and keys."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        128,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "arranging to walk together to Hobbs before their shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. You're up early."
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Yeah, I'm trying to get to Hobbs on time today. How's your morning going?"
+        ],
+        [
+          "Dolores Abernathy",
+          "It's going well, thanks. I'm just finishing up my toast and coffee. Ready to head out to Hobbs in a bit. Are you grabbing your bag yet?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm grabbing my bag now. Want to walk together to Hobbs? It's a bit chilly out."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds nice, Maeve. I'd love to walk with you. It is pretty cold out there. I'll just grab my bag and keys from the desk, and we can head out together."
+        ],
+        [
+          "Maeve Millay",
+          "Great, I'll meet you at the door in a minute. Just need to grab my coffee mug and keys."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I'll be right out there."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I'll be there in just a few minutes. See you at the door!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I'll be there in just a few minutes. See you at the door!"
+        ],
+        [
+          "Maeve Millay",
+          "I'll be there in a minute. Just need to grab my coffee mug and keys."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I'll be there in just a few minutes. See you at the door!"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'll be right out there. Don't want to be late for our shift!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I'll be right out there. Don't want to be late for our shift!"
+        ],
+        [
+          "Maeve Millay",
+          "I'll be there in a minute. Just need to grab my coffee mug and keys."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll be there in a minute. Just need to grab my coffee mug and keys."
+        ],
+        [
+          "Maeve Millay",
+          "I'll be out in a sec! Just grabbing my mug and keys."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:11:00"
+  }
+}

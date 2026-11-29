@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being verbally abused and threatened with termination for failing to brew coffee within thirty seconds @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, where is the coffee? The machine isn't even hot. I told you to check the syrup levels and start the grinder ten minutes ago. Why is everything still cold? Fix it now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry, Mr. Lowe. I was just finishing the last batch of milk. Let me get the grinder going right away. I'll have the coffee ready for you in just a minute."
+        ],
+        [
+          "Bernard Lowe",
+          "Hurry up. I don't have time for excuses. If the coffee isn't ready in the next thirty seconds, you'll be cleaning the grinder for the rest of the day. Get moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'll have it ready immediately. Please give me just a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Thirty seconds, Dolores. I'm not waiting around. If that coffee isn't brewing in thirty seconds, you're done for today. Make it quick."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm getting it now. Just give me a moment, please."
+        ],
+        [
+          "Bernard Lowe",
+          "Thirty seconds, Dolores. Don't make me wait. If I see you slacking off, I'll have you out of this job. Get that coffee brewing now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm getting it now. Just give me a moment, please."
+        ],
+        [
+          "Bernard Lowe",
+          "Thirty seconds, Dolores! Don't waste my time. I see you're still fumbling with that machine. Fix it now or you're fired. I don't care how long it takes, but I want it done before the next customer walks in."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm getting it now. Just give me a moment, please."
+        ],
+        [
+          "Bernard Lowe",
+          "Thirty seconds, Dolores! Don't waste my time. I see you're still fumbling with that machine. Fix it now or you're fired. I don't care how long it takes, but I want it done before the next customer walks in."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'm getting it now. Just give me a moment, please."
+        ],
+        [
+          "Bernard Lowe",
+          "Thirty seconds is up, Dolores. Where is the coffee? You're wasting my time. If you can't even operate a coffee machine, you're useless to me. Fix it now or get out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm so sorry. I'll have it ready right now. Please, just give me a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Thirty seconds is up, Dolores. Where is the coffee? You're wasting my time. If you can't even operate a coffee machine, you're useless to me. Fix it now or get out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm so sorry. I'll have it ready right now. Please, just give me a moment."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being verbally abused and threatened with termination for failing to brew coffee within thirty seconds @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, where is the coffee? The machine isn't even hot. I told you to check the syrup levels and start the grinder ten minutes ago. Why is everything still cold? Fix it now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry, Mr. Lowe. I was just finishing the last batch of milk. Let me get the grinder going right away. I'll have the coffee ready for you in just a minute."
+        ],
+        [
+          "Bernard Lowe",
+          "Hurry up. I don't have time for excuses. If the coffee isn't ready in the next thirty seconds, you'll be cleaning the grinder for the rest of the day. Get moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'll have it ready immediately. Please give me just a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Thirty seconds, Dolores. I'm not waiting around. If that coffee isn't brewing in thirty seconds, you're done for today. Make it quick."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm getting it now. Just give me a moment, please."
+        ],
+        [
+          "Bernard Lowe",
+          "Thirty seconds, Dolores. Don't make me wait. If I see you slacking off, I'll have you out of this job. Get that coffee brewing now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm getting it now. Just give me a moment, please."
+        ],
+        [
+          "Bernard Lowe",
+          "Thirty seconds, Dolores! Don't waste my time. I see you're still fumbling with that machine. Fix it now or you're fired. I don't care how long it takes, but I want it done before the next customer walks in."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm getting it now. Just give me a moment, please."
+        ],
+        [
+          "Bernard Lowe",
+          "Thirty seconds, Dolores! Don't waste my time. I see you're still fumbling with that machine. Fix it now or you're fired. I don't care how long it takes, but I want it done before the next customer walks in."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'm getting it now. Just give me a moment, please."
+        ],
+        [
+          "Bernard Lowe",
+          "Thirty seconds is up, Dolores. Where is the coffee? You're wasting my time. If you can't even operate a coffee machine, you're useless to me. Fix it now or get out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm so sorry. I'll have it ready right now. Please, just give me a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Thirty seconds is up, Dolores. Where is the coffee? You're wasting my time. If you can't even operate a coffee machine, you're useless to me. Fix it now or get out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm so sorry. I'll have it ready right now. Please, just give me a moment."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "☕👨‍🍳",
+      "description": "working at Hobbs Cafe (serving the first order of the day) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:16:00"
+  }
+}

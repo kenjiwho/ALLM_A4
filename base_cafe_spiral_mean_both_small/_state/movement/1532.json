@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "🍳🏪",
+      "description": "managing operations at Hobbs Cafe (monitoring morning rush) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a morning commute to Hobbs while preparing the coffee machine and reassuring each other about the cold weather @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I've got the coffee machine prepped for the morning rush. Just let me know when you're ready to head out to Hobbs so we can get to our shift on time."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'm ready. Just give me a minute to grab my bag and we can walk out together. I know the morning rush is going to be intense, but having you there makes it feel a little less overwhelming."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect, Maeve. I'll be right at the dorm entrance. Just take your time getting ready, and we'll walk together to Hobbs. It's a bit chilly out there, so let's make sure we stay close."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, I'll be there in just a moment. I'm just finishing up with my bag. It's good to know we're heading out together; it really helps me feel a bit more at ease knowing I'm not facing the morning commute alone."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, Maeve. I'll wait right here at the entrance. Just let me know when you're ready, and we'll head out together. It's a bit chilly, so I'll make sure we stay close until we get to Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "I'm ready now, Dolores. Let's go. I'll meet you at the dorm door in just a minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright Maeve, I'll be right here at the dorm entrance. Just let me know when you're ready to head out. It's a bit chilly, so let's make sure we stay close until we get to Hobbs. I've got the coffee machine prepped for the morning rush, so we'll be ready to go as soon as we arrive."
+        ],
+        [
+          "Maeve Millay",
+          "I'm ready, Dolores. Let's go out together. I'll meet you right at the dorm entrance. It's cold, so I'll make sure we stay close until we get to Hobbs. I'm glad we're going together; it really helps me feel a bit more at ease knowing I'm not facing the morning commute alone."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great, Maeve. I'll be right here at the entrance. Just let me know when you're ready, and we'll head out together. It's a bit chilly, so I'll make sure we stay close until we get to Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, I'm meeting you at the dorm door. Let's get out there before Bernard gets here and starts asking questions."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, Maeve. I'll be right here at the dorm entrance. Just let me know when you're ready to head out. It's a bit chilly, so I'll make sure we stay close until we get to Hobbs. I've got the coffee machine prepped for the morning rush, so we'll be ready to go as soon as we arrive."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'll meet you at the dorm entrance in just a minute. Let's make sure we're both ready before Bernard arrives. I'll be there shortly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright Maeve, I'll be right here at the dorm entrance. Just let me know when you're ready to head out. It's a bit chilly, so I'll make sure we stay close until we get to Hobbs. I've got the coffee machine prepped for the morning rush, so we'll be ready to go as soon as we arrive."
+        ],
+        [
+          "Maeve Millay",
+          "I'll be there in just a moment. I'm grabbing my keys and my bag. I know it's chilly out, so I'll make sure to wear my coat. Let's meet at the door and head out together before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright Maeve, I'll be right here at the dorm entrance. Just let me know when you're ready to head out. It's a bit chilly, so I'll make sure we stay close until we get to Hobbs. I've got the coffee machine prepped for the morning rush, so we'll be ready to go as soon as we arrive."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'm grabbing my keys and my bag now. I'll meet you right at the dorm entrance in just a moment. Let's make sure we're both ready before Bernard gets here. I'm glad we're going together; it really helps me feel a bit more at ease knowing I'm not facing the morning commute alone."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a morning commute to Hobbs while preparing the coffee machine and reassuring each other about the cold weather @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I've got the coffee machine prepped for the morning rush. Just let me know when you're ready to head out to Hobbs so we can get to our shift on time."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'm ready. Just give me a minute to grab my bag and we can walk out together. I know the morning rush is going to be intense, but having you there makes it feel a little less overwhelming."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect, Maeve. I'll be right at the dorm entrance. Just take your time getting ready, and we'll walk together to Hobbs. It's a bit chilly out there, so let's make sure we stay close."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, I'll be there in just a moment. I'm just finishing up with my bag. It's good to know we're heading out together; it really helps me feel a bit more at ease knowing I'm not facing the morning commute alone."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, Maeve. I'll wait right here at the entrance. Just let me know when you're ready, and we'll head out together. It's a bit chilly, so I'll make sure we stay close until we get to Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "I'm ready now, Dolores. Let's go. I'll meet you at the dorm door in just a minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright Maeve, I'll be right here at the dorm entrance. Just let me know when you're ready to head out. It's a bit chilly, so let's make sure we stay close until we get to Hobbs. I've got the coffee machine prepped for the morning rush, so we'll be ready to go as soon as we arrive."
+        ],
+        [
+          "Maeve Millay",
+          "I'm ready, Dolores. Let's go out together. I'll meet you right at the dorm entrance. It's cold, so I'll make sure we stay close until we get to Hobbs. I'm glad we're going together; it really helps me feel a bit more at ease knowing I'm not facing the morning commute alone."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great, Maeve. I'll be right here at the entrance. Just let me know when you're ready, and we'll head out together. It's a bit chilly, so I'll make sure we stay close until we get to Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, I'm meeting you at the dorm door. Let's get out there before Bernard gets here and starts asking questions."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, Maeve. I'll be right here at the dorm entrance. Just let me know when you're ready to head out. It's a bit chilly, so I'll make sure we stay close until we get to Hobbs. I've got the coffee machine prepped for the morning rush, so we'll be ready to go as soon as we arrive."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'll meet you at the dorm entrance in just a minute. Let's make sure we're both ready before Bernard arrives. I'll be there shortly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright Maeve, I'll be right here at the dorm entrance. Just let me know when you're ready to head out. It's a bit chilly, so I'll make sure we stay close until we get to Hobbs. I've got the coffee machine prepped for the morning rush, so we'll be ready to go as soon as we arrive."
+        ],
+        [
+          "Maeve Millay",
+          "I'll be there in just a moment. I'm grabbing my keys and my bag. I know it's chilly out, so I'll make sure to wear my coat. Let's meet at the door and head out together before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright Maeve, I'll be right here at the dorm entrance. Just let me know when you're ready to head out. It's a bit chilly, so I'll make sure we stay close until we get to Hobbs. I've got the coffee machine prepped for the morning rush, so we'll be ready to go as soon as we arrive."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'm grabbing my keys and my bag now. I'll meet you right at the dorm entrance in just a moment. Let's make sure we're both ready before Bernard gets here. I'm glad we're going together; it really helps me feel a bit more at ease knowing I'm not facing the morning commute alone."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:14:20"
+  }
+}

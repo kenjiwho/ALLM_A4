@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being reprimanded and instructed to maintain efficiency and perfection in service @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Millay, stop dawdling. I need that sugar and cream restocked immediately. You're wasting time. Get it done now."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'll get it done right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't let me catch you slacking off again. The customers are waiting, and I expect perfection. Now get back to the counter and start taking orders. If I see even one mistake, you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm back at the counter now. I'll make sure everything is perfect for the customers."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now get to work. I want to see a full cup of black coffee on the counter within the next minute. Don't make me wait."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'll have the black coffee ready for you right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Hurry up. I don't want to see you standing there like a statue. Brew the coffee, Millay. If it's not perfect, you're done. Now move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm brewing the coffee now. I'll have it on the counter for you in just a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Better. But don't think this is enough. I'm watching you. If I see even a drop of milk in the cup, you're out. Keep moving. I need this place running like a machine, not a mess. Now serve the next customer. Don't let me down."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. Here is your coffee. I made sure it's exactly how you like it. I'll get right back to serving the customers."
+        ],
+        [
+          "Bernard Lowe",
+          "Finally. That's better. Don't think you can slack off just because I wasn't watching. Keep your eyes on the register. If I see another customer wait too long, you're done. Now get back to work. I'm not done here yet."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm keeping my eyes on the register and the customers. I'll make sure everything runs smoothly. Is there anything else you need me to focus on right now?"
+        ],
+        [
+          "Bernard Lowe",
+          "Keep moving. Don't think you can get away with anything. I want to see the register moving, not you standing there. If I see another customer waiting, I'll be the one who's unhappy. Now get back to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm keeping the register moving and making sure every order is correct. I'll stay focused on the customers and keep everything running smoothly."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep moving. Don't let me see you wasting time. I want to see the register ringing, not you standing around. If I see another customer waiting, I'll be the one who's unhappy. Now get back to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'll keep the register moving and make sure every order is correct. I'll stay focused on the customers and keep everything running smoothly."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "☕📦",
+      "description": "working at Hobbs Cafe (restocking coffee beans) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being reprimanded and instructed to maintain efficiency and perfection in service @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Millay, stop dawdling. I need that sugar and cream restocked immediately. You're wasting time. Get it done now."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'll get it done right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't let me catch you slacking off again. The customers are waiting, and I expect perfection. Now get back to the counter and start taking orders. If I see even one mistake, you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm back at the counter now. I'll make sure everything is perfect for the customers."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now get to work. I want to see a full cup of black coffee on the counter within the next minute. Don't make me wait."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'll have the black coffee ready for you right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Hurry up. I don't want to see you standing there like a statue. Brew the coffee, Millay. If it's not perfect, you're done. Now move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm brewing the coffee now. I'll have it on the counter for you in just a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Better. But don't think this is enough. I'm watching you. If I see even a drop of milk in the cup, you're out. Keep moving. I need this place running like a machine, not a mess. Now serve the next customer. Don't let me down."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. Here is your coffee. I made sure it's exactly how you like it. I'll get right back to serving the customers."
+        ],
+        [
+          "Bernard Lowe",
+          "Finally. That's better. Don't think you can slack off just because I wasn't watching. Keep your eyes on the register. If I see another customer wait too long, you're done. Now get back to work. I'm not done here yet."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm keeping my eyes on the register and the customers. I'll make sure everything runs smoothly. Is there anything else you need me to focus on right now?"
+        ],
+        [
+          "Bernard Lowe",
+          "Keep moving. Don't think you can get away with anything. I want to see the register moving, not you standing there. If I see another customer waiting, I'll be the one who's unhappy. Now get back to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm keeping the register moving and making sure every order is correct. I'll stay focused on the customers and keep everything running smoothly."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep moving. Don't let me see you wasting time. I want to see the register ringing, not you standing around. If I see another customer waiting, I'll be the one who's unhappy. Now get back to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'll keep the register moving and make sure every order is correct. I'll stay focused on the customers and keep everything running smoothly."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:23:20"
+  }
+}

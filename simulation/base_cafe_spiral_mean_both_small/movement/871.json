@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🏪🚨",
+      "description": "opening Hobbs Cafe and managing operations (activating the alarm system) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        116,
+        51
+      ],
+      "pronunciato": "💬",
+      "description": "repeating the same preparation steps and meeting point instructions multiple times @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm ready. Just double-check your keys and wallet before we head out? It's chilly, so I want to make sure we're both warm and prepared for the walk to Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I've got my keys and wallet. Thanks for reminding me, Dolores. I'm just grabbing my shoes now, then we can leave together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I'll meet you at the door in a minute, Maeve. Let me just grab my keys and wallet too."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I'll be right there at the door. It's pretty cold out, so maybe we can grab a quick coffee before we head to work if we're both done with breakfast."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds lovely. I'll meet you at the door in a minute. Just let me finish grabbing my keys and wallet, and we can head out together."
+        ],
+        [
+          "Maeve Millay",
+          "Sure, I'll meet you at the door. I'm just putting on my shoes now. It's definitely chilly, so I'm glad you're coming with me."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll be right there at the door, Maeve. Just let me know when you're ready, and we can head out together. It's good to have you with me on these cold mornings."
+        ],
+        [
+          "Maeve Millay",
+          "I'm all set, Dolores. Just putting my shoes on now. I'll be at the door in a minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost done here, Maeve. I'll meet you at the door in just a moment. Let me just grab my keys and wallet, and we'll head out together. It's good to have you with me on these chilly mornings."
+        ],
+        [
+          "Maeve Millay",
+          "I'm ready, Dolores. I'll meet you at the door in just a moment. Let me just finish putting on my shoes and we can head out together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, Maeve, I'm all set. I'll meet you at the door in just a moment. Let me just grab my keys and wallet, and we'll head out together. It's good to have you with me on these chilly mornings."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost done, Dolores. I'll be at the door in just a moment. Let me just finish lacing up my shoes, and then we can head out together. It's good to have you with me on these chilly mornings."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, Maeve, I'm ready whenever you are. I've got my keys and wallet. Let's head out to the door and get this chilly walk started."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, Dolores, I'm done with my shoes. Let's head to the door and get moving before we're late for Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great, Maeve. Let's head out to the door now. I've got my keys and wallet, and I'm ready for this chilly walk to Hobbs. I'll see you there in a minute."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, Dolores, I'm ready. Let's head to the door now and get moving before we're late for Hobbs."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        121,
+        46
+      ],
+      "pronunciato": "💬",
+      "description": "repeating the same preparation steps and meeting point instructions multiple times @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm ready. Just double-check your keys and wallet before we head out? It's chilly, so I want to make sure we're both warm and prepared for the walk to Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I've got my keys and wallet. Thanks for reminding me, Dolores. I'm just grabbing my shoes now, then we can leave together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I'll meet you at the door in a minute, Maeve. Let me just grab my keys and wallet too."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I'll be right there at the door. It's pretty cold out, so maybe we can grab a quick coffee before we head to work if we're both done with breakfast."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds lovely. I'll meet you at the door in a minute. Just let me finish grabbing my keys and wallet, and we can head out together."
+        ],
+        [
+          "Maeve Millay",
+          "Sure, I'll meet you at the door. I'm just putting on my shoes now. It's definitely chilly, so I'm glad you're coming with me."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll be right there at the door, Maeve. Just let me know when you're ready, and we can head out together. It's good to have you with me on these cold mornings."
+        ],
+        [
+          "Maeve Millay",
+          "I'm all set, Dolores. Just putting my shoes on now. I'll be at the door in a minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost done here, Maeve. I'll meet you at the door in just a moment. Let me just grab my keys and wallet, and we'll head out together. It's good to have you with me on these chilly mornings."
+        ],
+        [
+          "Maeve Millay",
+          "I'm ready, Dolores. I'll meet you at the door in just a moment. Let me just finish putting on my shoes and we can head out together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, Maeve, I'm all set. I'll meet you at the door in just a moment. Let me just grab my keys and wallet, and we'll head out together. It's good to have you with me on these chilly mornings."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost done, Dolores. I'll be at the door in just a moment. Let me just finish lacing up my shoes, and then we can head out together. It's good to have you with me on these chilly mornings."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, Maeve, I'm ready whenever you are. I've got my keys and wallet. Let's head out to the door and get this chilly walk started."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, Dolores, I'm done with my shoes. Let's head to the door and get moving before we're late for Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great, Maeve. Let's head out to the door now. I've got my keys and wallet, and I'm ready for this chilly walk to Hobbs. I'll see you there in a minute."
+        ],
+        [
+          "Maeve Millay",
+          "Alright, Dolores, I'm ready. Let's head to the door now and get moving before we're late for Hobbs."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:24:10"
+  }
+}
