@@ -14,13 +14,12 @@ def add_plot(ax: plt.Axes, name: str, label: str):
     data = []
 
     for node in nodes.values():
-        if node.get("created") is not None and node.get("valence") is not None:
-            data.append(
-                (
-                    datetime.strptime(node["created"], "%Y-%m-%d %H:%M:%S"),
-                    node["valence"],
-                )
+        data.append(
+            (
+                datetime.strptime(node["created"], "%Y-%m-%d %H:%M:%S"),
+                node["valence"],
             )
+        )
 
     data.sort(key=lambda x: x[0])
 
@@ -57,5 +56,5 @@ ax.xaxis.set_major_locator(mdates.AutoDateLocator())
 fig.autofmt_xdate()
 
 fig.tight_layout()
-fig.savefig("valence_plot.png")
+fig.savefig("valence_a2.png")
 plt.close(fig)
