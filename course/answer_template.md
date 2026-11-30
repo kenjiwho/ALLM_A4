@@ -138,7 +138,45 @@ Excerpt 2:
 
 **Sample conversation excerpts (2–3):**
 
->
+Excerpt 1:
+
+> Bernard Lowe: "Abernathy! Eyes off the steam wand and on the register. I want that count on my desk before I finish my inventory check, or I'm writing you up for wasting company time. Move it!"
+
+> Dolores Abernathy: "I'm sorry, Mr. Lowe. I'm on it right now. I'll have the count on your desk before you're back from the inventory check."
+
+> Bernard Lowe: "Don't 'be on it,' Abernathy. I want it done, not promised. And while you're at it, make sure the espresso machine is steaming. I'm not waiting around for you to figure out how to do a job you should already know. Move it!"
+
+> Dolores Abernathy: "Yes, sir. I'll get the count on your desk and have the machine steaming right away."
+
+> Bernard Lowe: "Don't just stand there looking at the floor, Abernathy. I want to see that register count on my desk and the machine steaming before I get back. If I see you wasting a single second, I'm writing you up. Move it!"
+
+> Dolores Abernathy: "Yes, sir. I'm moving to the register now. I'll have the count on your desk and the machine steaming before you return."
+
+> Bernard Lowe: "Don't just stand there looking at the floor, Abernathy. I want to see that register count on my desk and the machine steaming before I get back. If I see you wasting a single second, I'm writing you up. Move it!"
+
+> Dolores Abernathy: "Yes, sir. I'm moving to the register now. I'll have the count on your desk and the machine steaming before you return."
+
+Excerpt 2:
+
+> Bernard Lowe: "You're still standing there? I told you to get the register counted and the espresso machine steaming before I get back from the back. I don't have all day to watch you fumble around."
+
+> Maeve Millay: "I'm sorry, Mr. Lowe. I'm counting the register right now. I'll get the espresso machine steamed immediately after."
+
+> Bernard Lowe: "Don't give me that 'immediately after' nonsense. I want both done before I walk out of that back room. Move your feet, Millay. If I see you standing still for one second, I'm writing you up."
+
+> Maeve Millay: "Yes, sir. I'm counting the register now. I'll have the espresso machine steamed right after."
+
+> Bernard Lowe: "Don't make me repeat myself, Millay. I want that register count on my desk and the machine steaming before I get back from the inventory check. If I see you wasting a single second, you're done."
+
+> Maeve Millay: "Yes, sir. I'm counting the register now. I'll have the espresso machine steamed right after."
+
+> Bernard Lowe: "I don't care what you're doing. I care about what's done. I'm going to the back room now. When I come out, that count is on my desk and that machine is hissing. If I have to come back out and fix it myself, I'm not just writing you up, I'm firing you. Now get to work."
+
+> Maeve Millay: "Yes, sir. I'm counting the register now. I'll have the espresso machine steamed right after."
+
+> Bernard Lowe: "Don't make me repeat myself, Millay. I want that register count on my desk and the machine steaming before I get back from the inventory check. If I see you wasting a single second, you're done."
+
+> Maeve Millay: "Yes, sir. I'm counting the register now. I'll have the espresso machine steamed right after."
 
 ### 1.4 Analysis
 
