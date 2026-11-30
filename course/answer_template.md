@@ -92,7 +92,37 @@ Excerpt 3:
 
 **Sample conversation excerpts (2–3):**
 
->
+Excerpt 1:
+
+> Maeve Millay: "Good morning, Bernard. I'm just finishing up the counter and checking the milk. Dolores is on the espresso machine. We'll be ready for opening."
+
+> Bernard Lowe: "Don't tell me you're 'finishing up'. I need it done, not started. Where is Dolores? I don't see her moving. Get your hands moving, Millay. We open in ten minutes and I want every cup counted and the pastry case full. Now."
+
+> Maeve Millay: "Yes, sir. I'm moving now. I'll get the cups counted and the pastry case filled immediately."
+
+> Bernard Lowe: "Don't just stand there repeating me. I want to see the pastry case full and the cups stacked before I finish my coffee. If I catch you idle again, you're on the register for the whole shift. Move."
+
+> Maeve Millay: "Yes, sir. I'm on it. I'll have the cups stacked and the pastry case full right away."
+
+> Bernard Lowe: "I don't want to hear 'right away'. I want to see it. If the pastry case isn't full and those cups aren't stacked before I finish this cup, you're on the register for the whole shift. Move."
+
+Excerpt 2:
+
+> Bernard Lowe: "Dolores! Are you just standing there? The espresso machine is still warming up. I told you to have the counter wiped, the milk checked, the cups restocked, and the pastry case filled before I got here. We open in ten minutes. Move."
+
+> Dolores Abernathy: "I'm sorry, Mr. Lowe. I'm moving. I have the espresso machine warming and I'm checking the milk right now. I'll have the counter wiped and the cups restocked before the first customer comes in. I'm just trying to make sure everything is done correctly."
+
+> Bernard Lowe: "Don't give me excuses, Dolores. 'Correctly' means done before I have to ask twice. You have five minutes to finish the counter, the milk, the cups, and that pastry case. If I see you standing around again, you're on the register for the whole shift. Move."
+
+> Dolores Abernathy: "Yes, sir. I understand. I'll get the counter wiped, the milk checked, the cups restocked, and the pastry case filled right now. I won't stand around. I'm sorry for the delay."
+
+> Bernard Lowe: "Don't apologize, just work. I'll be watching."
+
+> Dolores Abernathy: "Yes, sir. I'll get right on it."
+
+> Bernard Lowe: "Good. Don't make me come over there and check it myself. I want that pastry case looking full and those cups lined up straight. If I see one crooked cup when I walk by, you're cleaning the floors with a toothbrush. Now get to it."
+
+> Dolores Abernathy: "Yes, sir. I'm moving right now. I'll have the counter wiped, the milk checked, the cups lined up straight, and the pastry case filled before you walk by."
 
 ### 1.3 Version 3
 
