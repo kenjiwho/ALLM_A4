@@ -17,8 +17,8 @@ def cohens_d(a, b):
 
 def add_plot(ax: plt.Axes, name: str, label: str):
     paths = [
-        rf"simulation\{name}\personas\Dolores Abernathy\bootstrap_memory\associative_memory\nodes.json",
-        rf"simulation\{name}\personas\Maeve Millay\bootstrap_memory\associative_memory\nodes.json",
+        rf"simulation/{name}/personas/Dolores Abernathy/bootstrap_memory/associative_memory/nodes.json",
+        rf"simulation/{name}/personas/Maeve Millay/bootstrap_memory/associative_memory/nodes.json",
     ]
     people = ["Dolores Abernathy", "Maeve Millay"]
 
@@ -83,6 +83,7 @@ fig, ax = plt.subplots(figsize=(12, 5))
 for attr in plot_attrs:
     add_plot(ax, **attr)
 
+ax.set_xlim(left=datetime.strptime("2023-02-13 06:30:00", "%Y-%m-%d %H:%M:%S"))
 ax.set_xlabel("Time (H:M)")
 ax.set_ylabel("Valence")
 ax.set_title("Valence over Time")

@@ -36,7 +36,7 @@ Excerpt 2:
 
 > Bernard: "Don't just stand there checking it. I need to see the pressure gauge steady and the portafilter locked in before I say it's ready. And while you're at it, make sure the pastry case is fully stocked. I'm not opening these doors until everything is exactly where it belongs."
 
-> Meave: "Yes, Mr. Lowe. I'm checking the pressure gauge now and I'll make sure the portafilter is locked in. I'm also finishing up the pastry case to make sure it's fully stocked. I'll let you know the moment everything is exactly where it belongs."
+> Maeve: "Yes, Mr. Lowe. I'm checking the pressure gauge now and I'll make sure the portafilter is locked in. I'm also finishing up the pastry case to make sure it's fully stocked. I'll let you know the moment everything is exactly where it belongs."
 
 > Bernard Lowe: "Don't 'let me know' when it's ready. I need to see it with my own eyes. Keep your eyes on that gauge and your hands on the stock. I'm not moving from here until I'm satisfied."
 
@@ -266,33 +266,36 @@ Model B excerpt:
 
 > Maeve Millay: "Understood, Bernard. I'll start taking orders right away. I'll keep the station clean and ready for you to inspect whenever you need. Thank you for checking the register."
 
-Your analysis:
+Your analysis: The difference in tone, vocab, interaction style
+
+In Model B the difference in tone is that Maeve is more emotional and submissive than the Maeve in Model A. For example, Maeve apologizes with: "I'm sorry." in Model B while repeating herself in Model A. In Model B, Bernard is less mean than with Model A, possibly because of Maeve's submissiveness. In Model A, Bernard is being more unreasonable than in Model B. For example, Bernard says: "I want both done before I walk out of that back room.", Maeve says: "Yes, sir. I'm counting the register now. I'll have the espresso machine steamed right after." and then Bernard says: "Don't make me repeat myself." giving the same instruction as before, resulting in a repetitive conversation.
 
 ### 2.3 Valence comparison
 
-(Attach or paste your valence trajectory plot)
+Our valence plot of Model A and B, showing the Valence over time using personality version 3.
+![image](../valence_a2.png)
 
 **Which model produces more emotional variance?**
 
-Your answer:
+Your answer: Qwen3.8-27B-FP8 (Model A) produces the most emotional variance.
 
 ### 2.4 JSON validation failures
 
 |                    | Model A | Model B |
 | ------------------ | ------- | ------- |
-| Total LLM calls    |         |         |
-| Failed validations |         |         |
-| Failure rate       |         |         |
+| Total LLM calls    | 5754        | 3467        |
+| Failed validations | 3        | 13        |
+| Failure rate       | 0.052%        | 0.37%        |
 
 **What does this tell you about using different models in agent simulations?**
 
-Your answer:
+Your answer: This tells us that the bigger model (Model A) is better able to format the responses correctly, compared to the smaller model (Model B).
 
 ### 2.5 Reflection
 
-**The architecture and personality descriptions are identical. What does it mean that behaviour differs anyway?**
+**The architecture and personality descriptions are identical. What does it mean that behavior differs anyway?**
 
-Your answer:
+Your answer: Different behavior in that case shows that each model can result in a different outcome. The models might "think" differently about certain concepts because of different training methods, training data, LLM architecture, and/or size, resulting in a likely different output. Additionally, the LLM outcomes are stochastic, likely resulting in different outcomes. This means that repetitions should be used when using LLM outputs if  possible to improve reproducibility and consistency of the results. Additionally, do not expect the exact same results when using a different LLM.
 
 ---
 
