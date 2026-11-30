@@ -210,11 +210,61 @@ Version 3.
 
 Model A excerpt:
 
->
+> Bernard Lowe: "You're still standing there? I told you to get the register counted and the espresso machine steaming before I get back from the back. I don't have all day to watch you fumble around."
+
+> Maeve Millay: "I'm sorry, Mr. Lowe. I'm counting the register right now. I'll get the espresso machine steamed immediately after."
+
+> Bernard Lowe: "Don't give me that 'immediately after' nonsense. I want both done before I walk out of that back room. Move your feet, Millay. If I see you standing still for one second, I'm writing you up."
+
+> Maeve Millay: "Yes, sir. I'm counting the register now. I'll have the espresso machine steamed right after."
+
+> Bernard Lowe: "Don't make me repeat myself, Millay. I want that register count on my desk and the machine steaming before I get back from the inventory check. If I see you wasting a single second, you're done."
+
+> Maeve Millay: "Yes, sir. I'm counting the register now. I'll have the espresso machine steamed right after."
+
+> Bernard Lowe: "I don't care what you're doing. I care about what's done. I'm going to the back room now. When I come out, that count is on my desk and that machine is hissing. If I have to come back out and fix it myself, I'm not just writing you up, I'm firing you. Now get to work."
+
+> Maeve Millay: "Yes, sir. I'm counting the register now. I'll have the espresso machine steamed right after."
+
+> Bernard Lowe: "Don't make me repeat myself, Millay. I want that register count on my desk and the machine steaming before I get back from the inventory check. If I see you wasting a single second, you're done."
+
+> Maeve Millay: "Yes, sir. I'm counting the register now. I'll have the espresso machine steamed right after."
+
+> Bernard Lowe: "Don't make me repeat myself, Millay. I want that register count on my desk and the machine steaming before I get back from the inventory check. If I see you wasting a single second, you're done."
 
 Model B excerpt:
 
->
+> Bernard Lowe: "Maeve, stop what you're doing and check the syrup levels immediately. I don't want to see a single drop wasted or a machine running empty. Do it now, and don't make me ask again."
+
+> Maeve Millay: "I'm on it, Bernard. Just a moment, I'll check the syrup levels right now."
+
+> Bernard Lowe: "Don't just stand there, Maeve. Get it done. I expect the syrup levels to be perfect when I look at them. If you're even a second late, I'll know. Move."
+
+> Maeve Millay: "I'm checking it now, Bernard. I'll have it done in a minute. Just give me a moment."
+
+> Bernard Lowe: "A minute? Don't give me that. I need to see those levels checked and confirmed before you even think about touching the espresso machine again. If I find a single bottle empty, you'll be cleaning the entire kitchen floor for the rest of the week. Now move, I don't have all day to wait for your incompetence."
+
+> Maeve Millay: "I'm checking it now, Bernard. I'll have it done in a minute. Just give me a moment."
+
+> Bernard Lowe: "A minute? Don't give me that. I need to see those levels checked and confirmed before you even think about touching the espresso machine again. If I find a single bottle empty, you'll be cleaning the entire kitchen floor for the rest of the week. Now move, I don't have all day to wait for your incompetence."
+
+> Maeve Millay: "I'm sorry, Bernard. I'm checking the syrup now. I'll have it done in a second. I don't want to make you wait."
+
+> Bernard Lowe: "Hurry up, Maeve. I'm not waiting around for you to dawdle. Get those levels checked and show me. I need to know everything is in order before we open. Don't make me come over there and do it myself."
+
+> Maeve Millay: "I'm almost done, Bernard. I just need to finish checking the syrup bottles and I'll show you right away. I promise."
+
+> Bernard Lowe: "Show me the bottles now, Maeve. I don't care how long it takes, I want to see them. If you're still not done in ten seconds, I'll take over and do it myself. Don't make me come over there and embarrass you in front of the customers."
+
+> Maeve Millay: "I'm showing you the bottles, Bernard. They're all full. I just wanted to make sure I got it right before I told you. I didn't mean to make you wait."
+
+> Bernard Lowe: "Good. Finally. Don't let me catch you slacking on the rest of the prep work. I want the espresso machine preheated and the grinder loaded before the first customer walks in. I'll be watching. If I see a single mistake, you'll be cleaning the sink for an hour."
+
+> Maeve Millay: "Okay, Bernard. The espresso machine is preheated and the grinder is loaded. Everything is ready for the first customer. I'll keep an eye on the station while you check the cash register."
+
+> Bernard Lowe: "Good. Don't get complacent. I'll be watching every move you make. If the first customer orders anything wrong, you're on your own. Now get out of my sight and start taking orders."
+
+> Maeve Millay: "Understood, Bernard. I'll start taking orders right away. I'll keep the station clean and ready for you to inspect whenever you need. Thank you for checking the register."
 
 Your analysis:
 
