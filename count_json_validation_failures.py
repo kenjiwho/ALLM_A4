@@ -28,4 +28,5 @@ for id, dir_name in files.items():
 
     print(f"{id} total LLM calls:          {total_count}")
     print(f"{' ' * len(id)} json validation failures: {err_count}")
+    print(f"{' ' * len(id)} failure rate:             {err_count / total_count * 100}%")
     print()
