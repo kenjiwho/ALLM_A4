@@ -1,75 +1,84 @@
 {
   "the Ville": {
-    "Oak Hill College": {
-      "hallway": [],
-      "library": [
-        "library sofa",
-        "library table",
-        "bookshelf"
+    "Bernard Lowe's apartment": {
+      "bathroom": [
+        "toilet",
+        "bathroom sink",
+        "shower"
       ],
-      "classroom": [
-        "blackboard",
-        "classroom podium",
-        "classroom student seating"
+      "main room": [
+        "bed",
+        "refrigerator",
+        "closet",
+        "shelf",
+        "desk"
       ]
     },
     "Dorm for Oak Hill College": {
+      "Ayesha Khan's room": [
+        "desk",
+        "shelf"
+      ],
+      "Dolores Abernathy's room": [
+        "desk",
+        "blackboard",
+        "bed",
+        "closet",
+        "computer"
+      ],
+      "Meave Millay's room": [
+        "desk",
+        "bed",
+        "game console",
+        "closet"
+      ],
+      "Wolfgang Schulz's room": [
+        "lifting weight"
+      ],
+      "common room": [
+        "pool table",
+        "common room table",
+        "common room sofa"
+      ],
       "garden": [
         "dorm garden"
       ],
-      "Meave Millay's room": [
-        "bed",
-        "game console",
-        "closet",
-        "desk"
+      "kitchen": [
+        "cooking area",
+        "toaster",
+        "kitchen sink",
+        "refrigerator"
       ],
-      "woman's bathroom": [
+      "man's bathroom": [
         "toilet",
         "shower",
         "bathroom sink"
       ],
-      "common room": [
-        "common room sofa",
-        "pool table",
-        "common room table"
-      ],
-      "man's bathroom": [
-        "shower",
+      "woman's bathroom": [
         "bathroom sink",
-        "toilet"
+        "toilet",
+        "shower"
       ]
     },
-    "The Willows Market and Pharmacy": {
-      "store": [
-        "grocery store shelf",
-        "behind the grocery counter",
-        "grocery store counter",
-        "pharmacy store shelf",
-        "pharmacy store counter",
-        "behind the pharmacy counter"
+    "Giorgio Rossi's apartment": {
+      "bathroom": [
+        "shower",
+        "bathroom sink"
+      ],
+      "main room": [
+        "blackboard",
+        "desk",
+        "cooking area",
+        "kitchen sink",
+        "closet",
+        "bed"
       ]
     },
     "Harvey Oak Supply Store": {
       "supply store": [
+        "supply store counter",
         "supply store product shelf",
-        "behind the supply store counter",
-        "supply store counter"
-      ]
-    },
-    "Johnson Park": {
-      "park": [
-        "park garden"
-      ]
-    },
-    "The Rose and Crown Pub": {
-      "pub": [
-        "shelf",
-        "refrigerator",
-        "bar customer seating",
-        "behind the bar counter",
-        "kitchen sink",
-        "cooking area",
-        "microphone"
+        "behind the supply store counter"
       ]
     },
     "Hobbs Cafe": {
@@ -80,6 +89,60 @@
         "kitchen sink",
         "behind the cafe counter",
         "piano"
+      ]
+    },
+    "Johnson Park": {
+      "park": [
+        "park garden"
+      ]
+    },
+    "Oak Hill College": {
+      "classroom": [
+        "classroom podium",
+        "classroom student seating",
+        "blackboard"
+      ],
+      "hallway": [],
+      "library": [
+        "library sofa",
+        "library table",
+        "bookshelf"
+      ]
+    },
+    "Ryan Park's apartment": {
+      "bathroom": [
+        "toilet",
+        "shower",
+        "bathroom sink"
+      ],
+      "main room": [
+        "bed",
+        "computer desk",
+        "closet",
+        "refrigerator",
+        "cooking area",
+        "kitchen sink"
+      ]
+    },
+    "The Rose and Crown Pub": {
+      "pub": [
+        "bar customer seating",
+        "behind the bar counter",
+        "kitchen sink",
+        "cooking area",
+        "microphone",
+        "shelf",
+        "refrigerator"
+      ]
+    },
+    "The Willows Market and Pharmacy": {
+      "store": [
+        "grocery store counter",
+        "pharmacy store shelf",
+        "pharmacy store counter",
+        "behind the pharmacy counter",
+        "grocery store shelf",
+        "behind the grocery counter"
       ]
     }
   }

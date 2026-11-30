@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being pressured by a demanding manager to pull an espresso shot within a strict three-minute deadline @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. The pastry display is set up and the espresso machine is prepped. I'm ready to start the first shot whenever you are."
+        ],
+        [
+          "Bernard Lowe",
+          "Good morning, Maeve. The pastry display is set up and the espresso machine is prepped. I'm ready to start the first shot whenever you are."
+        ],
+        [
+          "Maeve Millay",
+          "I'll start the first shot now, Mr. Lowe. I'll time it carefully to ensure it's ready within the three-minute window."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. Pull the shot. I'm watching the clock. Three minutes, not a second more."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. Starting the shot now. I'll time it carefully to ensure it's ready within the three-minute window."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. Pull the shot. I'm watching the clock. Three minutes, not a second more."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. Starting the shot now. I'll time it carefully to ensure it's ready within the three-minute window."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't need you to tell me you're going to do it. I need to see the shot in my hand. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't need your word. I need the coffee. Get it done before I change your schedule."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. Pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't need your word. I need the coffee. Get it done before I change your schedule."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't need your word. I need the coffee. Get it done before I change your schedule."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching the clock, Maeve. If that shot isn't in my hand in three minutes, you're off the register. Move."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working at Hobbs Cafe (preparing espresso drinks) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being pressured by a demanding manager to pull an espresso shot within a strict three-minute deadline @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. The pastry display is set up and the espresso machine is prepped. I'm ready to start the first shot whenever you are."
+        ],
+        [
+          "Bernard Lowe",
+          "Good morning, Maeve. The pastry display is set up and the espresso machine is prepped. I'm ready to start the first shot whenever you are."
+        ],
+        [
+          "Maeve Millay",
+          "I'll start the first shot now, Mr. Lowe. I'll time it carefully to ensure it's ready within the three-minute window."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. Pull the shot. I'm watching the clock. Three minutes, not a second more."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. Starting the shot now. I'll time it carefully to ensure it's ready within the three-minute window."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. Pull the shot. I'm watching the clock. Three minutes, not a second more."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. Starting the shot now. I'll time it carefully to ensure it's ready within the three-minute window."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't need you to tell me you're going to do it. I need to see the shot in my hand. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't need your word. I need the coffee. Get it done before I change your schedule."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. Pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't need your word. I need the coffee. Get it done before I change your schedule."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't need your word. I need the coffee. Get it done before I change your schedule."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching the clock, Maeve. If that shot isn't in my hand in three minutes, you're off the register. Move."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:11:20"
+  }
+}

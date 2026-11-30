@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being pressured by a demanding supervisor to pull and deliver a coffee shot within a strict three-minute deadline @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. I'm just getting here. Is there anything specific you need me to do right now?"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't stand there looking at the door. Get in here and start pulling shots. We need coffee ready in three minutes, or the whole operation is failing."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm heading to the machine now. I'll have the first shot ready in three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I need to see the first shot in my hand before I check the inventory. If you miss that three-minute mark, you're failing the operation."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it. I'll have the first shot in your hand before the timer hits three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I'll be watching the clock. Don't make me repeat myself, and don't let the machine cool down."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm at the machine now. I'll have it ready for you."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just say it. Show it. I'm not interested in your promises, I'm interested in the coffee. Get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, sir. I am pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not interested in your promises, I'm interested in the coffee. Get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. The shot is pulling now. I'll have it to you in one minute."
+        ],
+        [
+          "Bernard Lowe",
+          "One minute? You're already wasting time. I need that shot in my hand, not a countdown. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving. The shot is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Where is it? Don't make me look for it. If that shot isn't in my hand this second, you're done. Move."
+        ],
+        [
+          "Maeve Millay",
+          "It's right here, sir. I'm handing it to you now."
+        ],
+        [
+          "Bernard Lowe",
+          "Finally. Don't let it cool down. Now get back to the machine and keep the line moving. I'm not done watching you yet."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working at Hobbs Cafe (warming up the espresso machine) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being pressured by a demanding supervisor to pull and deliver a coffee shot within a strict three-minute deadline @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. I'm just getting here. Is there anything specific you need me to do right now?"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't stand there looking at the door. Get in here and start pulling shots. We need coffee ready in three minutes, or the whole operation is failing."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm heading to the machine now. I'll have the first shot ready in three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I need to see the first shot in my hand before I check the inventory. If you miss that three-minute mark, you're failing the operation."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it. I'll have the first shot in your hand before the timer hits three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I'll be watching the clock. Don't make me repeat myself, and don't let the machine cool down."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm at the machine now. I'll have it ready for you."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just say it. Show it. I'm not interested in your promises, I'm interested in the coffee. Get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, sir. I am pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not interested in your promises, I'm interested in the coffee. Get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. The shot is pulling now. I'll have it to you in one minute."
+        ],
+        [
+          "Bernard Lowe",
+          "One minute? You're already wasting time. I need that shot in my hand, not a countdown. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving. The shot is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Where is it? Don't make me look for it. If that shot isn't in my hand this second, you're done. Move."
+        ],
+        [
+          "Maeve Millay",
+          "It's right here, sir. I'm handing it to you now."
+        ],
+        [
+          "Bernard Lowe",
+          "Finally. Don't let it cool down. Now get back to the machine and keep the line moving. I'm not done watching you yet."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:35:30"
+  }
+}

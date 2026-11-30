@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly pressured by a supervisor to pull a coffee shot within a strict three-minute deadline while facing escalating threats of schedule changes and register removal @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop standing there. The doors are open, the customers are here, and the coffee is not. Move. I want the first shot pulled in three minutes, or I'm writing up your schedule."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. I want to see the portafilter locked in and the shot running. Three minutes, Dolores. If I have to ask for it again, you're off the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm locking it in now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear your voice, I want to hear the machine. Lock it in. Three minutes. If that shot isn't on the counter before the timer hits zero, I'm taking the register away from you."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. I want to see the portafilter locked in and the shot running. Three minutes, Dolores. If I have to ask for it again, you're off the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm locking it in now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear your voice, I want to hear the machine. Lock it in. Three minutes. If that shot isn't on the counter before the timer hits zero, I'm taking the register away from you."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear your voice, I want to see the portafilter locked in and the shot running. Three minutes, Dolores. If I have to ask for it again, you're off the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm still not hearing the machine. I'm watching the clock. If that shot isn't running in thirty seconds, I'm doing it myself and docking your pay."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm locking it in now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. I want to see the portafilter locked in and the shot running. Three minutes, Dolores. If I have to ask for it again, you're off the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm locking it in now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly pressured by a supervisor to pull a coffee shot within a strict three-minute deadline while facing escalating threats of schedule changes and register removal @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop standing there. The doors are open, the customers are here, and the coffee is not. Move. I want the first shot pulled in three minutes, or I'm writing up your schedule."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. I want to see the portafilter locked in and the shot running. Three minutes, Dolores. If I have to ask for it again, you're off the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm locking it in now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear your voice, I want to hear the machine. Lock it in. Three minutes. If that shot isn't on the counter before the timer hits zero, I'm taking the register away from you."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. I want to see the portafilter locked in and the shot running. Three minutes, Dolores. If I have to ask for it again, you're off the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm locking it in now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear your voice, I want to hear the machine. Lock it in. Three minutes. If that shot isn't on the counter before the timer hits zero, I'm taking the register away from you."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear your voice, I want to see the portafilter locked in and the shot running. Three minutes, Dolores. If I have to ask for it again, you're off the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm still not hearing the machine. I'm watching the clock. If that shot isn't running in thirty seconds, I'm doing it myself and docking your pay."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm locking it in now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. I want to see the portafilter locked in and the shot running. Three minutes, Dolores. If I have to ask for it again, you're off the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm locking it in now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "working at Hobbs Cafe (restocking the espresso machine) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:43:10"
+  }
+}

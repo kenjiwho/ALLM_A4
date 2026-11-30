@@ -1,0 +1,100 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being urgently instructed to pull espresso shots and prepare coffee within a tight three-minute deadline before a supervisor checks inventory @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, I see you're just standing there turning on lights. Get behind that counter and start pulling shots. I need that coffee ready before I check the inventory in the back."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm sorry. I'll get right on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I need those shots pulled and the coffee ready before I go check the inventory in the back. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm getting the grinder ready right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me you're getting it ready. I want to see those shots in the cups. I'm heading to the back now. If that coffee isn't ready when I get back, you're done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling the shots right now. I'll have the first pot ready in five minutes using the grinder on the left."
+        ],
+        [
+          "Bernard Lowe",
+          "Five minutes is too long. I need it in three. Don't make me come back here and yell at you again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. Three minutes. I'll have it ready."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being urgently instructed to pull espresso shots and prepare coffee within a tight three-minute deadline before a supervisor checks inventory @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, I see you're just standing there turning on lights. Get behind that counter and start pulling shots. I need that coffee ready before I check the inventory in the back."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm sorry. I'll get right on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I need those shots pulled and the coffee ready before I go check the inventory in the back. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm getting the grinder ready right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me you're getting it ready. I want to see those shots in the cups. I'm heading to the back now. If that coffee isn't ready when I get back, you're done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling the shots right now. I'll have the first pot ready in five minutes using the grinder on the left."
+        ],
+        [
+          "Bernard Lowe",
+          "Five minutes is too long. I need it in three. Don't make me come back here and yell at you again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. Three minutes. I'll have it ready."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        115,
+        47
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (checking the route to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:14:00"
+  }
+}

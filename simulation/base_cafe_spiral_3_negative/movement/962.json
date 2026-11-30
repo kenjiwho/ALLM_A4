@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being pressured by Bernard to prepare a perfect espresso shot within three minutes, with warnings about cleaning the grinder and discussing reliability if it is not done correctly @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Bernard, I'm checking the coffee bean inventory now. I have the first pot of espresso ready in three minutes, not five. I'm keeping a close eye on the timer to make sure it's perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Three minutes. Don't waste a single second. I want that shot in my hand before I finish checking the inventory. If it's not perfect, you're cleaning the grinder for the rest of the shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I want to see that shot before I get back from the back room. If I have to ask for it again, we're having a long talk about your reliability."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling the shot now. It will be ready before you return."
+        ],
+        [
+          "Bernard Lowe",
+          "I'll be watching the clock. Don't make me wait."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm watching the timer."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now get out of my sight and don't let me down."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being pressured by Bernard to prepare a perfect espresso shot within three minutes, with warnings about cleaning the grinder and discussing reliability if it is not done correctly @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Bernard, I'm checking the coffee bean inventory now. I have the first pot of espresso ready in three minutes, not five. I'm keeping a close eye on the timer to make sure it's perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Three minutes. Don't waste a single second. I want that shot in my hand before I finish checking the inventory. If it's not perfect, you're cleaning the grinder for the rest of the shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I want to see that shot before I get back from the back room. If I have to ask for it again, we're having a long talk about your reliability."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling the shot now. It will be ready before you return."
+        ],
+        [
+          "Bernard Lowe",
+          "I'll be watching the clock. Don't make me wait."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm watching the timer."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now get out of my sight and don't let me down."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        72,
+        19
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (crossing the park entrance) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:39:20"
+  }
+}

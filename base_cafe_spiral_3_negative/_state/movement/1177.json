@@ -1,0 +1,124 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕👀",
+      "description": "managing the cafe and monitoring the work of his baristas (observing barista customer service) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "helping Dolores time and pull a steady espresso shot while keeping Bernard from noticing her nerves @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I see you're already on the counter. Is the machine warmed up yet? I can help you time the first shot if you need it, just in case Bernard is watching the clock."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. The machine is just hitting temp, but... yes, I could use a hand with the timing. Bernard's already at the register, and I can't stop looking at the clock. I just need to keep my hands steady."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'll start the timer now. Let's keep it simple: you pull the shot, and I'll watch the clock. If we're at two minutes and thirty seconds, I'll give you a little nudge. We can get this done before Bernard even looks up."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. That helps. I'm locking in on the portafilter now. I just need to remember: three minutes, not five, and keep my eyes on the timer. I'll let you know when I lock it in."
+        ],
+        [
+          "Maeve Millay",
+          "You've got this. I'll keep my eyes on the timer and let you know exactly when we hit two and a half. Just focus on the shot, and I'll handle the rest."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'm locking it in now. I'll watch the portafilter and the timer, and I'll let you know the second it's done. Thank you, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'm watching the timer. Take your time, but keep your focus on the shot. I'll let you know when we hit two and a half."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm watching the crema now. It's starting to run. I'll call it the second it hits the cup."
+        ],
+        [
+          "Maeve Millay",
+          "Good, keep your eyes on the crema. I'm watching the clock. We're at two minutes and thirty seconds now. You've got thirty seconds to finish."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm cutting it now. The crema is even. It's ready. Thank you for staying with me on this."
+        ],
+        [
+          "Maeve Millay",
+          "You did it. Perfect shot. I'm going to keep the machine warm for the next one, just in case Bernard wants another. Take a breath, we're good."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "helping Dolores time and pull a steady espresso shot while keeping Bernard from noticing her nerves @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I see you're already on the counter. Is the machine warmed up yet? I can help you time the first shot if you need it, just in case Bernard is watching the clock."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. The machine is just hitting temp, but... yes, I could use a hand with the timing. Bernard's already at the register, and I can't stop looking at the clock. I just need to keep my hands steady."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'll start the timer now. Let's keep it simple: you pull the shot, and I'll watch the clock. If we're at two minutes and thirty seconds, I'll give you a little nudge. We can get this done before Bernard even looks up."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. That helps. I'm locking in on the portafilter now. I just need to remember: three minutes, not five, and keep my eyes on the timer. I'll let you know when I lock it in."
+        ],
+        [
+          "Maeve Millay",
+          "You've got this. I'll keep my eyes on the timer and let you know exactly when we hit two and a half. Just focus on the shot, and I'll handle the rest."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'm locking it in now. I'll watch the portafilter and the timer, and I'll let you know the second it's done. Thank you, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'm watching the timer. Take your time, but keep your focus on the shot. I'll let you know when we hit two and a half."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm watching the crema now. It's starting to run. I'll call it the second it hits the cup."
+        ],
+        [
+          "Maeve Millay",
+          "Good, keep your eyes on the crema. I'm watching the clock. We're at two minutes and thirty seconds now. You've got thirty seconds to finish."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm cutting it now. The crema is even. It's ready. Thank you for staying with me on this."
+        ],
+        [
+          "Maeve Millay",
+          "You did it. Perfect shot. I'm going to keep the machine warm for the next one, just in case Bernard wants another. Take a breath, we're good."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:15:10"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly and aggressively rushed by a demanding customer to deliver an espresso shot in exactly three minutes @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. The door is unlocked and the counter is wiped down. I'm warming up the espresso machine now so the first shot will be ready immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'warm it up.' Get it ready. I want the first shot in my hand in exactly three minutes. Don't make me wait, Maeve. I'm watching the clock."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm starting the shot now. It will be in your hand in three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'start' it. Start it. I want to see that crema before I turn my back. If it's not in my hand in three minutes, we're going to have a long talk about your reliability. Get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling the shot now. It will be in your hand in exactly three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I want to see that crema before I turn my back. If it's not in my hand in three minutes, we're going to have a long talk about your reliability. Get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling the shot now. It will be in your hand in exactly three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Three minutes, Maeve. I'm not asking for a promise, I'm demanding a result. Don't make me repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I am pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now pull it. I'm watching the clock, Maeve. Three minutes. Don't make me wait."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I am pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't care if you're pulling it. I care about the result. I'm watching the clock, Maeve. Three minutes. Don't make me wait."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. The shot is ready. It is in your hand now, exactly three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I want to see that crema before I turn my back. If it's not in my hand in three minutes, we're going to have a long talk about your reliability. Get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. The shot is ready. It is in your hand now, exactly three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I want to see that crema before I turn my back. If it's not in my hand in three minutes, we're going to have a long talk about your reliability. Get to work."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕🧽",
+      "description": "working at Hobbs Cafe (wiping down the counter) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly and aggressively rushed by a demanding customer to deliver an espresso shot in exactly three minutes @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. The door is unlocked and the counter is wiped down. I'm warming up the espresso machine now so the first shot will be ready immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'warm it up.' Get it ready. I want the first shot in my hand in exactly three minutes. Don't make me wait, Maeve. I'm watching the clock."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm starting the shot now. It will be in your hand in three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'start' it. Start it. I want to see that crema before I turn my back. If it's not in my hand in three minutes, we're going to have a long talk about your reliability. Get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling the shot now. It will be in your hand in exactly three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I want to see that crema before I turn my back. If it's not in my hand in three minutes, we're going to have a long talk about your reliability. Get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling the shot now. It will be in your hand in exactly three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Three minutes, Maeve. I'm not asking for a promise, I'm demanding a result. Don't make me repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I am pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now pull it. I'm watching the clock, Maeve. Three minutes. Don't make me wait."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I am pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't care if you're pulling it. I care about the result. I'm watching the clock, Maeve. Three minutes. Don't make me wait."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. The shot is ready. It is in your hand now, exactly three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I want to see that crema before I turn my back. If it's not in my hand in three minutes, we're going to have a long talk about your reliability. Get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. The shot is ready. It is in your hand now, exactly three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I want to see that crema before I turn my back. If it's not in my hand in three minutes, we're going to have a long talk about your reliability. Get to work."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:18:40"
+  }
+}

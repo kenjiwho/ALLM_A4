@@ -1,0 +1,63 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being urged by Bernard to start making coffee and pulling shots before he checks inventory @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Abernathy, what are you doing standing there? Get in here and start making coffee. I've got inventory to check and this place needs to be open by eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I was just waiting for the door to open. I'll get the coffee started right away. I'll use the grinder on the left."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. Get to the grinder and start pulling shots. I need that inventory done before the first customer walks in."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm heading to the grinder now."
+        ],
+        [
+          "Bernard Lowe",
+          "Move it. I'm going to the back to check the inventory. Don't let the machine sit idle."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'll get right on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't let me down."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (waiting for the cafe door to open) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        123,
+        46
+      ],
+      "pronunciato": "☕",
+      "description": "having breakfast (drinking coffee) @ the Ville:Dorm for Oak Hill College:kitchen:cooking area",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:52:20"
+  }
+}

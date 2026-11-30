@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕📊",
+      "description": "managing the cafe and monitoring the work of his baristas (checking the point of sale system) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing coffee while coordinating timing and temperature to ensure the first shot is perfect before Bernard checks @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I'm just getting the milk steamed. Are you ready to start?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, I'm ready. I'm just finishing up the milk pitchers. Let me know if you need a hand with the steaming."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, I think I can manage. I just need to get this right before Bernard checks the first shot."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll be right here. Just let me know if you need me to time it for you, so we can make sure it's ready before Bernard checks."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, that would be a big help. I just need to make sure it's perfect before Bernard sees it."
+        ],
+        [
+          "Maeve Millay",
+          "Of course. I'll keep an eye on the clock and let you know when we're at two minutes, so you have a clear target to hit."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I just need to make sure it's perfect before Bernard sees it."
+        ],
+        [
+          "Maeve Millay",
+          "You've got this. Take a breath and focus on the temperature. I'll let you know the second we hit two minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. Thank you. I'll focus on the temperature."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing coffee while coordinating timing and temperature to ensure the first shot is perfect before Bernard checks @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I'm just getting the milk steamed. Are you ready to start?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, I'm ready. I'm just finishing up the milk pitchers. Let me know if you need a hand with the steaming."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, I think I can manage. I just need to get this right before Bernard checks the first shot."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll be right here. Just let me know if you need me to time it for you, so we can make sure it's ready before Bernard checks."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, that would be a big help. I just need to make sure it's perfect before Bernard sees it."
+        ],
+        [
+          "Maeve Millay",
+          "Of course. I'll keep an eye on the clock and let you know when we're at two minutes, so you have a clear target to hit."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I just need to make sure it's perfect before Bernard sees it."
+        ],
+        [
+          "Maeve Millay",
+          "You've got this. Take a breath and focus on the temperature. I'll let you know the second we hit two minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. Thank you. I'll focus on the temperature."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:21:40"
+  }
+}

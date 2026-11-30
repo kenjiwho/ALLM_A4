@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "☕👨‍🍳",
+      "description": "managing the cafe and monitoring the work of his baristas (inspecting the milk steaming technique) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the morning rush by dividing customer service and timing responsibilities @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi Maeve. I'm at the register. If Bernard asks about the opening shot, I'll handle it. Just focus on the customers for now."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, Dolores. I'll stay with the customers. If you need me to time the shot or keep an eye on the clock, just give me a quick nod. I can watch from the counter without getting in the way."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I'll keep the timer in mind. Let's just focus on getting through the morning rush."
+        ],
+        [
+          "Maeve Millay",
+          "You've got this. I'll keep an eye on the clock and the line. Just breathe and take your time with the shot."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I'll keep my eyes on the timer. Let's just get through the morning rush."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the morning rush by dividing customer service and timing responsibilities @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi Maeve. I'm at the register. If Bernard asks about the opening shot, I'll handle it. Just focus on the customers for now."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, Dolores. I'll stay with the customers. If you need me to time the shot or keep an eye on the clock, just give me a quick nod. I can watch from the counter without getting in the way."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I'll keep the timer in mind. Let's just focus on getting through the morning rush."
+        ],
+        [
+          "Maeve Millay",
+          "You've got this. I'll keep an eye on the clock and the line. Just breathe and take your time with the shot."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I'll keep my eyes on the timer. Let's just get through the morning rush."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:49:40"
+  }
+}

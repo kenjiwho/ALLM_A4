@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being pressured by a manager to pull espresso shots within strict time limits before the morning rush @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm just finishing up the espresso machine and getting everything ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Finishing? It's 8:02. The doors are locked, and if that machine isn't calibrated and the first shot pulled in three minutes, I'm writing you up before the first customer walks in. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling the first shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'yes sir' me. I want to see that shot in my hand. If the timer hits three minutes and that cup isn't full, you're done. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I have the timer set for exactly three minutes. The machine is primed and the shot is pulling now. I will bring it to you the second it's done."
+        ],
+        [
+          "Bernard Lowe",
+          "You're talking. I want coffee. If that shot is even a second late, I'm not just writing you up, I'm removing you from the register. Keep your eyes on the timer and your hands moving."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I am watching the timer and will bring it to you immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I can see the shot is still pulling. If that cup isn't in my hand in thirty seconds, I'm taking the keys off your shift. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving the cup now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'yes sir' me. I want to see that shot in my hand. If the timer hits three minutes and that cup isn't full, you're done. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving the cup now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't care if you're moving the cup. I want it in my hand. If I have to ask for it again, you're cleaning the restrooms for a week. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "I am handing it to you now, sir. The shot is complete and the timer is at three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "I have it. The crema is thin. You're lucky I'm not firing you on the spot. Get back to the machine and start the next one. I want it in two minutes. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I am starting the next shot now and keeping the timer set for two minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Two minutes. Not two and a second. I'm watching the clock, Maeve. If that cup isn't perfect, I'm checking the register myself. Move."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕👋",
+      "description": "working at Hobbs Cafe (greeting early customers) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being pressured by a manager to pull espresso shots within strict time limits before the morning rush @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm just finishing up the espresso machine and getting everything ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Finishing? It's 8:02. The doors are locked, and if that machine isn't calibrated and the first shot pulled in three minutes, I'm writing you up before the first customer walks in. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling the first shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'yes sir' me. I want to see that shot in my hand. If the timer hits three minutes and that cup isn't full, you're done. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I have the timer set for exactly three minutes. The machine is primed and the shot is pulling now. I will bring it to you the second it's done."
+        ],
+        [
+          "Bernard Lowe",
+          "You're talking. I want coffee. If that shot is even a second late, I'm not just writing you up, I'm removing you from the register. Keep your eyes on the timer and your hands moving."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I am watching the timer and will bring it to you immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I can see the shot is still pulling. If that cup isn't in my hand in thirty seconds, I'm taking the keys off your shift. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving the cup now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'yes sir' me. I want to see that shot in my hand. If the timer hits three minutes and that cup isn't full, you're done. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving the cup now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't care if you're moving the cup. I want it in my hand. If I have to ask for it again, you're cleaning the restrooms for a week. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "I am handing it to you now, sir. The shot is complete and the timer is at three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "I have it. The crema is thin. You're lucky I'm not firing you on the spot. Get back to the machine and start the next one. I want it in two minutes. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I am starting the next shot now and keeping the timer set for two minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Two minutes. Not two and a second. I'm watching the clock, Maeve. If that cup isn't perfect, I'm checking the register myself. Move."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:49:20"
+  }
+}

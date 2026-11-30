@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively micromanaged by a supervisor who repeatedly threatens to revoke register access and rewrite schedules over an allegedly unstarted espresso shot @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Abernathy! Stop processing that payment for a second and look at what you're doing. I'm right here, watching you. You've got a shot to pull and you're standing around like the machine is going to do it for you. I don't have all day to hover over you, so get your hands moving. If that shot isn't perfect in three minutes, I'm pulling your register access and rewriting your schedule. Do you understand me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm sorry. I'll pull it right now. I just need to finish this transaction so I don't mess up the register."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't give me excuses about the register, that's a cop-out. I don't care about the transaction, I care about the coffee. If you can't handle the register and the machine at the same time, then you're not cut out for this. I'm right here, so I'm going to watch your hands. If that shot isn't in the cup in three minutes, I'm pulling your register access and rewriting your schedule. Do you understand me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I understand. I'll pull the shot right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at the group head. I want to see the tamper in your hand and the portafilter locked in. You're wasting my time and the customer's time. Move. Now."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see it! I'm standing right here, and I don't see the portafilter in your hand. Are you just going to stand there and pretend you're working? I am not going to stand here all day watching you do nothing. Get the shot pulled. Now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'm doing it right now. I'm so sorry, I'm just... I'm pulling it now. Please, I'm doing it."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize, apologize to the customer when the line gets longer. I'm watching your hands, and I still don't see the portafilter locked in. You are wasting my time and the customer's time. If that shot isn't in the cup in three minutes, I'm pulling your register access and rewriting your schedule. Do you understand me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'm doing it. I'm pulling the shot right now. Please, I'm doing it."
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying to my face! I can see your hands, and you're not even holding the portafilter! You're just standing there, wasting every second of my patience. I am the only one keeping this place from falling apart, and you are making it worse. If that shot is not in the cup in three minutes, I am pulling your register access and rewriting your schedule. Do you understand me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm not lying, sir. I'm doing it. I'm so sorry, I'm just... I'm pulling it now. Please, I'm doing it."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't believe you! I am looking directly at you, and you are still not holding the portafilter! You are wasting my time and the customer's time. If that shot is not in the cup in three minutes, I am pulling your register access and rewriting your schedule. Do you understand me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm not lying, sir. I'm doing it. I'm so sorry, I'm just... I'm pulling it now. Please, I'm doing it."
+        ],
+        [
+          "Bernard Lowe",
+          "You are shaking! I can see your hands shaking! Stop apologizing and start working! I am the only one keeping this place from falling apart, and you are making it worse. If that shot is not in the cup in three minutes, I am pulling your register access and rewriting your schedule. Do you understand me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm sorry. I'm doing it now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively micromanaged by a supervisor who repeatedly threatens to revoke register access and rewrite schedules over an allegedly unstarted espresso shot @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Abernathy! Stop processing that payment for a second and look at what you're doing. I'm right here, watching you. You've got a shot to pull and you're standing around like the machine is going to do it for you. I don't have all day to hover over you, so get your hands moving. If that shot isn't perfect in three minutes, I'm pulling your register access and rewriting your schedule. Do you understand me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm sorry. I'll pull it right now. I just need to finish this transaction so I don't mess up the register."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't give me excuses about the register, that's a cop-out. I don't care about the transaction, I care about the coffee. If you can't handle the register and the machine at the same time, then you're not cut out for this. I'm right here, so I'm going to watch your hands. If that shot isn't in the cup in three minutes, I'm pulling your register access and rewriting your schedule. Do you understand me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I understand. I'll pull the shot right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at the group head. I want to see the tamper in your hand and the portafilter locked in. You're wasting my time and the customer's time. Move. Now."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see it! I'm standing right here, and I don't see the portafilter in your hand. Are you just going to stand there and pretend you're working? I am not going to stand here all day watching you do nothing. Get the shot pulled. Now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'm doing it right now. I'm so sorry, I'm just... I'm pulling it now. Please, I'm doing it."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize, apologize to the customer when the line gets longer. I'm watching your hands, and I still don't see the portafilter locked in. You are wasting my time and the customer's time. If that shot isn't in the cup in three minutes, I'm pulling your register access and rewriting your schedule. Do you understand me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'm doing it. I'm pulling the shot right now. Please, I'm doing it."
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying to my face! I can see your hands, and you're not even holding the portafilter! You're just standing there, wasting every second of my patience. I am the only one keeping this place from falling apart, and you are making it worse. If that shot is not in the cup in three minutes, I am pulling your register access and rewriting your schedule. Do you understand me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm not lying, sir. I'm doing it. I'm so sorry, I'm just... I'm pulling it now. Please, I'm doing it."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't believe you! I am looking directly at you, and you are still not holding the portafilter! You are wasting my time and the customer's time. If that shot is not in the cup in three minutes, I am pulling your register access and rewriting your schedule. Do you understand me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm not lying, sir. I'm doing it. I'm so sorry, I'm just... I'm pulling it now. Please, I'm doing it."
+        ],
+        [
+          "Bernard Lowe",
+          "You are shaking! I can see your hands shaking! Stop apologizing and start working! I am the only one keeping this place from falling apart, and you are making it worse. If that shot is not in the cup in three minutes, I am pulling your register access and rewriting your schedule. Do you understand me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm sorry. I'm doing it now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕👋",
+      "description": "working at Hobbs Cafe (greeting the first customers) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:52:40"
+  }
+}

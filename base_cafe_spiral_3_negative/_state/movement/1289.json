@@ -1,0 +1,100 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕👀",
+      "description": "managing the cafe and monitoring the work of his baristas (monitoring order accuracy) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the morning coffee preparation, including checking the bean inventory, ensuring the correct grind, and timing a three-minute espresso shot to prevent Bernard from hovering @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I just finished checking the bean inventory, and we're all set for the day. I noticed you were going over the menu—everything look okay? Bernard's been watching the clock again, so let's make sure the espresso machine is primed and ready before the first rush hits."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, the menu looks fine. I just want to make sure I have the right grind for the morning orders. I'll go check the machine now. Thanks for checking the inventory, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I'll keep an eye on the timer while you check the grind. We need to be ready for Bernard's three-minute shot, so let's make sure everything is primed and steady before he starts watching."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'll make sure the grinder is clean and the portafilter is ready. Thanks for timing it, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "You got it. I'll set the timer for exactly three minutes as soon as you're ready. Just let me know when the shot starts, and I'll keep Bernard from hovering while you focus on the crema."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I'll let you know as soon as I start the shot."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll be right here with the timer. Just focus on the shot, and I'll handle the rest."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I'm going to start the shot now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the morning coffee preparation, including checking the bean inventory, ensuring the correct grind, and timing a three-minute espresso shot to prevent Bernard from hovering @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I just finished checking the bean inventory, and we're all set for the day. I noticed you were going over the menu—everything look okay? Bernard's been watching the clock again, so let's make sure the espresso machine is primed and ready before the first rush hits."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, the menu looks fine. I just want to make sure I have the right grind for the morning orders. I'll go check the machine now. Thanks for checking the inventory, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I'll keep an eye on the timer while you check the grind. We need to be ready for Bernard's three-minute shot, so let's make sure everything is primed and steady before he starts watching."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'll make sure the grinder is clean and the portafilter is ready. Thanks for timing it, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "You got it. I'll set the timer for exactly three minutes as soon as you're ready. Just let me know when the shot starts, and I'll keep Bernard from hovering while you focus on the crema."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I'll let you know as soon as I start the shot."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll be right here with the timer. Just focus on the shot, and I'll handle the rest."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I'm going to start the shot now."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:33:50"
+  }
+}

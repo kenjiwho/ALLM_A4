@@ -1,0 +1,84 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "being reprimanded by a manager for arriving late and being instructed to make coffee immediately @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'm just heading over to start my shift."
+        ],
+        [
+          "Bernard Lowe",
+          "Morning, Dolores. You're late. Get in here and start making coffee before the first customer walks through that door."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, I'm here now. I'll get to it right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize, just work. The grinder is on the left, and I want that first pot ready in five minutes. Don't make me ask twice."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep your eyes on the machine and your hands moving. I'll be in the back checking the inventory. If that coffee isn't perfect, we're going to have a problem."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        24
+      ],
+      "pronunciato": "💬",
+      "description": "being reprimanded by a manager for arriving late and being instructed to make coffee immediately @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'm just heading over to start my shift."
+        ],
+        [
+          "Bernard Lowe",
+          "Morning, Dolores. You're late. Get in here and start making coffee before the first customer walks through that door."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, I'm here now. I'll get to it right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize, just work. The grinder is on the left, and I want that first pot ready in five minutes. Don't make me ask twice."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep your eyes on the machine and your hands moving. I'll be in the back checking the inventory. If that coffee isn't perfect, we're going to have a problem."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        120,
+        45
+      ],
+      "pronunciato": "🍳🍽️",
+      "description": "having breakfast (preparing a plate) @ the Ville:Dorm for Oak Hill College:kitchen:toaster",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:23:20"
+  }
+}

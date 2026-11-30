@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being pressured by a demanding manager to pull a perfect espresso shot within a strict three-minute deadline, facing threats of losing register access and schedule changes if it is not delivered in time @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, what are you doing staring at that menu? I told you, you have three minutes to pull the first espresso shot. Don't waste my time. Do it now."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. I want to see that shot in my hand before the timer hits three minutes. If it's not perfect, I'm pulling your register access. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm starting the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear another word out of you. I want to see that shot in my hand before the timer hits three minutes. If it's not perfect, I'm pulling your register access. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're still standing there. I want to see that shot in my hand before the timer hits three minutes. If it's not perfect, I'm pulling your register access. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "I can still see you standing there. I want to see that shot in my hand before the timer hits three minutes. If it's not perfect, I'm pulling your register access. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm at the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I want to see that shot in my hand before the timer hits three minutes. If it's not perfect, I'm pulling your register access. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. The shot is pulling now. I'll have it to you in under three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me you're pulling it. I want to see it. I'm watching the clock. If that shot isn't in my hand in three minutes, you're done. Don't make me say it again."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm watching the timer. It will be in your hand before three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want promises. I want the cup. I'm staring at the clock, Maeve. If that shot isn't in my hand before the three minutes are up, I'm pulling your register access and changing your schedule. Don't make me wait another second."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm watching the timer. It will be in your hand before three minutes."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working at Hobbs Cafe (labeling drink cups) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being pressured by a demanding manager to pull a perfect espresso shot within a strict three-minute deadline, facing threats of losing register access and schedule changes if it is not delivered in time @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, what are you doing staring at that menu? I told you, you have three minutes to pull the first espresso shot. Don't waste my time. Do it now."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. I want to see that shot in my hand before the timer hits three minutes. If it's not perfect, I'm pulling your register access. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm starting the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear another word out of you. I want to see that shot in my hand before the timer hits three minutes. If it's not perfect, I'm pulling your register access. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're still standing there. I want to see that shot in my hand before the timer hits three minutes. If it's not perfect, I'm pulling your register access. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "I can still see you standing there. I want to see that shot in my hand before the timer hits three minutes. If it's not perfect, I'm pulling your register access. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm at the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I want to see that shot in my hand before the timer hits three minutes. If it's not perfect, I'm pulling your register access. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. The shot is pulling now. I'll have it to you in under three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me you're pulling it. I want to see it. I'm watching the clock. If that shot isn't in my hand in three minutes, you're done. Don't make me say it again."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm watching the timer. It will be in your hand before three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want promises. I want the cup. I'm staring at the clock, Maeve. If that shot isn't in my hand before the three minutes are up, I'm pulling your register access and changing your schedule. Don't make me wait another second."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm watching the timer. It will be in your hand before three minutes."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:38:00"
+  }
+}

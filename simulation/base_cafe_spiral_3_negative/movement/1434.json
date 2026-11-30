@@ -1,0 +1,156 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕👨‍🍳",
+      "description": "managing the cafe and monitoring the work of his baristas (correcting barista mistakes) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "receiving timing assistance from Maeve to complete a coffee shot within Bernard's three-minute limit while managing nervousness @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I saw you were already at the machine. I'm just getting settled in, but I'm a little nervous about the first shot with Bernard watching the clock. Could you maybe time me when I'm ready? It helps keep my hands steady."
+        ],
+        [
+          "Maeve Millay",
+          "Of course, Dolores. I'll time you. Just let me know when you're ready to start the shot. I'll keep an eye on the clock and make sure we're well within Bernard's three-minute limit. We've got this."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I'm going to rinse the portafilter and get the grounds ready. I'll let you know when I'm ready to start the timer."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'm ready. I'll start the timer as soon as you lock the portafilter in. Just focus on the flow, and I'll handle the time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'm locking it in now. Please start the timer."
+        ],
+        [
+          "Maeve Millay",
+          "Timer's running. One minute, forty seconds. Keep your eyes on the flow, not the clock. I'll let you know when we're at two minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'm watching the flow. It looks even. Just... please tell me when we hit two minutes. I don't want to look up and lose my rhythm."
+        ],
+        [
+          "Maeve Millay",
+          "I'll call it out the second you hit two minutes. You're doing great, Dolores. Just keep your focus on the flow."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. Thank you. I'm trying to keep my breathing steady. The machine is hissing, but the flow looks good. I'll let you know when it's done."
+        ],
+        [
+          "Maeve Millay",
+          "I'm watching the clock. You're at two minutes now. Keep going, you're doing perfectly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I'm going to stop the shot now. I'm going to take a deep breath and try to keep my hands steady."
+        ],
+        [
+          "Maeve Millay",
+          "Good stop. You're well within the limit. Take a breath, and let's check the crema before we hand it over. You're doing great."
+        ],
+        [
+          "Dolores Abernathy",
+          "It looks even. I think we're okay. Thank you, Maeve. I really needed that. I'm going to hand it over to Bernard now. I'll try not to look at the clock for the rest of the morning."
+        ],
+        [
+          "Maeve Millay",
+          "You did it, Dolores. That was a really clean shot. Just take a second to breathe, and I'll keep an eye on the next one if you need it. We're in good shape."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I'm going to hand it over now and try to keep my breathing steady. I'll let you know if I need a hand with the next one."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "receiving timing assistance from Maeve to complete a coffee shot within Bernard's three-minute limit while managing nervousness @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I saw you were already at the machine. I'm just getting settled in, but I'm a little nervous about the first shot with Bernard watching the clock. Could you maybe time me when I'm ready? It helps keep my hands steady."
+        ],
+        [
+          "Maeve Millay",
+          "Of course, Dolores. I'll time you. Just let me know when you're ready to start the shot. I'll keep an eye on the clock and make sure we're well within Bernard's three-minute limit. We've got this."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I'm going to rinse the portafilter and get the grounds ready. I'll let you know when I'm ready to start the timer."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'm ready. I'll start the timer as soon as you lock the portafilter in. Just focus on the flow, and I'll handle the time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'm locking it in now. Please start the timer."
+        ],
+        [
+          "Maeve Millay",
+          "Timer's running. One minute, forty seconds. Keep your eyes on the flow, not the clock. I'll let you know when we're at two minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'm watching the flow. It looks even. Just... please tell me when we hit two minutes. I don't want to look up and lose my rhythm."
+        ],
+        [
+          "Maeve Millay",
+          "I'll call it out the second you hit two minutes. You're doing great, Dolores. Just keep your focus on the flow."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. Thank you. I'm trying to keep my breathing steady. The machine is hissing, but the flow looks good. I'll let you know when it's done."
+        ],
+        [
+          "Maeve Millay",
+          "I'm watching the clock. You're at two minutes now. Keep going, you're doing perfectly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I'm going to stop the shot now. I'm going to take a deep breath and try to keep my hands steady."
+        ],
+        [
+          "Maeve Millay",
+          "Good stop. You're well within the limit. Take a breath, and let's check the crema before we hand it over. You're doing great."
+        ],
+        [
+          "Dolores Abernathy",
+          "It looks even. I think we're okay. Thank you, Maeve. I really needed that. I'm going to hand it over to Bernard now. I'll try not to look at the clock for the rest of the morning."
+        ],
+        [
+          "Maeve Millay",
+          "You did it, Dolores. That was a really clean shot. Just take a second to breathe, and I'll keep an eye on the next one if you need it. We're in good shape."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I'm going to hand it over now and try to keep my breathing steady. I'll let you know if I need a hand with the next one."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:58:00"
+  }
+}

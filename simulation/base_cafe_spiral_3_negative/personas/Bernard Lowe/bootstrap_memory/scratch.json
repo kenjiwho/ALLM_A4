@@ -2,8 +2,11 @@
   "vision_r": 8,
   "att_bandwidth": 8,
   "retention": 8,
-  "curr_time": null,
-  "curr_tile": null,
+  "curr_time": "February 13, 2023, 11:59:50",
+  "curr_tile": [
+    78,
+    19
+  ],
   "daily_plan_req": "Bernard Lowe opens Hobbs Cafe at 8am and works until 4pm. He manages the cafe, monitors the work of his baristas, and handles operations throughout the day. He closes the cafe at 4pm.",
   "name": "Bernard Lowe",
   "first_name": "Bernard",
@@ -14,47 +17,437 @@
   "currently": "Bernard is heading to the cafe to open up for the day.",
   "lifestyle": "Bernard Lowe wakes up around 7am, walks to Hobbs cafe, where he works from 8am to 4pm. He comes home and eats dinner around 8pm, goes to bed around 11pm.",
   "living_area": "the Ville:Bernard Lowe's apartment:main room",
-  "concept_forget": 100,
-  "daily_reflection_time": 180,
-  "daily_reflection_size": 5,
-  "overlap_reflect_th": 4,
-  "kw_strg_event_reflect_th": 10,
-  "kw_strg_thought_reflect_th": 9,
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
   "recency_w": 1,
   "relevance_w": 1,
   "importance_w": 1,
   "valence_w": 0,
-  "recency_decay": 0.99,
   "asymetric_encoding": false,
-  "negativity_bias": 1.0,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
   "importance_trigger_max": 75,
-  "importance_trigger_curr": 75,
-  "importance_ele_n": 0,
-  "thought_count": 5,
-  "daily_req": [],
-  "f_daily_schedule": [],
-  "f_daily_schedule_hourly_org": [],
-  "act_address": null,
-  "act_start_time": null,
-  "act_duration": null,
-  "act_description": null,
-  "act_pronunciatio": null,
+  "importance_trigger_curr": 25,
+  "importance_ele_n": 29,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "walk to Hobbs Cafe at 8:00am",
+    "open Hobbs Cafe at 8:00am",
+    "manage the cafe and monitor baristas from 8:00am to 4:00pm",
+    "close Hobbs Cafe at 4:00pm",
+    "go home at 5:00pm",
+    "have dinner at 8:00pm",
+    "go to bed at 11:00pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and completing the morning routine (turning off the alarm)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (getting out of bed)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (opening the bedroom curtains)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (making the bed)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (brushing teeth)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (washing face)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (shaving)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (combing hair)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (putting on clothes)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (putting on shoes)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (preparing breakfast)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (eating breakfast)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and opening Hobbs Cafe (putting on outerwear)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and opening Hobbs Cafe (locking the front door)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and opening Hobbs Cafe (walking to Hobbs Cafe)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe and opening Hobbs Cafe (unlocking the cafe entrance)",
+      2
+    ],
+    [
+      "being reprimanded by a manager for arriving late and being instructed to make coffee immediately",
+      1
+    ],
+    [
+      "walking to Hobbs Cafe and opening Hobbs Cafe (unlocking the cafe entrance)",
+      3
+    ],
+    [
+      "walking to Hobbs Cafe and opening Hobbs Cafe (turning on the main lights)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and opening Hobbs Cafe (checking the thermostat)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and opening Hobbs Cafe (inspecting the seating area)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and opening Hobbs Cafe (wiping down the counters)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and opening Hobbs Cafe (prepping the espresso machine)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and opening Hobbs Cafe (setting up the register)",
+      1
+    ],
+    [
+      "being urged by Bernard to start making coffee and pulling shots before he checks inventory",
+      1
+    ],
+    [
+      "walking to Hobbs Cafe and opening Hobbs Cafe (setting up the register)",
+      4
+    ],
+    [
+      "walking to Hobbs Cafe and opening Hobbs Cafe (opening the cafe doors)",
+      5
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the morning sales report)",
+      11
+    ],
+    [
+      "being urgently instructed to pull espresso shots and prepare coffee within a tight three-minute deadline before a supervisor checks inventory",
+      1
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the morning sales report)",
+      4
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing inventory levels)",
+      15
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (inspecting the espresso machine)",
+      1
+    ],
+    [
+      "being pressured by a demanding supervisor to pull and deliver a coffee shot within a strict three-minute deadline",
+      4
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (inspecting the espresso machine)",
+      1
+    ],
+    [
+      "being pressured by Bernard to prepare a perfect espresso shot within three minutes, with warnings about cleaning the grinder and discussing reliability if it is not done correctly",
+      2
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (inspecting the espresso machine)",
+      13
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the pastry display)",
+      15
+    ],
+    [
+      "being pressured by Bernard to pull a perfect espresso shot within three minutes while facing threats about reliability",
+      3
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (observing barista customer service)",
+      5
+    ],
+    [
+      "being repeatedly and aggressively rushed by a demanding customer to deliver an espresso shot in exactly three minutes",
+      5
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (observing barista customer service)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (monitoring order accuracy)",
+      11
+    ],
+    [
+      "being repeatedly pressured by a supervisor to pull a coffee shot within a strict three-minute deadline while facing escalating threats of schedule changes and register removal",
+      1
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (monitoring order accuracy)",
+      4
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (correcting barista mistakes)",
+      1
+    ],
+    [
+      "being pressured by a manager to pull espresso shots within strict time limits before the morning rush",
+      5
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (correcting barista mistakes)",
+      13
+    ],
+    [
+      "being aggressively pressured by a manager to pull and inspect an espresso shot while trembling and repeatedly apologizing",
+      2
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (correcting barista mistakes)",
+      1
+    ],
+    [
+      "being pressured by a demanding manager to pull an espresso shot within a strict three-minute deadline",
+      3
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the point of sale system)",
+      15
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (monitoring the coffee brewing process)",
+      1
+    ],
+    [
+      "being repeatedly threatened by a manager to pull a coffee shot within sixty seconds or lose register access",
+      1
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (monitoring the coffee brewing process)",
+      6
+    ],
+    [
+      "being pressured by a demanding manager to pull a perfect espresso shot within a strict three-minute deadline, facing threats of losing register access and schedule changes if it is not delivered in time",
+      2
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (monitoring the coffee brewing process)",
+      6
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (inspecting the milk steaming technique)",
+      7
+    ],
+    [
+      "being aggressively micromanaged by a supervisor who repeatedly threatens to revoke register access and rewrite schedules over an allegedly unstarted espresso shot",
+      3
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (inspecting the milk steaming technique)",
+      8
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the cleanliness of the workspace)",
+      15
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (monitoring the lunch rush)",
+      15
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the barista speed)",
+      15
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the daily sales)",
+      15
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (inspecting the food preparation area)",
+      15
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (monitoring the customer feedback)",
+      15
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the barista uniforms)",
+      15
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (monitoring the afternoon lull)",
+      15
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the employee schedule)",
+      15
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the supply orders)",
+      15
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (monitoring the barista teamwork)",
+      15
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (inspecting the seating area)",
+      15
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the register cash)",
+      15
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (monitoring the closing preparation)",
+      15
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the day's performance)",
+      15
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the final inventory)",
+      13
+    ],
+    [
+      "closing Hobbs Cafe",
+      60
+    ],
+    [
+      "going home",
+      60
+    ],
+    [
+      "relaxing at home",
+      60
+    ],
+    [
+      "preparing dinner",
+      60
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "relaxing at home",
+      120
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and completing the morning routine",
+      60
+    ],
+    [
+      "walking to Hobbs Cafe and opening Hobbs Cafe",
+      60
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas",
+      420
+    ],
+    [
+      "closing Hobbs Cafe",
+      60
+    ],
+    [
+      "going home",
+      60
+    ],
+    [
+      "relaxing at home",
+      60
+    ],
+    [
+      "preparing dinner",
+      60
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "relaxing at home",
+      120
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+  "act_start_time": "February 13, 2023, 11:55:00",
+  "act_duration": 8,
+  "act_description": "managing the cafe and monitoring the work of his baristas (inspecting the milk steaming technique)",
+  "act_pronunciatio": "☕👀",
   "act_event": [
     "Bernard Lowe",
-    null,
-    null
+    "managing",
+    "cafe"
   ],
-  "act_obj_description": null,
-  "act_obj_pronunciatio": null,
+  "act_obj_description": "being monitored",
+  "act_obj_pronunciatio": "👁️",
   "act_obj_event": [
-    null,
-    null,
-    null
+    "behind the cafe counter",
+    "being monitored",
+    "None"
   ],
   "chatting_with": null,
   "chat": null,
-  "chatting_with_buffer": {},
+  "chatting_with_buffer": {
+    "Dolores Abernathy": 67,
+    "Maeve Millay": -23
+  },
   "chatting_end_time": null,
-  "act_path_set": false,
-  "planned_path": []
+  "act_path_set": true,
+  "planned_path": null
 }

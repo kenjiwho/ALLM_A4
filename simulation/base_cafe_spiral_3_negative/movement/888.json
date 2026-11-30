@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕📊",
+      "description": "managing the cafe and monitoring the work of his baristas (reviewing inventory levels) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "assisting a nervous colleague with espresso preparation and timing to meet a supervisor's deadline @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I just got here. How's the espresso machine looking?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. It's warming up, but I'm a little nervous about the timing. Bernard said the first pot needs to be ready in three minutes, not five, and he's checking inventory. I'm using the grinder on the left, but I'm worried I'll mess it up."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take a breath. I can help with the grinder. Just focus on the dose for now, and I'll keep an eye on the timer. We've got this."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I just tamped the grounds. I'll start the shot now. Please let me know when the timer hits two minutes."
+        ],
+        [
+          "Maeve Millay",
+          "You've got this, Dolores. I'm watching the timer now. Let me know if you need anything else."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'm pulling the shot now. Please let me know when the timer hits two minutes."
+        ],
+        [
+          "Maeve Millay",
+          "I'm watching the timer. I'll let you know the moment it hits two minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, thank you. I'm watching the shot now. Please let me know the moment it hits two minutes."
+        ],
+        [
+          "Maeve Millay",
+          "I'm right here. I'll tell you the second it hits two minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I'm just waiting for the shot to finish. I need to make sure it's perfect before Bernard comes back."
+        ],
+        [
+          "Maeve Millay",
+          "I'm right here, Dolores. I'll let you know the moment it hits two minutes. Take your time and focus on the shot."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. The shot is almost done. I just need to make sure the crema is right before I pull it."
+        ],
+        [
+          "Maeve Millay",
+          "Take your time. I'm right here. Let me know if you need anything else."
+        ],
+        [
+          "Dolores Abernathy",
+          "The shot just finished. The crema looks good, I think. I'm going to start building the first pot now. Please keep an eye on the timer for me."
+        ],
+        [
+          "Maeve Millay",
+          "You're doing great. I'm watching the timer. Let me know when you're ready to start the next step."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'm starting the first pot now. Please let me know when the timer hits two minutes."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "assisting a nervous colleague with espresso preparation and timing to meet a supervisor's deadline @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I just got here. How's the espresso machine looking?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. It's warming up, but I'm a little nervous about the timing. Bernard said the first pot needs to be ready in three minutes, not five, and he's checking inventory. I'm using the grinder on the left, but I'm worried I'll mess it up."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take a breath. I can help with the grinder. Just focus on the dose for now, and I'll keep an eye on the timer. We've got this."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I just tamped the grounds. I'll start the shot now. Please let me know when the timer hits two minutes."
+        ],
+        [
+          "Maeve Millay",
+          "You've got this, Dolores. I'm watching the timer now. Let me know if you need anything else."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'm pulling the shot now. Please let me know when the timer hits two minutes."
+        ],
+        [
+          "Maeve Millay",
+          "I'm watching the timer. I'll let you know the moment it hits two minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, thank you. I'm watching the shot now. Please let me know the moment it hits two minutes."
+        ],
+        [
+          "Maeve Millay",
+          "I'm right here. I'll tell you the second it hits two minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I'm just waiting for the shot to finish. I need to make sure it's perfect before Bernard comes back."
+        ],
+        [
+          "Maeve Millay",
+          "I'm right here, Dolores. I'll let you know the moment it hits two minutes. Take your time and focus on the shot."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. The shot is almost done. I just need to make sure the crema is right before I pull it."
+        ],
+        [
+          "Maeve Millay",
+          "Take your time. I'm right here. Let me know if you need anything else."
+        ],
+        [
+          "Dolores Abernathy",
+          "The shot just finished. The crema looks good, I think. I'm going to start building the first pot now. Please keep an eye on the timer for me."
+        ],
+        [
+          "Maeve Millay",
+          "You're doing great. I'm watching the timer. Let me know when you're ready to start the next step."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'm starting the first pot now. Please let me know when the timer hits two minutes."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:27:00"
+  }
+}

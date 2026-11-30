@@ -1,0 +1,148 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "managing the cafe and monitoring the work of his baristas (inspecting the espresso machine) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "pulling espresso shots and checking inventory to prepare a perfect first pot for Bernard @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, you're just in time. Bernard wants the first pot of espresso ready in three minutes, not five, and I'm responsible for checking the inventory. Can you help me pull the shots? I'm a bit... flustered."
+        ],
+        [
+          "Maeve Millay",
+          "Of course, I'm right here. Let's get this done. I'll start pulling the shots now. I'll keep the machine warm so the next one is ready right after. Just let me know when the timer hits two minutes so we can make sure it's perfect for Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I'll keep an eye on the timer and let you know exactly when it hits two minutes. I'll start checking the inventory now so we can have everything ready for Bernard."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'm pulling the first shot now. I'll keep the machine warm so the next one is ready immediately after. Just let me know when the timer hits two minutes so we can make sure it's perfect for Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll watch the timer. I'm checking the inventory now, so I'll let you know the second it hits two minutes. We can do this."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I'm pulling the shot now. Keep an eye on the timer and let me know at two minutes so we can make sure it's perfect for Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm watching it closely. The inventory check is almost done, and the timer is at two minutes and thirty seconds. We're on track."
+        ],
+        [
+          "Maeve Millay",
+          "Great, we're on track. I'm keeping the machine warm so the next shot is ready immediately after. Just let me know when the timer hits two minutes so we can make sure it's perfect for Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "The timer is at two minutes now. I'm putting the inventory away so we can focus on the shot. Let's make sure it's perfect."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I'm pulling the shot now. Let's make sure it's exactly right for Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm watching the crema. It looks even. I'll set it aside and wipe down the portafilter. We should be ready for Bernard."
+        ],
+        [
+          "Maeve Millay",
+          "Good. The crema looks even. Let's hand it to Bernard before it cools. I'll keep the machine warm for the next shot."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, I'm taking it to him now. Thank you for helping me, Maeve. I think we did well."
+        ],
+        [
+          "Maeve Millay",
+          "You did great. I'll keep the machine warm for the next one. Good luck with the rest of the shift."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "pulling espresso shots and checking inventory to prepare a perfect first pot for Bernard @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, you're just in time. Bernard wants the first pot of espresso ready in three minutes, not five, and I'm responsible for checking the inventory. Can you help me pull the shots? I'm a bit... flustered."
+        ],
+        [
+          "Maeve Millay",
+          "Of course, I'm right here. Let's get this done. I'll start pulling the shots now. I'll keep the machine warm so the next one is ready right after. Just let me know when the timer hits two minutes so we can make sure it's perfect for Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I'll keep an eye on the timer and let you know exactly when it hits two minutes. I'll start checking the inventory now so we can have everything ready for Bernard."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'm pulling the first shot now. I'll keep the machine warm so the next one is ready immediately after. Just let me know when the timer hits two minutes so we can make sure it's perfect for Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll watch the timer. I'm checking the inventory now, so I'll let you know the second it hits two minutes. We can do this."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I'm pulling the shot now. Keep an eye on the timer and let me know at two minutes so we can make sure it's perfect for Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm watching it closely. The inventory check is almost done, and the timer is at two minutes and thirty seconds. We're on track."
+        ],
+        [
+          "Maeve Millay",
+          "Great, we're on track. I'm keeping the machine warm so the next shot is ready immediately after. Just let me know when the timer hits two minutes so we can make sure it's perfect for Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "The timer is at two minutes now. I'm putting the inventory away so we can focus on the shot. Let's make sure it's perfect."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I'm pulling the shot now. Let's make sure it's exactly right for Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm watching the crema. It looks even. I'll set it aside and wipe down the portafilter. We should be ready for Bernard."
+        ],
+        [
+          "Maeve Millay",
+          "Good. The crema looks even. Let's hand it to Bernard before it cools. I'll keep the machine warm for the next shot."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, I'm taking it to him now. Thank you for helping me, Maeve. I think we did well."
+        ],
+        [
+          "Maeve Millay",
+          "You did great. I'll keep the machine warm for the next one. Good luck with the rest of the shift."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:50:30"
+  }
+}

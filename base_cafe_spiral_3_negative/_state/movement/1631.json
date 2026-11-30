@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly threatened by a manager to pull a coffee shot within sixty seconds or lose register access @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop standing there. I see you labeling cups, but the first shot is not pulled. I have a three-minute window, and if that shot is not in my hand by the time I count to sixty, I am changing your schedule and taking your register access. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm on it. I'm on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize, move. I'm watching the clock. If I have to ask again, I'm pulling you off the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I am watching the clock. If that shot is not in my hand in sixty seconds, you are done with the register. Do not make me say it again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me you're pulling it. I want to see it. I'm counting. If I see you hesitate, I'm taking the keys from you."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear it, I want to see it. The shot is not in my hand. You are wasting my time. I am counting. If that cup is not full and in front of me in sixty seconds, you are done. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear it, I want to see it. The shot is not in my hand. You are wasting my time. I am counting. If that cup is not full and in front of me in sixty seconds, you are done. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop apologizing and stop talking. I am not seeing the shot. I am counting to sixty. If that cup is not in my hand when I reach sixty, you are done. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I am at forty. You are still not moving. I am watching your hands. If that shot is not in my hand in twenty seconds, I am walking over there and pulling the lever myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm pulling it now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly threatened by a manager to pull a coffee shot within sixty seconds or lose register access @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop standing there. I see you labeling cups, but the first shot is not pulled. I have a three-minute window, and if that shot is not in my hand by the time I count to sixty, I am changing your schedule and taking your register access. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm on it. I'm on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize, move. I'm watching the clock. If I have to ask again, I'm pulling you off the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I am watching the clock. If that shot is not in my hand in sixty seconds, you are done with the register. Do not make me say it again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me you're pulling it. I want to see it. I'm counting. If I see you hesitate, I'm taking the keys from you."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear it, I want to see it. The shot is not in my hand. You are wasting my time. I am counting. If that cup is not full and in front of me in sixty seconds, you are done. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear it, I want to see it. The shot is not in my hand. You are wasting my time. I am counting. If that cup is not full and in front of me in sixty seconds, you are done. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop apologizing and stop talking. I am not seeing the shot. I am counting to sixty. If that cup is not in my hand when I reach sixty, you are done. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I am at forty. You are still not moving. I am watching your hands. If that shot is not in my hand in twenty seconds, I am walking over there and pulling the lever myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm pulling it now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️💵",
+      "description": "working at Hobbs Cafe (checking the register) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:30:50"
+  }
+}
