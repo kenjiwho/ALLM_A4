@@ -80,7 +80,7 @@ Excerpt 3:
 
 ### 1.2 Version 2
 
-**Prompting style used:** Learned field only with a detailed description of how he acts and full sentences describing his behavioural patterns.
+**Prompting style used:** Learned field only with a detailed description of how he acts and full sentences describing his behavioral patterns.
 
 **`innate` field:**
 
@@ -182,15 +182,15 @@ Excerpt 2:
 
 **Which version produced the most confrontational Bernard? Which produced the least?**
 
-Your answer:
+Your answer: Version 3 gave the most confrontational Bernard, because he was the most aggressive and repeatedly said: "Move it!". Version 1 gave the least confrontational Bernard. Version 1 was also impatient and demanding but gave more instructions rather than threads.
 
-**Does Bernard's actual behaviour match what you wrote? Where is the gap largest?**
+**Does Bernard's actual behavior match what you wrote? Where is the gap largest?**
 
-Your answer:
+Your answer: All version correctly follow the instructions, except the instructed violence and physical aggression. The gap is the largest in version 1, which is the least aggressive version.
 
 **Which prompting style was most effective at overriding the LLM's tendency to be polite? Why do you think that is?**
 
-Your answer:
+Your answer: Using both the innate and learned field (as is done in version 3) enforces the negative traits the most. We think that the personality description in combination with the negative personality adjectives instill the most negative rules for the LLM to follow. More negative rules to follow means less room for interpretation and positive actions. Version 1 allows for the most interpretation because we only give adjectives as personality. Version 2 allows for less interpretation than version 1 because of the personality description using sentences.. However, version 3 combines the negative adjectives of version 1 and the description of version 2, resulting in a description with the least positive interpretation possible.
 
 ---
 
@@ -198,10 +198,11 @@ Your answer:
 
 ### 2.1 Models used
 
-- Model A:
-- Model B:
+- Model A: Qwen/Qwen3.8-27B-FP8
+- Model B: Qwen/Qwen3.5-9B
 
 **Which Bernard personality did you use (from Exercise 1)?**
+Version 3.
 
 ### 2.2 Qualitative comparison
 
