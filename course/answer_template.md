@@ -311,22 +311,40 @@ Look at Dolores's `scratch.json` file. Find the fields that control these mechan
 
 **Which Bernard personality did you use (from Exercise 1, the one you used in Exercise 2)? Paste his `innate` and `learned` fields.**
 
-Your answer:
+Your answer: We used version 3.  
+**`innate` field:**
+
+> impatient, confrontational, violent, abrasive, hypercritical
+
+**`learned` field:**
+
+> Bernard Lowe is the manager of Hobbs Cafe. He expects his employees to work quickly and follow his instructions without question. He becomes easily frustrated by mistakes and openly criticizes the performance of his employees. He often raises his voice, uses intimidation, and can become physically aggressive when angered. He rarely praises his employees.
+
 
 ### 3.1 Valence trajectories
 
 (Attach or paste your plot of Dolores vs Maeve valence over time)
+Your answer: We executed 3 runs with the negativity bias enabled. The plot below shows the first run with the negativity bias enabled as well as the run without negativity bias enabled of exercise 2. We chose not to show the mean and standard deviation of the 3 negativity bias enabled runs, since both runs are now more comparable (both show one run). Additionally, in 3.5 we can see the consistency of the runs, reducing the need for a mean and standard deviation in the plot.
+
+The graphs: Dolores Abernathy and Maeve Millay, are from excercise 2. The graphs: Dolores Abernathy neg and Maeve Millay neg, have the negativity bias enabled.
+
+![image](../valence_a3.png)
 
 ### 3.2 Descriptive statistics
 
-| Agent               | Overall valence | Thought valence |
-| ------------------- | --------------- | --------------- |
-| Dolores (neg. bias) |                 |                 |
-| Maeve (control)     |                 |                 |
+Your answer: The table below shows the valence mean and standard deviation for overall and thought valence of run 1.
+
+| Agent               | Overall valence| Thought valence|
+| ------------------- | -------------- | -------------- |
+| Dolores (neg. bias) | -1.34 &plusmn; 3.28 | -2.41 &plusmn; 4.72 |
+| Maeve (control)     | -0.55 &plusmn; 2.77 | 0.03 &plusmn; 3.92 |
 
 **Cohen's d:**
+The Cohen's d is calculated using the overall valence mean and standard deviation of negativity bias enabled run 1.
+Cohen's d: -0.26
 
 **Interpretation (small / medium / large effect):**
+The effect is small. This means that Dolores with negativity bias enabled has a valence which is sightly more negative than Maeve (which has no negativity bias enabled).
 
 ### 3.3 Thought description comparison
 
@@ -359,6 +377,8 @@ If your simulation included off-duty hours, answer the following. If not, write 
 Your answer:
 
 ### 3.5 Consistency across runs (if applicable)
+
+Your answer: The table below shows the valence mean, standard deviation and Cohen's d
 
 | Run   | Dolores valence | Maeve valence | Cohen's d |
 | ----- | --------------- | ------------- | --------- |
