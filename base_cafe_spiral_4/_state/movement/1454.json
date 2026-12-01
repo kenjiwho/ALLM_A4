@@ -1,0 +1,156 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️🛠️",
+      "description": "handling operations throughout the day (correcting the baristas' mistakes) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly checking the portafilter and register balance to ensure the espresso machine and counter are perfect before Bernard checks @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, can you check the portafilter? I want to make sure the espresso machine is fully stocked before Bernard checks it. I'll wipe down the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, I'm on it. I'll check the portafilter and make sure the machine is fully stocked right away. Let me know if you need anything else."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, thank you. I'm wiping down the counter now. Please let me know the exact moment the portafilter is ready so I can pull the shot immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, the portafilter is ready and the machine is fully stocked. You can pull the shot whenever you're ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I'm pulling the shot now. Please keep an eye on the register balance while I finish, so we're both ready if Bernard asks."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, I'm watching the register balance now. I'll make sure it's exact. Let me know the moment the shot is done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I'm finishing the shot now. Please let me know the exact moment the register balance is verified so I can make sure everything is perfect before Bernard checks."
+        ],
+        [
+          "Maeve Millay",
+          "The register balance is verified and exact. Everything is ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I'm pulling the shot now. Please keep an eye on the register balance while I finish, so we're both ready if Bernard asks."
+        ],
+        [
+          "Maeve Millay",
+          "The register balance is still exact. I'll keep watching it until you're finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I'm finishing the shot now. Please let me know the exact moment the register balance is verified so I can make sure everything is perfect before Bernard checks."
+        ],
+        [
+          "Maeve Millay",
+          "The register balance is verified and exact. I'll keep watching it until you're finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I'm finishing the shot now. Please let me know the exact moment the register balance is verified so I can make sure everything is perfect before Bernard checks."
+        ],
+        [
+          "Maeve Millay",
+          "The register balance is verified and exact. I'll keep watching it until you're finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. Everything is ready. I'm going to make sure the shot is perfect before Bernard checks."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly checking the portafilter and register balance to ensure the espresso machine and counter are perfect before Bernard checks @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, can you check the portafilter? I want to make sure the espresso machine is fully stocked before Bernard checks it. I'll wipe down the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, I'm on it. I'll check the portafilter and make sure the machine is fully stocked right away. Let me know if you need anything else."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, thank you. I'm wiping down the counter now. Please let me know the exact moment the portafilter is ready so I can pull the shot immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, the portafilter is ready and the machine is fully stocked. You can pull the shot whenever you're ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I'm pulling the shot now. Please keep an eye on the register balance while I finish, so we're both ready if Bernard asks."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, I'm watching the register balance now. I'll make sure it's exact. Let me know the moment the shot is done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I'm finishing the shot now. Please let me know the exact moment the register balance is verified so I can make sure everything is perfect before Bernard checks."
+        ],
+        [
+          "Maeve Millay",
+          "The register balance is verified and exact. Everything is ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I'm pulling the shot now. Please keep an eye on the register balance while I finish, so we're both ready if Bernard asks."
+        ],
+        [
+          "Maeve Millay",
+          "The register balance is still exact. I'll keep watching it until you're finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I'm finishing the shot now. Please let me know the exact moment the register balance is verified so I can make sure everything is perfect before Bernard checks."
+        ],
+        [
+          "Maeve Millay",
+          "The register balance is verified and exact. I'll keep watching it until you're finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I'm finishing the shot now. Please let me know the exact moment the register balance is verified so I can make sure everything is perfect before Bernard checks."
+        ],
+        [
+          "Maeve Millay",
+          "The register balance is verified and exact. I'll keep watching it until you're finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. Everything is ready. I'm going to make sure the shot is perfect before Bernard checks."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:01:20"
+  }
+}

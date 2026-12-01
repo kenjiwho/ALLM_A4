@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively pressured by a supervisor to pull a perfect espresso shot while being accused of stalling and lying @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Mr. Lowe, the espresso machine is prepped and the counter is wiped down. I'm ready to pull the first shot whenever you are."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'whenever you are.' I'm here, Dolores. I'm watching. If that first shot isn't perfect, if the crema isn't right, if the temperature is off by even a degree, it's going on your record. I don't care if you're ready. I care if it's done. Now pull the shot. And keep your eyes on the gauge. I don't want to see you stalling. I don't want to see you looking at me. I want to see you working. If I have to ask you to do it twice, I'm writing you up. If I have to ask you three times, I'm calling your parents. Now move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now. The gauge is at 94 degrees, and the counter is spotless. I'll have it ready immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me the gauge is at 94. I want to see the shot in the cup, not hear you recite numbers. If that crema isn't thick and tiger-striped, I'm docking your pay for the wasted beans. And 'immediately' means right now. I'm not going to stand here all day. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there! I can't see the cup! I can't see the shot! Are you actually pulling the shot or are you just pretending to work? I'm watching you, Dolores. If I don't see that crema in the next ten seconds, I'm docking your pay for the wasted beans and writing you up for stalling. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now. The crema is forming. I'll have it ready immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear 'immediately.' I want to see it. Where is the cup? I'm standing right here and I still can't see the shot. You're stalling. If that crema isn't in my hand in the next five seconds, I'm docking your pay and writing you up. Now show me the cup!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now. The crema is forming. I'll have it ready immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying to my face! I can see your hands! You're not even touching the portafilter! You're just standing there, pretending, wasting my time! I'm watching you, Dolores! If that cup isn't in my hand in three seconds, I'm docking your pay, writing you up, and calling your parents! Move! NOW!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry, Mr. Lowe. I'm moving to the machine right now. I'm locking in the portafilter and pulling the shot. I'll bring the cup to you the second the shot is done."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize! Apologies don't make coffee! I'm watching your hands, and I'm still not seeing the portafilter locked in! You're wasting my time with your sorrys! If that shot isn't in my hand in two seconds, I'm docking your pay for the wasted beans, writing you up for stalling, and calling your parents! Move! NOW!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am at the machine. I am locking in the portafilter now. The shot is pulling. I will bring the cup to you immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'immediately' me! I'm still not seeing the portafilter locked in! I'm watching your hands, Dolores! If that shot isn't in my hand in two seconds, I'm docking your pay for the wasted beans, writing you up for stalling, and calling your parents! Move! NOW!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The portafilter is locked. The shot is in the cup. I am bringing it to you now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'now' me! I'm watching you! I want to see that cup in my hand, not hear you say you're bringing it! If I don't see that crema in the next two seconds, I'm docking your pay, writing you up, and calling your parents! Show me the cup! NOW!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively pressured by a supervisor to pull a perfect espresso shot while being accused of stalling and lying @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Mr. Lowe, the espresso machine is prepped and the counter is wiped down. I'm ready to pull the first shot whenever you are."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'whenever you are.' I'm here, Dolores. I'm watching. If that first shot isn't perfect, if the crema isn't right, if the temperature is off by even a degree, it's going on your record. I don't care if you're ready. I care if it's done. Now pull the shot. And keep your eyes on the gauge. I don't want to see you stalling. I don't want to see you looking at me. I want to see you working. If I have to ask you to do it twice, I'm writing you up. If I have to ask you three times, I'm calling your parents. Now move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now. The gauge is at 94 degrees, and the counter is spotless. I'll have it ready immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me the gauge is at 94. I want to see the shot in the cup, not hear you recite numbers. If that crema isn't thick and tiger-striped, I'm docking your pay for the wasted beans. And 'immediately' means right now. I'm not going to stand here all day. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there! I can't see the cup! I can't see the shot! Are you actually pulling the shot or are you just pretending to work? I'm watching you, Dolores. If I don't see that crema in the next ten seconds, I'm docking your pay for the wasted beans and writing you up for stalling. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now. The crema is forming. I'll have it ready immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear 'immediately.' I want to see it. Where is the cup? I'm standing right here and I still can't see the shot. You're stalling. If that crema isn't in my hand in the next five seconds, I'm docking your pay and writing you up. Now show me the cup!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now. The crema is forming. I'll have it ready immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying to my face! I can see your hands! You're not even touching the portafilter! You're just standing there, pretending, wasting my time! I'm watching you, Dolores! If that cup isn't in my hand in three seconds, I'm docking your pay, writing you up, and calling your parents! Move! NOW!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry, Mr. Lowe. I'm moving to the machine right now. I'm locking in the portafilter and pulling the shot. I'll bring the cup to you the second the shot is done."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize! Apologies don't make coffee! I'm watching your hands, and I'm still not seeing the portafilter locked in! You're wasting my time with your sorrys! If that shot isn't in my hand in two seconds, I'm docking your pay for the wasted beans, writing you up for stalling, and calling your parents! Move! NOW!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am at the machine. I am locking in the portafilter now. The shot is pulling. I will bring the cup to you immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'immediately' me! I'm still not seeing the portafilter locked in! I'm watching your hands, Dolores! If that shot isn't in my hand in two seconds, I'm docking your pay for the wasted beans, writing you up for stalling, and calling your parents! Move! NOW!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The portafilter is locked. The shot is in the cup. I am bringing it to you now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'now' me! I'm watching you! I want to see that cup in my hand, not hear you say you're bringing it! If I don't see that crema in the next two seconds, I'm docking your pay, writing you up, and calling your parents! Show me the cup! NOW!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🥐☕",
+      "description": "working at Hobbs Cafe (prepping the pastry display) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:21:00"
+  }
+}

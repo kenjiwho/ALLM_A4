@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively pressured by a manager to pull a perfect espresso shot and verify the temperature before opening, while repeatedly threatening pay deductions and termination @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Abernathy! Stop standing there like a statue and get to the register! We're open in twenty minutes and I want that first shot pulled before the counter is even wiped. If you hesitate, I'm docking your pay. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it. I'll have the shot pulled immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'have' it pulled, pull it! I want to see the machine running before I finish counting the register. If that shot isn't in the cup in thirty seconds, you're writing your resignation right now. Move your feet!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm moving to the machine now. I'll have the shot pulled in thirty seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me you're 'on it.' I want to see the shot in the cup before I finish counting the register. If that machine isn't running in the next ten seconds, I'm docking your pay and writing you up. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am at the machine now. The shot is pulling."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't hear the machine! Are you actually pulling the shot or just pretending? I want to see the crema in that cup before I finish counting this register. If that shot isn't perfect, you're done. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm at the machine, sir. The shot is pulling now. I'll check the crema immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see the crema! You're stalling again, aren't you? I can see you fiddling with the gauge instead of pulling the shot. If that coffee isn't in the cup at exactly 94 degrees in the next ten seconds, I'm docking your pay and writing you up. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am not stalling, sir. The shot is pulling right now. I will check the temperature and the crema immediately. I will have it perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'check' it! I want to see it! If that cup isn't on the counter in five seconds, I'm docking your pay and writing you up. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The cup is on the counter now. I'm checking the temperature and crema immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see the cup! You're lying to my face! I want to see that temperature gauge read exactly 94 degrees, not 93, not 95, in the next five seconds or I'm docking your pay and writing you up. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "The gauge is at 94 degrees, sir. The cup is right here on the counter."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me it's at 94 degrees, show me! I want to see that gauge with my own eyes, not hear your excuses. If I don't see it, you're fired. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am turning the gauge toward you, sir. It is at 94 degrees. The cup is right here."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively pressured by a manager to pull a perfect espresso shot and verify the temperature before opening, while repeatedly threatening pay deductions and termination @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Abernathy! Stop standing there like a statue and get to the register! We're open in twenty minutes and I want that first shot pulled before the counter is even wiped. If you hesitate, I'm docking your pay. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it. I'll have the shot pulled immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'have' it pulled, pull it! I want to see the machine running before I finish counting the register. If that shot isn't in the cup in thirty seconds, you're writing your resignation right now. Move your feet!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm moving to the machine now. I'll have the shot pulled in thirty seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me you're 'on it.' I want to see the shot in the cup before I finish counting the register. If that machine isn't running in the next ten seconds, I'm docking your pay and writing you up. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am at the machine now. The shot is pulling."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't hear the machine! Are you actually pulling the shot or just pretending? I want to see the crema in that cup before I finish counting this register. If that shot isn't perfect, you're done. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm at the machine, sir. The shot is pulling now. I'll check the crema immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see the crema! You're stalling again, aren't you? I can see you fiddling with the gauge instead of pulling the shot. If that coffee isn't in the cup at exactly 94 degrees in the next ten seconds, I'm docking your pay and writing you up. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am not stalling, sir. The shot is pulling right now. I will check the temperature and the crema immediately. I will have it perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'check' it! I want to see it! If that cup isn't on the counter in five seconds, I'm docking your pay and writing you up. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The cup is on the counter now. I'm checking the temperature and crema immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see the cup! You're lying to my face! I want to see that temperature gauge read exactly 94 degrees, not 93, not 95, in the next five seconds or I'm docking your pay and writing you up. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "The gauge is at 94 degrees, sir. The cup is right here on the counter."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me it's at 94 degrees, show me! I want to see that gauge with my own eyes, not hear your excuses. If I don't see it, you're fired. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am turning the gauge toward you, sir. It is at 94 degrees. The cup is right here."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕️💵",
+      "description": "working at Hobbs Cafe (checking the register) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:30:20"
+  }
+}

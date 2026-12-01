@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciato": "☕🧹",
+      "description": "opening Hobbs Cafe and managing operations (checking the cafe floor cleanliness) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a quiet, fast coffee preparation to ensure the first cup is perfect before Bernard arrives @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, are you ready to start the machine? Bernard is going to be here any minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm ready. I'll start it now. We need to have that first cup perfect before he gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. Let's keep it quiet and fast. I'll watch the door."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes. I'll keep the beans ready and make sure the first cup is perfect. Let's keep it quiet and fast."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll keep the milk chilled and watch the temperature. We need to be perfect."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll keep the beans ready and make sure the first cup is perfect. Let's keep it quiet and fast."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll keep the milk chilled and watch the temperature. We need to be perfect."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes. I'll keep the beans ready and make sure the first cup is perfect. Let's keep it quiet and fast."
+        ],
+        [
+          "Maeve Millay",
+          "I see him coming. Stay quiet and keep the machine steady. We'll get through this."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm watching the machine. I'll have the first cup ready in ninety seconds. Stay quiet."
+        ],
+        [
+          "Maeve Millay",
+          "I see him. Stay quiet and keep the machine steady. We'll get through this."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm watching the machine. I'll have the first cup ready in ninety seconds. Stay quiet."
+        ],
+        [
+          "Maeve Millay",
+          "I see him. Stay quiet and keep the machine steady. We'll get through this."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm watching the machine. I'll have the first cup ready in ninety seconds. Stay quiet."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'm watching the door. Let's make sure this first cup is perfect."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes. I'll keep the beans ready and make sure the first cup is perfect. Let's keep it quiet and fast."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a quiet, fast coffee preparation to ensure the first cup is perfect before Bernard arrives @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, are you ready to start the machine? Bernard is going to be here any minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm ready. I'll start it now. We need to have that first cup perfect before he gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. Let's keep it quiet and fast. I'll watch the door."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes. I'll keep the beans ready and make sure the first cup is perfect. Let's keep it quiet and fast."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll keep the milk chilled and watch the temperature. We need to be perfect."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll keep the beans ready and make sure the first cup is perfect. Let's keep it quiet and fast."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll keep the milk chilled and watch the temperature. We need to be perfect."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes. I'll keep the beans ready and make sure the first cup is perfect. Let's keep it quiet and fast."
+        ],
+        [
+          "Maeve Millay",
+          "I see him coming. Stay quiet and keep the machine steady. We'll get through this."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm watching the machine. I'll have the first cup ready in ninety seconds. Stay quiet."
+        ],
+        [
+          "Maeve Millay",
+          "I see him. Stay quiet and keep the machine steady. We'll get through this."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm watching the machine. I'll have the first cup ready in ninety seconds. Stay quiet."
+        ],
+        [
+          "Maeve Millay",
+          "I see him. Stay quiet and keep the machine steady. We'll get through this."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm watching the machine. I'll have the first cup ready in ninety seconds. Stay quiet."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'm watching the door. Let's make sure this first cup is perfect."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes. I'll keep the beans ready and make sure the first cup is perfect. Let's keep it quiet and fast."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:09:00"
+  }
+}

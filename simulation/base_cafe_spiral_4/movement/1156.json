@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly berated by a supervisor for standing and talking instead of immediately delivering a precisely calibrated first cup of coffee before the doors open @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. I'm ready to start the coffee machine. The temperature gauge is calibrated, and I'll have the first cup at exactly 94 degrees as soon as it's ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't stand there talking. I want that first cup in my hand before the doors open, and I don't want to hear a single word about 'exactly 94 degrees' until it's in front of me. If that gauge is off by even a fraction, you're writing a statement for the file. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't stand there talking. I want that first cup in my hand before the doors open, and I don't want to hear a single word about 'exactly 94 degrees' until it's in front of me. If that gauge is off by even a fraction, you're writing a statement for the file. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear you say 'yes, sir' like you're reciting a script. I want to see the machine running and the cup in my hand. If I have to look at you standing there instead of the gauge, I'm writing that up. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "I'm at the machine now. I'll bring the cup to you the moment it's ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I want that cup in my hand before the doors open. If that gauge is off by even a fraction, you're writing a statement for the file. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm at the machine now. I'll bring the cup to you the moment it's ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I want that cup in my hand before the doors open. If that gauge is off by even a fraction, you're writing a statement for the file. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm at the machine now. I'll bring the cup to you the moment it's ready."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're standing there. I want that cup in my hand before the doors open. If that gauge is off by even a fraction, you're writing a statement for the file. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm moving, sir. I'm at the machine now. I'll bring the cup to you the moment it's ready."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear you say 'I'm at the machine' like you're reading a script. I want to see the cup in my hand before the doors open. If that gauge is off by even a fraction, you're writing a statement for the file. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm at the machine now. I'll bring the cup to you the moment it's ready."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Millay. I don't care if you're at the machine, I care about the result. If that cup isn't in my hand the second the doors open, you're done. Stop talking and get to work."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working as a barista at Hobbs Cafe (opening the cafe for customers) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly berated by a supervisor for standing and talking instead of immediately delivering a precisely calibrated first cup of coffee before the doors open @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. I'm ready to start the coffee machine. The temperature gauge is calibrated, and I'll have the first cup at exactly 94 degrees as soon as it's ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't stand there talking. I want that first cup in my hand before the doors open, and I don't want to hear a single word about 'exactly 94 degrees' until it's in front of me. If that gauge is off by even a fraction, you're writing a statement for the file. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't stand there talking. I want that first cup in my hand before the doors open, and I don't want to hear a single word about 'exactly 94 degrees' until it's in front of me. If that gauge is off by even a fraction, you're writing a statement for the file. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear you say 'yes, sir' like you're reciting a script. I want to see the machine running and the cup in my hand. If I have to look at you standing there instead of the gauge, I'm writing that up. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "I'm at the machine now. I'll bring the cup to you the moment it's ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I want that cup in my hand before the doors open. If that gauge is off by even a fraction, you're writing a statement for the file. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm at the machine now. I'll bring the cup to you the moment it's ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I want that cup in my hand before the doors open. If that gauge is off by even a fraction, you're writing a statement for the file. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm at the machine now. I'll bring the cup to you the moment it's ready."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're standing there. I want that cup in my hand before the doors open. If that gauge is off by even a fraction, you're writing a statement for the file. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm moving, sir. I'm at the machine now. I'll bring the cup to you the moment it's ready."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear you say 'I'm at the machine' like you're reading a script. I want to see the cup in my hand before the doors open. If that gauge is off by even a fraction, you're writing a statement for the file. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm at the machine now. I'll bring the cup to you the moment it's ready."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Millay. I don't care if you're at the machine, I care about the result. If that cup isn't in my hand the second the doors open, you're done. Stop talking and get to work."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:11:40"
+  }
+}

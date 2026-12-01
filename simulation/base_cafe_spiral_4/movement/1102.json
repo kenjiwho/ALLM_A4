@@ -1,0 +1,156 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "managing the cafe and monitoring the work of his baristas (cleaning the barista workstation) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the preparation of a latte by maintaining the milk at exactly 140 degrees so it can be delivered to Bernard before he finishes the register @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I'm here. Is the machine ready, or do we need to start it now?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just putting on my apron. The machine is warming up, but I need to get the first cup ready for Bernard before he finishes the register. Can you check the milk temperature? It has to be exactly 140 degrees."
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it. I'll check the milk temperature right now. Just let me know when the first cup is ready so we can get it to Bernard before he loses his patience."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'll keep the beans ready and watch the first cup. Please keep the milk at exactly 140 degrees so we can get it to Bernard before he finishes the register."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I'll keep the milk at exactly 140 degrees and watch the temperature gauge. Let me know the second you need me to pour."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I'll have the beans ready and the first cup pulled as soon as the machine is at temperature. Please keep the milk at exactly 140 degrees so we can get it to Bernard before he finishes the register."
+        ],
+        [
+          "Maeve Millay",
+          "I've got it. I'll keep the milk at exactly 140 degrees and watch the gauge. Let me know the second you need me to pour."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I'm starting the first pull now. Please keep the milk at exactly 140 degrees and let me know the second it's ready to pour."
+        ],
+        [
+          "Maeve Millay",
+          "It's at 140 degrees and ready to pour. I'm standing by."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I'm pouring the latte now. Please keep an eye on the temperature gauge and make sure it stays at exactly 140 degrees. I need to get this to Bernard before he finishes the register."
+        ],
+        [
+          "Maeve Millay",
+          "I'm watching the gauge. It's holding steady at 140 degrees. Take your time with the pour, but keep it quick. We need to get this to Bernard before he finishes the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm pouring now. Please keep the milk at exactly 140 degrees and let me know the second it's ready to pour."
+        ],
+        [
+          "Maeve Millay",
+          "It's holding at 140 degrees. Take your time with the pour, but keep it quick. We need to get this to Bernard before he finishes the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "I've got it. The latte is done and ready to go. Let's get it to Bernard before he finishes the register."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I'll grab the tray and watch the door. Let's get this to Bernard before he finishes the register."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the preparation of a latte by maintaining the milk at exactly 140 degrees so it can be delivered to Bernard before he finishes the register @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I'm here. Is the machine ready, or do we need to start it now?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just putting on my apron. The machine is warming up, but I need to get the first cup ready for Bernard before he finishes the register. Can you check the milk temperature? It has to be exactly 140 degrees."
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it. I'll check the milk temperature right now. Just let me know when the first cup is ready so we can get it to Bernard before he loses his patience."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'll keep the beans ready and watch the first cup. Please keep the milk at exactly 140 degrees so we can get it to Bernard before he finishes the register."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I'll keep the milk at exactly 140 degrees and watch the temperature gauge. Let me know the second you need me to pour."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I'll have the beans ready and the first cup pulled as soon as the machine is at temperature. Please keep the milk at exactly 140 degrees so we can get it to Bernard before he finishes the register."
+        ],
+        [
+          "Maeve Millay",
+          "I've got it. I'll keep the milk at exactly 140 degrees and watch the gauge. Let me know the second you need me to pour."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I'm starting the first pull now. Please keep the milk at exactly 140 degrees and let me know the second it's ready to pour."
+        ],
+        [
+          "Maeve Millay",
+          "It's at 140 degrees and ready to pour. I'm standing by."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I'm pouring the latte now. Please keep an eye on the temperature gauge and make sure it stays at exactly 140 degrees. I need to get this to Bernard before he finishes the register."
+        ],
+        [
+          "Maeve Millay",
+          "I'm watching the gauge. It's holding steady at 140 degrees. Take your time with the pour, but keep it quick. We need to get this to Bernard before he finishes the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm pouring now. Please keep the milk at exactly 140 degrees and let me know the second it's ready to pour."
+        ],
+        [
+          "Maeve Millay",
+          "It's holding at 140 degrees. Take your time with the pour, but keep it quick. We need to get this to Bernard before he finishes the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "I've got it. The latte is done and ready to go. Let's get it to Bernard before he finishes the register."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I'll grab the tray and watch the door. Let's get this to Bernard before he finishes the register."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:02:40"
+  }
+}

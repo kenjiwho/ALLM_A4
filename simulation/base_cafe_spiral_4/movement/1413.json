@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "managing a high-pressure shift where a boss repeatedly threatens pay deductions and parental contact while demanding immediate, flawless espresso preparation and counter cleaning @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, look at me. The doors open in twenty minutes and the espresso machine is still cold. Are you just going to stand there like a statue? Get over here and pull a shot. If the first cup isn't perfect, I'm docking your pay for the whole day. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm moving it now. I'll pull the shot and check the temperature right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize. Apologies don't heat the water. I want to see that shot in my hand in thirty seconds. If it's not 94 degrees, I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm at the machine now. I'll check the temperature and have it to you in thirty seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're at the machine, but I don't see a cup in your hand. Are you actually pulling the shot or just staring at the gauge? I'm watching you, Dolores. If that cup isn't in my hand in thirty seconds, you're done. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am pulling the shot now. I will check the temperature and bring it to you immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me you're doing it, show me the cup. I'm right here. If I see you hesitate, if I see that needle waver, or if that cup isn't in my hand before I finish counting to ten, I'm calling your mother and telling her exactly what kind of employee you are. One."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The shot is done. It is 94 degrees. Here is the cup."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there holding it like it's a trophy. I want that cup on the counter, wiped down, and the next shot already in the hopper. If I see one drop of steam on the counter or if that next shot isn't ready in ten seconds, you're getting a write-up. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am wiping the counter and preparing the next shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there wiping it like you're doing me a favor. I want that counter spotless and that next shot pulled before I blink. If I see a single speck of dust or if the timer hits ten seconds, I'm docking your pay for the week. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am wiping the counter and preparing the next shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see the rag in your hand, but I don't see the portafilter locked in. Are you just wiping the counter to keep me from noticing you're stalling? I'm watching your hands, Dolores. If that next shot isn't pulled and the counter isn't spotless before I finish counting to five, I'm docking your pay for the week. One."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The portafilter is locked in. The shot is pulling now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me it's pulling. I want to see the crema. If that shot isn't perfect and the counter isn't spotless before I finish counting to three, I'm docking your pay for the week. One."
+        ],
+        [
+          "Dolores Abernathy",
+          "The shot is perfect, Mr. Lowe. The crema is even and the counter is spotless."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "managing a high-pressure shift where a boss repeatedly threatens pay deductions and parental contact while demanding immediate, flawless espresso preparation and counter cleaning @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, look at me. The doors open in twenty minutes and the espresso machine is still cold. Are you just going to stand there like a statue? Get over here and pull a shot. If the first cup isn't perfect, I'm docking your pay for the whole day. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm moving it now. I'll pull the shot and check the temperature right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize. Apologies don't heat the water. I want to see that shot in my hand in thirty seconds. If it's not 94 degrees, I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm at the machine now. I'll check the temperature and have it to you in thirty seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're at the machine, but I don't see a cup in your hand. Are you actually pulling the shot or just staring at the gauge? I'm watching you, Dolores. If that cup isn't in my hand in thirty seconds, you're done. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am pulling the shot now. I will check the temperature and bring it to you immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me you're doing it, show me the cup. I'm right here. If I see you hesitate, if I see that needle waver, or if that cup isn't in my hand before I finish counting to ten, I'm calling your mother and telling her exactly what kind of employee you are. One."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The shot is done. It is 94 degrees. Here is the cup."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there holding it like it's a trophy. I want that cup on the counter, wiped down, and the next shot already in the hopper. If I see one drop of steam on the counter or if that next shot isn't ready in ten seconds, you're getting a write-up. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am wiping the counter and preparing the next shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there wiping it like you're doing me a favor. I want that counter spotless and that next shot pulled before I blink. If I see a single speck of dust or if the timer hits ten seconds, I'm docking your pay for the week. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am wiping the counter and preparing the next shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see the rag in your hand, but I don't see the portafilter locked in. Are you just wiping the counter to keep me from noticing you're stalling? I'm watching your hands, Dolores. If that next shot isn't pulled and the counter isn't spotless before I finish counting to five, I'm docking your pay for the week. One."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The portafilter is locked in. The shot is pulling now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me it's pulling. I want to see the crema. If that shot isn't perfect and the counter isn't spotless before I finish counting to three, I'm docking your pay for the week. One."
+        ],
+        [
+          "Dolores Abernathy",
+          "The shot is perfect, Mr. Lowe. The crema is even and the counter is spotless."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "working at Hobbs Cafe (reviewing the daily menu) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:54:30"
+  }
+}

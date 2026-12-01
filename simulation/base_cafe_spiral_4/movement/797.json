@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly nagged by a demanding boss to start the coffee machine, check the temperature gauge, and bring a perfect cup before opening the shop @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "You're still out there? I see you walking like you've got all the time in the world. Get in here and start that machine. We open in twenty minutes and I'm not waiting around for you to finish your morning stroll."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I'm sorry, I'm coming in right now. I'll have the machine up and running immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'right now' me. I want to see that steam wand hissing before I even think about opening the doors. Get in here and get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm inside now. I'll start the machine immediately and have it ready for you."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'immediately' me either. I want to see that steam wand hissing before I even think about opening the doors. Get in here and get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm at the machine now. The steam wand is hissing. I'll have the first cup ready before you open the doors."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'ready' me. I want to taste it. If it's not perfect, I'm docking your pay. Get it to me."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm bringing it to you now. I'll make sure it's perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to taste it yet. I want to see the temperature on the gauge. If it's not exactly 94 degrees, I'm docking your pay. Get it to me."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm checking the gauge now. It's at 94 degrees. I'll keep it steady."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'steady' me. I want to taste it now. If it's not perfect, I'm docking your pay. Get it to me."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm bringing it to you now. I'll make sure it's perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to taste it yet. I want to see the temperature on the gauge. If it's not exactly 94 degrees, I'm docking your pay. Get it to me."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm at the machine now. The gauge is at 94 degrees. I'll bring it to you."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'bring it to me' me. I want to see the temperature on the gauge. If it's not exactly 94 degrees, I'm docking your pay. Get it to me."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm at the machine now. The gauge is at 94 degrees. I'll bring it to you."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕🥐",
+      "description": "working as a barista at Hobbs Cafe (restocking the pastry case) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly nagged by a demanding boss to start the coffee machine, check the temperature gauge, and bring a perfect cup before opening the shop @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "You're still out there? I see you walking like you've got all the time in the world. Get in here and start that machine. We open in twenty minutes and I'm not waiting around for you to finish your morning stroll."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I'm sorry, I'm coming in right now. I'll have the machine up and running immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'right now' me. I want to see that steam wand hissing before I even think about opening the doors. Get in here and get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm inside now. I'll start the machine immediately and have it ready for you."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'immediately' me either. I want to see that steam wand hissing before I even think about opening the doors. Get in here and get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm at the machine now. The steam wand is hissing. I'll have the first cup ready before you open the doors."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'ready' me. I want to taste it. If it's not perfect, I'm docking your pay. Get it to me."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm bringing it to you now. I'll make sure it's perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to taste it yet. I want to see the temperature on the gauge. If it's not exactly 94 degrees, I'm docking your pay. Get it to me."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm checking the gauge now. It's at 94 degrees. I'll keep it steady."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'steady' me. I want to taste it now. If it's not perfect, I'm docking your pay. Get it to me."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm bringing it to you now. I'll make sure it's perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to taste it yet. I want to see the temperature on the gauge. If it's not exactly 94 degrees, I'm docking your pay. Get it to me."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm at the machine now. The gauge is at 94 degrees. I'll bring it to you."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'bring it to me' me. I want to see the temperature on the gauge. If it's not exactly 94 degrees, I'm docking your pay. Get it to me."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm at the machine now. The gauge is at 94 degrees. I'll bring it to you."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:11:50"
+  }
+}

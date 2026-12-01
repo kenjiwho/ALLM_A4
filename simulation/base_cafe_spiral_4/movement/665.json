@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being pressured by Bernard Lowe to prepare the first espresso before the register is set, while repeatedly promising to meet his increasingly strict deadlines and facing threats of pay docking and termination if he hesitates or fails to deliver a perfect cup @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. The coffee bean supply is checked and the espresso machine is warming up. I'll have the first cup ready for you as soon as it's perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Perfect? Perfect is a luxury we can't afford with the doors locked and the clock ticking. I don't want a 'perfect' cup, I want a cup that's ready before the first customer's feet hit the floor. Stop standing there and get your hands on that machine. If this first cup isn't out of that spout in the next two minutes, you're going to have a lot of explaining to do."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there nodding like a headless chicken. I want to see that machine running and the first cup in my hand. If I have to ask you again, I'm docking your pay. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm at the machine now. The first cup will be ready in two minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Two minutes? You've got ninety seconds. I'm watching the clock, not you. If that cup isn't in my hand before I finish setting up the register, I'm writing you up and docking your pay. Now get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling the shot now. It will be in your hand before the register is set."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me. Show me. I'm watching that register, and I'm watching that spout. If I see you hesitate, I'm docking your pay. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am pulling the shot now. It will be in your hand before the register is set."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me. Show me. I'm watching that register, and I'm watching that spout. If I see you hesitate, I'm docking your pay. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am pulling the shot now. It will be in your hand before the register is set."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not listening to your promises, I'm listening to the machine. If I hear that spout hiss before I finish this register, we're done here. If I don't, you're explaining why I should keep you on this payroll. Don't make me come over there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The shot is pulling now. It will be in your hand before the register is set."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not listening to your promises, I'm listening to the machine. If I hear that spout hiss before I finish this register, we're done here. If I don't, you're explaining why I should keep you on this payroll. Don't make me come over there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm not hesitating. I'm just making sure the temperature is exactly right so it doesn't burn. It will be in your hand before the register is set."
+        ],
+        [
+          "Bernard Lowe",
+          "Temperature? You don't get to make excuses about temperature when the clock is bleeding out. If that cup isn't perfect, you're explaining it to me after closing. Don't let me have to come over there. Move."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being pressured by Bernard Lowe to prepare the first espresso before the register is set, while repeatedly promising to meet his increasingly strict deadlines and facing threats of pay docking and termination if he hesitates or fails to deliver a perfect cup @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. The coffee bean supply is checked and the espresso machine is warming up. I'll have the first cup ready for you as soon as it's perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Perfect? Perfect is a luxury we can't afford with the doors locked and the clock ticking. I don't want a 'perfect' cup, I want a cup that's ready before the first customer's feet hit the floor. Stop standing there and get your hands on that machine. If this first cup isn't out of that spout in the next two minutes, you're going to have a lot of explaining to do."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there nodding like a headless chicken. I want to see that machine running and the first cup in my hand. If I have to ask you again, I'm docking your pay. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm at the machine now. The first cup will be ready in two minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Two minutes? You've got ninety seconds. I'm watching the clock, not you. If that cup isn't in my hand before I finish setting up the register, I'm writing you up and docking your pay. Now get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling the shot now. It will be in your hand before the register is set."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me. Show me. I'm watching that register, and I'm watching that spout. If I see you hesitate, I'm docking your pay. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am pulling the shot now. It will be in your hand before the register is set."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me. Show me. I'm watching that register, and I'm watching that spout. If I see you hesitate, I'm docking your pay. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am pulling the shot now. It will be in your hand before the register is set."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not listening to your promises, I'm listening to the machine. If I hear that spout hiss before I finish this register, we're done here. If I don't, you're explaining why I should keep you on this payroll. Don't make me come over there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The shot is pulling now. It will be in your hand before the register is set."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not listening to your promises, I'm listening to the machine. If I hear that spout hiss before I finish this register, we're done here. If I don't, you're explaining why I should keep you on this payroll. Don't make me come over there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm not hesitating. I'm just making sure the temperature is exactly right so it doesn't burn. It will be in your hand before the register is set."
+        ],
+        [
+          "Bernard Lowe",
+          "Temperature? You don't get to make excuses about temperature when the clock is bleeding out. If that cup isn't perfect, you're explaining it to me after closing. Don't let me have to come over there. Move."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        25
+      ],
+      "pronunciato": "☕",
+      "description": "having breakfast (drinking coffee) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:49:50"
+  }
+}

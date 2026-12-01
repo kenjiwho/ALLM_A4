@@ -1,0 +1,84 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "being reprimanded by his supervisor for arriving late to his shift and being ordered to start the coffee machine immediately @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. I'm just finishing up breakfast and will be ready to start my shift right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Breakfast? It's almost eight, Maeve. Get behind the counter and start the machine. We don't have all day."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm sorry. I'll get behind the counter and start the machine right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself. Get the machine running and get the coffee ready before the doors open. I don't want to hear another word about breakfast."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm heading to the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep your voice down and your hands moving. If that machine isn't up and running in two minutes, I'm docking your pay."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕🔑",
+      "description": "working as a barista at Hobbs Cafe (unlocking the cafe door) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "being reprimanded by his supervisor for arriving late to his shift and being ordered to start the coffee machine immediately @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. I'm just finishing up breakfast and will be ready to start my shift right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Breakfast? It's almost eight, Maeve. Get behind the counter and start the machine. We don't have all day."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm sorry. I'll get behind the counter and start the machine right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself. Get the machine running and get the coffee ready before the doors open. I don't want to hear another word about breakfast."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm heading to the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep your voice down and your hands moving. If that machine isn't up and running in two minutes, I'm docking your pay."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:10:20"
+  }
+}

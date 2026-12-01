@@ -1,0 +1,124 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        73,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "opening Hobbs Cafe and managing operations (checking the milk refrigerators) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "preparing a first cup of coffee quickly and quietly to avoid Bernard's reaction @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "I'm here. I'll check the milk and keep the machine running smoothly while you measure the beans. We need to get this done quickly and quietly so Bernard doesn't have a fit."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'll get the beans ready. Just keep an eye on the temperature; Bernard is watching us."
+        ],
+        [
+          "Maeve Millay",
+          "I'll keep an eye on the temperature and make sure the milk stays chilled. Let's get this done before the doors open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I'm measuring the beans now. We have to be perfect this time; Bernard is not in the mood for mistakes."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I'll keep the milk chilled and monitor the machine's temperature. Let's make sure everything is perfect before the doors open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I've got the beans measured. The machine is warming up. Let's make sure the first cup is perfect for Bernard."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I'll start the first cup now. Keep the beans ready and let's make sure it's perfect."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm ready. Let's get this done quickly and quietly."
+        ],
+        [
+          "Maeve Millay",
+          "I'm starting it now. Keep the beans ready. Let's get this done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'll keep the beans ready. Let's make sure this first cup is perfect."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I'll keep an eye on it. Let's get this done."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "preparing a first cup of coffee quickly and quietly to avoid Bernard's reaction @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "I'm here. I'll check the milk and keep the machine running smoothly while you measure the beans. We need to get this done quickly and quietly so Bernard doesn't have a fit."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'll get the beans ready. Just keep an eye on the temperature; Bernard is watching us."
+        ],
+        [
+          "Maeve Millay",
+          "I'll keep an eye on the temperature and make sure the milk stays chilled. Let's get this done before the doors open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I'm measuring the beans now. We have to be perfect this time; Bernard is not in the mood for mistakes."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I'll keep the milk chilled and monitor the machine's temperature. Let's make sure everything is perfect before the doors open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I've got the beans measured. The machine is warming up. Let's make sure the first cup is perfect for Bernard."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I'll start the first cup now. Keep the beans ready and let's make sure it's perfect."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm ready. Let's get this done quickly and quietly."
+        ],
+        [
+          "Maeve Millay",
+          "I'm starting it now. Keep the beans ready. Let's get this done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'll keep the beans ready. Let's make sure this first cup is perfect."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I'll keep an eye on it. Let's get this done."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:38:00"
+  }
+}

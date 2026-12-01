@@ -1,0 +1,124 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being pressured by a demanding supervisor to prepare a perfect cup of coffee in exactly sixty seconds at precisely 94 degrees @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "The machine is at temperature, Mr. Lowe. The first cup is ready in ninety seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "Ninety seconds? That's too long. I want it in sixty. And don't you dare let it burn. I'm watching you, Abernathy."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. Sixty seconds. I will make sure it is perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Sixty seconds, Abernathy. Not sixty-one. And if that cup is anything less than perfect, you're off the clock. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'm on it. The first cup will be in your hand in sixty seconds, and it will be perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "I hope you mean what you say, Abernathy. I'm not going to stand here all day. Get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'm starting now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear 'I'm on it,' Abernathy. I want to see the cup. If that machine is not at exactly 94 degrees, you're done. I'm watching the gauge."
+        ],
+        [
+          "Dolores Abernathy",
+          "The machine is at exactly 94 degrees, Mr. Lowe. The cup will be in your hand in sixty seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't care what the gauge says until I see the cup, Abernathy. If that coffee is even one degree off, I'm docking your pay. Get out of my sight and do your job."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I am making the cup now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being pressured by a demanding supervisor to prepare a perfect cup of coffee in exactly sixty seconds at precisely 94 degrees @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "The machine is at temperature, Mr. Lowe. The first cup is ready in ninety seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "Ninety seconds? That's too long. I want it in sixty. And don't you dare let it burn. I'm watching you, Abernathy."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. Sixty seconds. I will make sure it is perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Sixty seconds, Abernathy. Not sixty-one. And if that cup is anything less than perfect, you're off the clock. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'm on it. The first cup will be in your hand in sixty seconds, and it will be perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "I hope you mean what you say, Abernathy. I'm not going to stand here all day. Get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'm starting now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear 'I'm on it,' Abernathy. I want to see the cup. If that machine is not at exactly 94 degrees, you're done. I'm watching the gauge."
+        ],
+        [
+          "Dolores Abernathy",
+          "The machine is at exactly 94 degrees, Mr. Lowe. The cup will be in your hand in sixty seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't care what the gauge says until I see the cup, Abernathy. If that coffee is even one degree off, I'm docking your pay. Get out of my sight and do your job."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I am making the cup now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        72,
+        23
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (checking the route to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:17:30"
+  }
+}

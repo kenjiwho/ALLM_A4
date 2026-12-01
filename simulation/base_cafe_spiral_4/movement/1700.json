@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "📋⏰",
+      "description": "handling operations throughout the day (organizing the order queue) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating drink preparation, queue management, and register monitoring before Bernard checks the counter @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, are the first drinks ready? I'm setting up the order queue, but I need to make sure we're in sync before Bernard checks the counter."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, the first drinks are ready. I've checked the temperature and the counter is clean. I'll take the espresso while you handle the queue, okay? Let's keep it steady."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll start the queue. Keep an eye on the register balance, just in case Bernard asks. We need everything exact."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll watch the register balance and keep the counter clean. Let's make sure everything is exact before Bernard checks."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I'll keep the queue moving and watch the register. Let's get through this."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating drink preparation, queue management, and register monitoring before Bernard checks the counter @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, are the first drinks ready? I'm setting up the order queue, but I need to make sure we're in sync before Bernard checks the counter."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, the first drinks are ready. I've checked the temperature and the counter is clean. I'll take the espresso while you handle the queue, okay? Let's keep it steady."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll start the queue. Keep an eye on the register balance, just in case Bernard asks. We need everything exact."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll watch the register balance and keep the counter clean. Let's make sure everything is exact before Bernard checks."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I'll keep the queue moving and watch the register. Let's get through this."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:42:20"
+  }
+}

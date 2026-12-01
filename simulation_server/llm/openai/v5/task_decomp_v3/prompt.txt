@@ -56,6 +56,10 @@ Break down the current activity for **{{ .Persona.Name }}** into sub-tasks.
     - Do NOT include the persona name.
     - Do NOT include the word "is".
     - Do NOT include a subject or full sentence.
+7.  **Self Awareness:** Be aware of company roles, if planning is for the manager, he can not pressure himself in third person to do something.
+8.  **Breaks:** Include two meal breaks (morning, lunch).
+9.  **Timeliness:** You must be present in Hobbs Cafe at opening time.
+10. **No Redundancy:** If an activity is already planned, think about if the activity needs to be planned again or if it is already completed.
 
 ### OUTPUT FORMAT
 Return exactly one JSON object.

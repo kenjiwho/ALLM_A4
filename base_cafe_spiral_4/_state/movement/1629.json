@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively monitored by a supervisor while preparing and adjusting an espresso machine under threat of pay docking @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Bernard, I'm prepping the pastry display. Do you need anything else?"
+        ],
+        [
+          "Bernard Lowe",
+          "Do you need anything else? You think I'm standing here to watch you arrange croissants? Get the espresso machine stocked and cleaned. If that first shot isn't perfect, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'll get it done right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'right away' me. I want to see that machine running before the first customer walks in. If I have to come over there and check the temperature gauge myself, that's a write-up, not just a pay dock. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're moving, but I'm not done watching. Keep your eyes on the gauge. If that shot comes out sour, I'll be writing your name on the next memo."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm watching the gauge."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. If that shot isn't perfect, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me you're pulling it. I'm watching. If that crema isn't perfect, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm checking the crema."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me you're checking it. I'm standing right here. If that crema isn't perfect, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm adjusting the grind now."
+        ],
+        [
+          "Bernard Lowe",
+          "Adjusting the grind? Who gave you permission to touch the grind? You're supposed to be pulling the shot, not experimenting. If that espresso comes out wrong because you changed the settings, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "No, sir. I'm reverting the grind setting now. I'm pulling the shot."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me you're reverting it. I'm watching your hands. If that shot isn't perfect, I'm docking your pay. Move."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working as a barista at Hobbs Cafe (handing over the first drinks) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively monitored by a supervisor while preparing and adjusting an espresso machine under threat of pay docking @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Bernard, I'm prepping the pastry display. Do you need anything else?"
+        ],
+        [
+          "Bernard Lowe",
+          "Do you need anything else? You think I'm standing here to watch you arrange croissants? Get the espresso machine stocked and cleaned. If that first shot isn't perfect, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'll get it done right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'right away' me. I want to see that machine running before the first customer walks in. If I have to come over there and check the temperature gauge myself, that's a write-up, not just a pay dock. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're moving, but I'm not done watching. Keep your eyes on the gauge. If that shot comes out sour, I'll be writing your name on the next memo."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm watching the gauge."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. If that shot isn't perfect, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me you're pulling it. I'm watching. If that crema isn't perfect, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm checking the crema."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me you're checking it. I'm standing right here. If that crema isn't perfect, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm adjusting the grind now."
+        ],
+        [
+          "Bernard Lowe",
+          "Adjusting the grind? Who gave you permission to touch the grind? You're supposed to be pulling the shot, not experimenting. If that espresso comes out wrong because you changed the settings, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "No, sir. I'm reverting the grind setting now. I'm pulling the shot."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me you're reverting it. I'm watching your hands. If that shot isn't perfect, I'm docking your pay. Move."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:30:30"
+  }
+}

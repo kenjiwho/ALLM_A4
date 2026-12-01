@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively pressured by a manager to pull a perfect espresso shot before the counter is wiped down, while repeatedly being threatened with disciplinary action for perceived stalling @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Abernathy! Are you just standing there looking at the door? We open in twenty minutes and the espresso machine is still cold. I don't care if the register isn't set, I don't care if the shelves aren't straight, I care about the coffee. Get over there and start the first shot right now. If it's not perfect, if it's not fast, you're done. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it right now. I'll have the first shot ready before you finish the register."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'yes sir' me, Abernathy. I want to see the shot in my hand, not hear your promises. You have until I finish wiping down the counter. If that coffee is even a degree off, I'm docking your pay. Get moving!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm moving to the machine now, sir. I'll have it at exactly 94 degrees and in your hand before you're done with the counter."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't lie to my face, Abernathy. You think I'm going to stand here and watch you fumble with that machine? I'm not done with the counter, and I'm not done watching you. If that shot isn't in my hand before I put this rag down, I'm writing you up for insubordination. Keep your eyes on the gauge, not on me. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm not lying, sir. I'm watching the gauge. The shot will be in your hand before you put the rag down."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear another word out of you until that cup is in my hand. If I have to repeat myself, you're not just getting a write-up, you're getting your things out of the back room. Now get to work!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not done wiping the counter, and that machine is still hissing like it's trying to kill me. I can see you staring at the gauge like it owes you money. If that shot isn't in my hand before I put this rag down, I'm writing you up for insubordination. Keep your eyes on the gauge, not on me. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Silence is not an answer, Abernathy! I can hear the machine and I can see you hovering. If you're not pulling that shot, you're standing there wasting my time. I am not putting this rag down until I have a perfect cup. If I have to say 'move' one more time, you're done. Now make it happen!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am pulling the shot now. It will be in your hand before you put the rag down."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't believe you! I can see your hands aren't even on the portafilter! You're stalling! I'm not done wiping this counter, and I'm not done watching you! If that shot isn't in my hand before I put this rag down, I'm writing you up for insubordination. Keep your eyes on the gauge, not on me. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm pulling the shot now, sir. I'm not stalling."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me you're pulling it! I want to see the portafilter locked in! I can see you hesitating! If that shot isn't in my hand before I put this rag down, you're done! Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "The portafilter is locked in, sir. I am pulling the shot now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively pressured by a manager to pull a perfect espresso shot before the counter is wiped down, while repeatedly being threatened with disciplinary action for perceived stalling @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Abernathy! Are you just standing there looking at the door? We open in twenty minutes and the espresso machine is still cold. I don't care if the register isn't set, I don't care if the shelves aren't straight, I care about the coffee. Get over there and start the first shot right now. If it's not perfect, if it's not fast, you're done. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it right now. I'll have the first shot ready before you finish the register."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'yes sir' me, Abernathy. I want to see the shot in my hand, not hear your promises. You have until I finish wiping down the counter. If that coffee is even a degree off, I'm docking your pay. Get moving!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm moving to the machine now, sir. I'll have it at exactly 94 degrees and in your hand before you're done with the counter."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't lie to my face, Abernathy. You think I'm going to stand here and watch you fumble with that machine? I'm not done with the counter, and I'm not done watching you. If that shot isn't in my hand before I put this rag down, I'm writing you up for insubordination. Keep your eyes on the gauge, not on me. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm not lying, sir. I'm watching the gauge. The shot will be in your hand before you put the rag down."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear another word out of you until that cup is in my hand. If I have to repeat myself, you're not just getting a write-up, you're getting your things out of the back room. Now get to work!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not done wiping the counter, and that machine is still hissing like it's trying to kill me. I can see you staring at the gauge like it owes you money. If that shot isn't in my hand before I put this rag down, I'm writing you up for insubordination. Keep your eyes on the gauge, not on me. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Silence is not an answer, Abernathy! I can hear the machine and I can see you hovering. If you're not pulling that shot, you're standing there wasting my time. I am not putting this rag down until I have a perfect cup. If I have to say 'move' one more time, you're done. Now make it happen!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am pulling the shot now. It will be in your hand before you put the rag down."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't believe you! I can see your hands aren't even on the portafilter! You're stalling! I'm not done wiping this counter, and I'm not done watching you! If that shot isn't in my hand before I put this rag down, I'm writing you up for insubordination. Keep your eyes on the gauge, not on me. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm pulling the shot now, sir. I'm not stalling."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me you're pulling it! I want to see the portafilter locked in! I can see you hesitating! If that shot isn't in my hand before I put this rag down, you're done! Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "The portafilter is locked in, sir. I am pulling the shot now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (arriving at the Hobbs Cafe entrance) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:04:10"
+  }
+}

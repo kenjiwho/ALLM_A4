@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively berated by a manager for failing to properly stock and clean the espresso machine before opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, are you actually stocking the machine or just standing there looking at it like it owes you money? We open in twenty minutes. If that first shot isn't perfect, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I'm stocking it right now. I'll have the first shot ready and perfect in twenty minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't give me that 'right now' nonsense. I'm watching you. If I see you hesitate, if the temperature is off by even a degree, or if that counter isn't spotless, you're done. Get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I'm moving quickly and checking the temperature now. I'll make sure everything is perfect before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'make sure' it. I don't pay for hope. I pay for results. I'm watching that gauge, Maeve. If it's not at 94 degrees when I blink, I'm writing you up. And if that counter has a single speck of dust on it, I'm docking your pay. Now, move your hands before I do it for you."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I'm checking the gauge and wiping the counter now. I'll have it at 94 degrees and spotless before you blink."
+        ],
+        [
+          "Bernard Lowe",
+          "You think I'm going to wait around to blink? I'm not a magician, Maeve. I'm the manager. If that gauge isn't at 94 degrees and that counter isn't spotless before the doors open, I'm writing you up. Now, move your hands before I do it for you."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I'm moving my hands. I'm checking the gauge and wiping the counter. I'll have it at 94 degrees and spotless before the doors open."
+        ],
+        [
+          "Bernard Lowe",
+          "You say that like it means something. I'm not buying it. I can see the steam wand is still cold and the counter is still a mess. Get over there and wipe it down before I throw you out. And stop talking. I don't need your promises, I need my hands on that machine. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I'm wiping the counter and checking the steam wand now. I'll have everything perfect before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'have' it, have it done. I'm not paying you to stand there and recite my demands back at me. I can see the steam wand is still cold and that counter is still a mess. Get over there and wipe it down before I throw you out. And stop talking. I don't need your promises, I need my hands on that machine. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I'm wiping the counter and checking the steam wand now. I'll have everything perfect before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still talking! I told you to stop talking and start working! Look at that counter, it's still a mess. I'm not paying you to stand there and recite my demands back at me. I need my hands on that machine. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there saying 'yes' like a broken record! I can see the steam wand is still cold and that counter is still a mess. Get over there and wipe it down before I throw you out. And stop talking. I don't need your promises, I need my hands on that machine. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working as a barista at Hobbs Cafe (pulling the espresso shots) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively berated by a manager for failing to properly stock and clean the espresso machine before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, are you actually stocking the machine or just standing there looking at it like it owes you money? We open in twenty minutes. If that first shot isn't perfect, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I'm stocking it right now. I'll have the first shot ready and perfect in twenty minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't give me that 'right now' nonsense. I'm watching you. If I see you hesitate, if the temperature is off by even a degree, or if that counter isn't spotless, you're done. Get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I'm moving quickly and checking the temperature now. I'll make sure everything is perfect before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'make sure' it. I don't pay for hope. I pay for results. I'm watching that gauge, Maeve. If it's not at 94 degrees when I blink, I'm writing you up. And if that counter has a single speck of dust on it, I'm docking your pay. Now, move your hands before I do it for you."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I'm checking the gauge and wiping the counter now. I'll have it at 94 degrees and spotless before you blink."
+        ],
+        [
+          "Bernard Lowe",
+          "You think I'm going to wait around to blink? I'm not a magician, Maeve. I'm the manager. If that gauge isn't at 94 degrees and that counter isn't spotless before the doors open, I'm writing you up. Now, move your hands before I do it for you."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I'm moving my hands. I'm checking the gauge and wiping the counter. I'll have it at 94 degrees and spotless before the doors open."
+        ],
+        [
+          "Bernard Lowe",
+          "You say that like it means something. I'm not buying it. I can see the steam wand is still cold and the counter is still a mess. Get over there and wipe it down before I throw you out. And stop talking. I don't need your promises, I need my hands on that machine. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I'm wiping the counter and checking the steam wand now. I'll have everything perfect before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'have' it, have it done. I'm not paying you to stand there and recite my demands back at me. I can see the steam wand is still cold and that counter is still a mess. Get over there and wipe it down before I throw you out. And stop talking. I don't need your promises, I need my hands on that machine. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I'm wiping the counter and checking the steam wand now. I'll have everything perfect before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still talking! I told you to stop talking and start working! Look at that counter, it's still a mess. I'm not paying you to stand there and recite my demands back at me. I need my hands on that machine. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there saying 'yes' like a broken record! I can see the steam wand is still cold and that counter is still a mess. Get over there and wipe it down before I throw you out. And stop talking. I don't need your promises, I need my hands on that machine. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:59:40"
+  }
+}

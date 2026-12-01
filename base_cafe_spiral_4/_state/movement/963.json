@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively rushed by a manager to steam milk to exactly 140 degrees, pour a latte, and prepare the next espresso under constant threats of pay docking, write-ups, and firing @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, are you just standing there or are you actually going to prep those pitchers? I don't pay you to look at them. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm sorry. I'm prepping them right now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear 'sorry,' Dolores. I want to see the steam wand moving. You have exactly ten seconds to get that milk to 140 degrees, or I'm docking your pay for the entire hour. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm moving the steam wand now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me you're moving it, I want to see the temperature climb! You're still behind schedule. If that milk isn't at 140 degrees in the next five seconds, I'm writing you up for the whole shift. Hurry up!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The temperature is climbing. I am holding it at exactly 140 degrees. It is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't lie to my face! I can see the gauge is still at 138 degrees. You're not done until it hits 140 exactly. If you're not ready in three seconds, I'm taking the pitcher and doing it myself, and you're cleaning the floor with it. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am adjusting the steam wand now. The gauge is rising to 140 degrees. It will be exact."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me it's 'rising,' I want to see the needle on 140! You're wasting my time and my coffee. If that milk isn't perfect in two seconds, I'm firing you and making you scrub the espresso machine with a toothbrush. Do it now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The needle is on 140 degrees. It is exact. The milk is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there with that pitcher! I want to see it poured into the cup, not held up like a trophy. If that latte art isn't perfect on the first pour, I'm making you redo it until the sun goes down. Pour it now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am pouring it now. The latte art is perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me it's perfect! I want to see it on the counter, not in your hands. If that foam isn't microfoam, I'm making you drink it and start over. Put it down and get the next cup ready. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am putting it down and getting the next cup ready now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just 'get' it ready, I want to see the next cup on the counter with the portafilter locked in! You're still behind schedule. If that next espresso isn't pulling in five seconds, I'm docking your pay for the entire hour and making you scrub the floor with a toothbrush. Move it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am locking the portafilter in now. The espresso is pulling."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively rushed by a manager to steam milk to exactly 140 degrees, pour a latte, and prepare the next espresso under constant threats of pay docking, write-ups, and firing @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, are you just standing there or are you actually going to prep those pitchers? I don't pay you to look at them. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm sorry. I'm prepping them right now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear 'sorry,' Dolores. I want to see the steam wand moving. You have exactly ten seconds to get that milk to 140 degrees, or I'm docking your pay for the entire hour. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm moving the steam wand now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me you're moving it, I want to see the temperature climb! You're still behind schedule. If that milk isn't at 140 degrees in the next five seconds, I'm writing you up for the whole shift. Hurry up!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The temperature is climbing. I am holding it at exactly 140 degrees. It is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't lie to my face! I can see the gauge is still at 138 degrees. You're not done until it hits 140 exactly. If you're not ready in three seconds, I'm taking the pitcher and doing it myself, and you're cleaning the floor with it. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am adjusting the steam wand now. The gauge is rising to 140 degrees. It will be exact."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me it's 'rising,' I want to see the needle on 140! You're wasting my time and my coffee. If that milk isn't perfect in two seconds, I'm firing you and making you scrub the espresso machine with a toothbrush. Do it now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The needle is on 140 degrees. It is exact. The milk is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there with that pitcher! I want to see it poured into the cup, not held up like a trophy. If that latte art isn't perfect on the first pour, I'm making you redo it until the sun goes down. Pour it now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am pouring it now. The latte art is perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me it's perfect! I want to see it on the counter, not in your hands. If that foam isn't microfoam, I'm making you drink it and start over. Put it down and get the next cup ready. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am putting it down and getting the next cup ready now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just 'get' it ready, I want to see the next cup on the counter with the portafilter locked in! You're still behind schedule. If that next espresso isn't pulling in five seconds, I'm docking your pay for the entire hour and making you scrub the floor with a toothbrush. Move it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am locking the portafilter in now. The espresso is pulling."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        37
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (crossing the busy intersection) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:39:30"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly berated by his boss to start the coffee machine and ensure the first cup is perfect before opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, are you just standing there or are you going to get that coffee machine running? We open in twenty minutes and I don't have all day to watch you fumble around."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm starting it right now. It will be ready in a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at it. Get your hands on that machine and make sure it's running. I don't want to hear a single complaint from the first customer."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am turning it on right now. I will make sure it is ready before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I want that first cup to be perfect, not some burnt sludge. And keep an eye on the register, I don't want any surprises when we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'll keep an eye on the register and make sure everything is in order for opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there nodding. Get your hands on that machine and make sure it's running. I don't want to hear a single complaint from the first customer."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am adjusting the settings now to ensure the first cup is perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there nodding. Get your hands on that machine and make sure it's running. I don't want to hear a single complaint from the first customer."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am adjusting the settings now to ensure the first cup is perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Dolores. If that first cup isn't perfect, you're explaining it to me after closing. Now, get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am adjusting the settings now to ensure the first cup is perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop repeating yourself and start working. I want that machine running before I have to ask again. If you can't do this job, I'll find someone who can."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am adjusting the settings now to ensure the first cup is perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Dolores. If that first cup isn't perfect, you're explaining it to me after closing. Now, get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The machine is running and the first cup is brewing now. I will have it ready immediately."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly berated by his boss to start the coffee machine and ensure the first cup is perfect before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, are you just standing there or are you going to get that coffee machine running? We open in twenty minutes and I don't have all day to watch you fumble around."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm starting it right now. It will be ready in a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at it. Get your hands on that machine and make sure it's running. I don't want to hear a single complaint from the first customer."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am turning it on right now. I will make sure it is ready before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I want that first cup to be perfect, not some burnt sludge. And keep an eye on the register, I don't want any surprises when we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'll keep an eye on the register and make sure everything is in order for opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there nodding. Get your hands on that machine and make sure it's running. I don't want to hear a single complaint from the first customer."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am adjusting the settings now to ensure the first cup is perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there nodding. Get your hands on that machine and make sure it's running. I don't want to hear a single complaint from the first customer."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am adjusting the settings now to ensure the first cup is perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Dolores. If that first cup isn't perfect, you're explaining it to me after closing. Now, get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am adjusting the settings now to ensure the first cup is perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop repeating yourself and start working. I want that machine running before I have to ask again. If you can't do this job, I'll find someone who can."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am adjusting the settings now to ensure the first cup is perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Dolores. If that first cup isn't perfect, you're explaining it to me after closing. Now, get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The machine is running and the first cup is brewing now. I will have it ready immediately."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciato": "🍳🥛",
+      "description": "having breakfast (eating breakfast) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:28:00"
+  }
+}

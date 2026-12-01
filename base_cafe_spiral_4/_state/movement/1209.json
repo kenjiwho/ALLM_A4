@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🥐🔍",
+      "description": "handling operations throughout the day (inspecting the pastry display) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating espresso machine operation and customer service to ensure a smooth start @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I've got the espresso machine dialed in and the first cup is ready. Can you take the register and start greeting the customers? I'll handle the milk steaming and keep the counter clear. We need to be perfect from the first order."
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it. I'll set the register and greet the customers. Let me know if the milk temperature drops or if you need a hand with the counter. We'll keep it steady."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I'm keeping an eye on the steam wand. If the line gets too long, just signal me and I'll pull the next shot immediately. Let's keep it quiet and efficient."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I'll keep the line moving and watch for any issues. Let's keep our eyes on the temperature and the clock."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. Let's get started."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating espresso machine operation and customer service to ensure a smooth start @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I've got the espresso machine dialed in and the first cup is ready. Can you take the register and start greeting the customers? I'll handle the milk steaming and keep the counter clear. We need to be perfect from the first order."
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it. I'll set the register and greet the customers. Let me know if the milk temperature drops or if you need a hand with the counter. We'll keep it steady."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I'm keeping an eye on the steam wand. If the line gets too long, just signal me and I'll pull the next shot immediately. Let's keep it quiet and efficient."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I'll keep the line moving and watch for any issues. Let's keep our eyes on the temperature and the clock."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. Let's get started."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:20:30"
+  }
+}

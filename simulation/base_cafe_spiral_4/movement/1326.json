@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "📊",
+      "description": "handling operations throughout the day (reviewing the morning sales report) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening tasks to ensure the till balance is exact before Bernard arrives @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm at the register now. Can you check the till balance and make sure the lights are on? I need to be ready for the first cup before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "I'm checking it now. The lights are already on. I'll make sure the balance is exact before Bernard arrives."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I need to pull the first espresso shot before the counter is wiped down. Please make sure the balance is exact so Bernard doesn't find a reason to write us up."
+        ],
+        [
+          "Maeve Millay",
+          "I'm counting it out now. I'll double-check the exact balance before Bernard gets here. I'll let you know as soon as it's verified."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I'll pull the shot as soon as the counter is clear. Let me know the moment it's verified."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening tasks to ensure the till balance is exact before Bernard arrives @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm at the register now. Can you check the till balance and make sure the lights are on? I need to be ready for the first cup before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "I'm checking it now. The lights are already on. I'll make sure the balance is exact before Bernard arrives."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I need to pull the first espresso shot before the counter is wiped down. Please make sure the balance is exact so Bernard doesn't find a reason to write us up."
+        ],
+        [
+          "Maeve Millay",
+          "I'm counting it out now. I'll double-check the exact balance before Bernard gets here. I'll let you know as soon as it's verified."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I'll pull the shot as soon as the counter is clear. Let me know the moment it's verified."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:40:00"
+  }
+}

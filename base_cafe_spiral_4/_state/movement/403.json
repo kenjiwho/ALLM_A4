@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "being scolded by his boss for being late and failing to prepare coffee before opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores! What are you doing still standing at the door? Get in here and start moving. We're supposed to be open in twenty minutes and I don't see a single cup of coffee ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe! I'm just unlocking the door. I'll get the coffee started right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Twenty minutes? It's been twenty minutes since I walked in! Get behind that counter and start pulling shots. I don't want to hear another word until the first cup is in my hand."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm sorry. I'm getting it started now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself. I want that coffee in five minutes, or you're off the clock."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Abernathy. If that cup isn't perfect, we're having a long conversation after closing."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm working on it."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't have time to wait around for you to figure it out. I want that coffee in my hand in five minutes, or you're done here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Five minutes, Abernathy. Don't waste them. I'm not in the mood for excuses today."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm working on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Five minutes, Abernathy. Don't waste them. I'm not in the mood for excuses today."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm working on it."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not in the mood for excuses today."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm working on it."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "being scolded by his boss for being late and failing to prepare coffee before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores! What are you doing still standing at the door? Get in here and start moving. We're supposed to be open in twenty minutes and I don't see a single cup of coffee ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe! I'm just unlocking the door. I'll get the coffee started right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Twenty minutes? It's been twenty minutes since I walked in! Get behind that counter and start pulling shots. I don't want to hear another word until the first cup is in my hand."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm sorry. I'm getting it started now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself. I want that coffee in five minutes, or you're off the clock."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Abernathy. If that cup isn't perfect, we're having a long conversation after closing."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm working on it."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't have time to wait around for you to figure it out. I want that coffee in my hand in five minutes, or you're done here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Five minutes, Abernathy. Don't waste them. I'm not in the mood for excuses today."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm working on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Five minutes, Abernathy. Don't waste them. I'm not in the mood for excuses today."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm working on it."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not in the mood for excuses today."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm working on it."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        85,
+        37
+      ],
+      "pronunciato": "🍳🍽️",
+      "description": "having breakfast (setting the table) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:06:10"
+  }
+}

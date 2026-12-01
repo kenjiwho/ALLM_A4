@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively pressured by a supervisor to verify an exact register balance while facing threats of pay docking and termination @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "I'm checking the register balance now, sir. I'll have it verified and ready for you immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'have it ready for me immediately.' Do it now. I don't have all day to stand here while you fumble with the register. If that balance isn't exact, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm checking it now. I'm so sorry. I'll have the exact balance verified for you in a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "A moment? You don't get moments here. You get seconds. If I have to ask for that balance again, you're not just losing pay, you're losing this job. Don't make me repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm checking it now. I'm so sorry. I'll have the exact balance verified for you in a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "You're repeating yourself like a broken record. I don't care if you're sorry, I care about the numbers. If that register is off by a single cent, it's coming out of your paycheck. I'm watching you. Don't make me look at you and see nothing happening."
+        ],
+        [
+          "Maeve Millay",
+          "I'm counting the bills now, sir. I'm so sorry. I'll have the exact balance verified for you in a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not going to ask a third time. I'm watching you. If that register isn't exact, you're done. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm counting the bills now. I'm so sorry. I'll have the exact balance verified for you in a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not asking you to apologize, I'm asking you to count. Every second you spend standing there is a second this cafe is losing. If that register is off by a dime, I will make sure you know it. I'm watching you."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm counting the bills now. I'm so sorry. I'll have the exact balance verified for you in a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "A moment? You've been 'counting' for two minutes. I don't have time to watch you struggle with basic arithmetic. If that register isn't exact, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm counting the bills now. I'm so sorry. I'll have the exact balance verified for you in a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you. I'm watching you. I'm watching you. If that register isn't exact, you're done. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I have the exact balance, sir. It is verified."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there with it. Where is the exact number? I want the total, the count, and the discrepancy, if there is one, right now. If you're holding that register open while you think, close it and get back to work. I'm watching you."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working as a barista at Hobbs Cafe (taking the morning orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively pressured by a supervisor to verify an exact register balance while facing threats of pay docking and termination @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "I'm checking the register balance now, sir. I'll have it verified and ready for you immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'have it ready for me immediately.' Do it now. I don't have all day to stand here while you fumble with the register. If that balance isn't exact, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm checking it now. I'm so sorry. I'll have the exact balance verified for you in a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "A moment? You don't get moments here. You get seconds. If I have to ask for that balance again, you're not just losing pay, you're losing this job. Don't make me repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm checking it now. I'm so sorry. I'll have the exact balance verified for you in a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "You're repeating yourself like a broken record. I don't care if you're sorry, I care about the numbers. If that register is off by a single cent, it's coming out of your paycheck. I'm watching you. Don't make me look at you and see nothing happening."
+        ],
+        [
+          "Maeve Millay",
+          "I'm counting the bills now, sir. I'm so sorry. I'll have the exact balance verified for you in a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not going to ask a third time. I'm watching you. If that register isn't exact, you're done. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm counting the bills now. I'm so sorry. I'll have the exact balance verified for you in a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not asking you to apologize, I'm asking you to count. Every second you spend standing there is a second this cafe is losing. If that register is off by a dime, I will make sure you know it. I'm watching you."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm counting the bills now. I'm so sorry. I'll have the exact balance verified for you in a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "A moment? You've been 'counting' for two minutes. I don't have time to watch you struggle with basic arithmetic. If that register isn't exact, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm counting the bills now. I'm so sorry. I'll have the exact balance verified for you in a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you. I'm watching you. I'm watching you. If that register isn't exact, you're done. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I have the exact balance, sir. It is verified."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there with it. Where is the exact number? I want the total, the count, and the discrepancy, if there is one, right now. If you're holding that register open while you think, close it and get back to work. I'm watching you."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:34:20"
+  }
+}

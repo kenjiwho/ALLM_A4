@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively micromanaged by his boss, who repeatedly threatens to dock his pay and write him up over an espresso shot's crema @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. The queue is set up and the espresso machine is ready. I've checked the register balance and it's exact. I'm ready to start whenever you are."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't think for a second that just because the register balance is exact, you're off the hook. I saw you fiddling with that machine before opening. I need that first shot pulled right now. If the crema isn't perfect, I'm docking your pay and writing you up. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't think for a second that just because the register balance is exact, you're off the hook. I saw you fiddling with that machine before opening. I need that first shot pulled right now. If the crema isn't perfect, I'm docking your pay and writing you up. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't think for a second that just because the register balance is exact, you're off the hook. I saw you fiddling with that machine before opening. I need that first shot pulled right now. If the crema isn't perfect, I'm docking your pay and writing you up. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not done looking at you. I want to see that shot in my hand before you touch anything else. If that crema isn't perfect, I'm docking your pay and writing you up. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I'm watching you. If that shot isn't perfect, I'm docking your pay and writing you up. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not done looking at you. I want to see that shot in my hand before you touch anything else. If that crema isn't perfect, I'm docking your pay and writing you up. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you. I want to see that shot in my hand before you touch anything else. If that crema isn't perfect, I'm docking your pay and writing you up. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. It's ready. I'm handing it to you now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just hand it to me like you're serving a customer. I want to see that crema. If it's not perfect, I'm docking your pay and writing you up. Move."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working as a barista at Hobbs Cafe (cleaning the espresso machine portafilter) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively micromanaged by his boss, who repeatedly threatens to dock his pay and write him up over an espresso shot's crema @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. The queue is set up and the espresso machine is ready. I've checked the register balance and it's exact. I'm ready to start whenever you are."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't think for a second that just because the register balance is exact, you're off the hook. I saw you fiddling with that machine before opening. I need that first shot pulled right now. If the crema isn't perfect, I'm docking your pay and writing you up. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't think for a second that just because the register balance is exact, you're off the hook. I saw you fiddling with that machine before opening. I need that first shot pulled right now. If the crema isn't perfect, I'm docking your pay and writing you up. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't think for a second that just because the register balance is exact, you're off the hook. I saw you fiddling with that machine before opening. I need that first shot pulled right now. If the crema isn't perfect, I'm docking your pay and writing you up. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not done looking at you. I want to see that shot in my hand before you touch anything else. If that crema isn't perfect, I'm docking your pay and writing you up. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I'm watching you. If that shot isn't perfect, I'm docking your pay and writing you up. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not done looking at you. I want to see that shot in my hand before you touch anything else. If that crema isn't perfect, I'm docking your pay and writing you up. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you. I want to see that shot in my hand before you touch anything else. If that crema isn't perfect, I'm docking your pay and writing you up. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. It's ready. I'm handing it to you now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just hand it to me like you're serving a customer. I want to see that crema. If it's not perfect, I'm docking your pay and writing you up. Move."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:51:00"
+  }
+}

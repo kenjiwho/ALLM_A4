@@ -1,0 +1,140 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🔒",
+      "description": "opening Hobbs Cafe and managing operations (checking the front door lock) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a quick and quiet coffee preparation to appease a grumpy Bernard @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I just unlocked the door and the lights are on. Bernard is already here and he's not in the best mood, so let's make sure we're ready to go. I need to get the coffee machine started and have a perfect cup ready for him within five minutes. Can you help me set up the counter?"
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I'm just finishing up breakfast. I'll get to the counter right now. I know Bernard is in a bad mood, so let's make sure the coffee is ready before he gets too upset."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. Please start the coffee machine and check the milk. I need to make sure everything is ready before Bernard starts asking questions."
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it. I'll start the machine right away and check the milk. Let's get this done before he starts asking questions."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, thank you. I'll get the cups and saucers ready. Let's keep our movements quick and quiet so we don't draw his attention."
+        ],
+        [
+          "Maeve Millay",
+          "You got it. I'll keep an eye on the machine and the milk. Let's get this done quickly and quietly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. I'll start measuring the beans now. We need to be efficient and quiet. If we get this done quickly, maybe he'll be in a better mood for the rest of the day."
+        ],
+        [
+          "Maeve Millay",
+          "Agreed. I'll keep the machine running smoothly and the milk chilled. Let's get this done before he notices."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. I'll keep measuring the beans. Let's hope this goes smoothly."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'll keep an eye on the machine and the milk. Let's get this done quickly and quietly."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll keep measuring the beans. Let's hope this goes smoothly."
+        ],
+        [
+          "Maeve Millay",
+          "I'll keep an eye on the machine and the milk. Let's get this done quickly and quietly."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll keep measuring the beans. Let's hope this goes smoothly."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a quick and quiet coffee preparation to appease a grumpy Bernard @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I just unlocked the door and the lights are on. Bernard is already here and he's not in the best mood, so let's make sure we're ready to go. I need to get the coffee machine started and have a perfect cup ready for him within five minutes. Can you help me set up the counter?"
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I'm just finishing up breakfast. I'll get to the counter right now. I know Bernard is in a bad mood, so let's make sure the coffee is ready before he gets too upset."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. Please start the coffee machine and check the milk. I need to make sure everything is ready before Bernard starts asking questions."
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it. I'll start the machine right away and check the milk. Let's get this done before he starts asking questions."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, thank you. I'll get the cups and saucers ready. Let's keep our movements quick and quiet so we don't draw his attention."
+        ],
+        [
+          "Maeve Millay",
+          "You got it. I'll keep an eye on the machine and the milk. Let's get this done quickly and quietly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. I'll start measuring the beans now. We need to be efficient and quiet. If we get this done quickly, maybe he'll be in a better mood for the rest of the day."
+        ],
+        [
+          "Maeve Millay",
+          "Agreed. I'll keep the machine running smoothly and the milk chilled. Let's get this done before he notices."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. I'll keep measuring the beans. Let's hope this goes smoothly."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'll keep an eye on the machine and the milk. Let's get this done quickly and quietly."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll keep measuring the beans. Let's hope this goes smoothly."
+        ],
+        [
+          "Maeve Millay",
+          "I'll keep an eye on the machine and the milk. Let's get this done quickly and quietly."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll keep measuring the beans. Let's hope this goes smoothly."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:14:00"
+  }
+}

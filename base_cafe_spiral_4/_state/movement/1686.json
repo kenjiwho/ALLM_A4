@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively pressured by a manager to pull a perfect espresso shot within rapidly decreasing deadlines @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. The espresso machine is dialed in and the counter is wiped down. I'm ready to start the first shots whenever you are."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'whenever I am.' I am already here. You're supposed to be pulling the first shot before I even have to look at you. If that crema isn't perfect, you're getting a write-up. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling the first shot now. I'll check the crema and the temperature immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I want to see that shot in my hand in ten seconds. If it's not perfect, I'm docking your pay and writing you up. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now. I'll have it to you in ten seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "Ten seconds? You think I have all day? I'm watching the gauge. If that shot isn't exactly 140 degrees and the crema isn't perfect, you're done. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now. I'll have it to you in ten seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "You think I'm going to stand here and watch you fumble with that machine? I'm watching the gauge. If that shot isn't exactly 140 degrees and the crema isn't perfect, you're done. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now. I'll have it to you in ten seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop repeating yourself! I am not a parrot! I am looking at that gauge, and I am not seeing the shot! If that cup is not in my hand in five seconds, you are not just getting a write-up, you are getting fired! Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'm pulling it right now. I'll have it to you in five seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "Five seconds? Don't insult my intelligence. I can see the portafilter isn't even locked in. You're stalling. If that cup isn't in my hand in three seconds, I'm docking your pay and writing you up. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'm locking it in right now. I'll have it to you in three seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "Three seconds? You're lying to my face. I can see your hands are still hovering over that machine. You are stalling, and I am not going to stand here all day while you play games. If that cup is not in my hand in one second, I am docking your pay and writing you up. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'm locking it in right now. I'll have it to you in one second."
+        ],
+        [
+          "Bernard Lowe",
+          "One second? I can see the portafilter is still not locked in. You are lying to my face. If that cup is not in my hand in one second, I am docking your pay and writing you up. Move!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively pressured by a manager to pull a perfect espresso shot within rapidly decreasing deadlines @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. The espresso machine is dialed in and the counter is wiped down. I'm ready to start the first shots whenever you are."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'whenever I am.' I am already here. You're supposed to be pulling the first shot before I even have to look at you. If that crema isn't perfect, you're getting a write-up. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling the first shot now. I'll check the crema and the temperature immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I want to see that shot in my hand in ten seconds. If it's not perfect, I'm docking your pay and writing you up. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now. I'll have it to you in ten seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "Ten seconds? You think I have all day? I'm watching the gauge. If that shot isn't exactly 140 degrees and the crema isn't perfect, you're done. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now. I'll have it to you in ten seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "You think I'm going to stand here and watch you fumble with that machine? I'm watching the gauge. If that shot isn't exactly 140 degrees and the crema isn't perfect, you're done. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm pulling it now. I'll have it to you in ten seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop repeating yourself! I am not a parrot! I am looking at that gauge, and I am not seeing the shot! If that cup is not in my hand in five seconds, you are not just getting a write-up, you are getting fired! Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'm pulling it right now. I'll have it to you in five seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "Five seconds? Don't insult my intelligence. I can see the portafilter isn't even locked in. You're stalling. If that cup isn't in my hand in three seconds, I'm docking your pay and writing you up. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'm locking it in right now. I'll have it to you in three seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "Three seconds? You're lying to my face. I can see your hands are still hovering over that machine. You are stalling, and I am not going to stand here all day while you play games. If that cup is not in my hand in one second, I am docking your pay and writing you up. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'm locking it in right now. I'll have it to you in one second."
+        ],
+        [
+          "Bernard Lowe",
+          "One second? I can see the portafilter is still not locked in. You are lying to my face. If that cup is not in my hand in one second, I am docking your pay and writing you up. Move!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🧽☕",
+      "description": "working at Hobbs Cafe (wiping down the counter) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:40:00"
+  }
+}
