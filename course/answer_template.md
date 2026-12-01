@@ -283,9 +283,9 @@ Your answer: Qwen3.8-27B-FP8 (Model A) produces the most emotional variance.
 
 |                    | Model A | Model B |
 | ------------------ | ------- | ------- |
-| Total LLM calls    | 5754        | 3467        |
-| Failed validations | 3        | 13        |
-| Failure rate       | 0.052%        | 0.37%        |
+| Total LLM calls    | 5754    | 3467    |
+| Failed validations | 3       | 13      |
+| Failure rate       | 0.052%  | 0.37%   |
 
 **What does this tell you about using different models in agent simulations?**
 
@@ -295,7 +295,7 @@ Your answer: This tells us that the bigger model (Model A) is better able to for
 
 **The architecture and personality descriptions are identical. What does it mean that behavior differs anyway?**
 
-Your answer: Different behavior in that case shows that each model can result in a different outcome. The models might "think" differently about certain concepts because of different training methods, training data, LLM architecture, and/or size, resulting in a likely different output. Additionally, the LLM outcomes are stochastic, likely resulting in different outcomes. This means that repetitions should be used when using LLM outputs if  possible to improve reproducibility and consistency of the results. Additionally, do not expect the exact same results when using a different LLM.
+Your answer: Different behavior in that case shows that each model can result in a different outcome. The models might "think" differently about certain concepts because of different training methods, training data, LLM architecture, and/or size, resulting in a likely different output. Additionally, the LLM outcomes are stochastic, likely resulting in different outcomes. This means that repetitions should be used when using LLM outputs if possible to improve reproducibility and consistency of the results. Additionally, do not expect the exact same results when using a different LLM.
 
 ---
 
@@ -350,15 +350,27 @@ The effect is small. This means that Dolores with negativity bias enabled has a 
 
 **Dolores example thought (negative memory):**
 
->
+Example 1 (valence = -2):
+
+> Bernard Lowe is managing the cafe and monitoring the work of his baristas (observing barista customer service)
+
+Example 2 (valence = -7):
+
+> Dolores Abernathy is being repeatedly threatened by a manager to pull a coffee shot within sixty seconds or lose register access, the manager's voice cutting through the cafe's ambient hum, his face close and hard, his finger jabbing toward the espresso machine, while Dolores's hands tremble on the portafilter, her chest tight, her stomach clenching, her face burning under the fluorescent lights, the hiss of the steam wand and the clatter of cups sharp in her ears, the metal of the machine cold against her palms, the timer's digital red numbers glaring as the seconds tick down.
 
 **Maeve example thought (comparable event):**
 
->
+Example 1 (valence = -2):
+
+> Bernard Lowe is managing the cafe and monitoring the work of his baristas (monitoring order accuracy)
+
+Example 2 (valence = -7):
+
+> Maeve Millay is being pressured by a demanding manager to pull a perfect espresso shot within a strict three-minute deadline, facing threats of losing register access and schedule changes if it is not delivered in time
 
 **Is Dolores's description longer and more sensorially detailed?**
 
-Your answer:
+Your answer: The descriptions of the first example with a valence of -2 is almost exactly the same while the second example with a valence of -7 is very different showing that a more negative event results in Dolores having more detailed thoughts. It can be seen that for the second example, Dolores's description is more descriptive and includes more sensory details. Dolores talks subjectively about the different sensations she is experiencing while Maeve is thinking surface level and objectively about what has happened and does not go into detail about what she is thinking or feeling subjectively which shows that Dolores is more emotional than Maeve when the event is very negative.
 
 ### 3.4 Memory intrusion check
 
@@ -366,18 +378,19 @@ If your simulation included off-duty hours, answer the following. If not, write 
 
 **Did you find work-related content in Dolores's evening reflections? Paste any examples:**
 
->
+> Simulation was too short to observe off-duty reflections.
 
 **Did you find work-related content in Maeve's evening reflections? Paste any examples:**
 
->
+> Simulation was too short to observe off-duty reflections.
 
 **Is there a difference between the two agents?**
 
-Your answer:
+Your answer: Simulation was too short to observe off-duty reflections.
 
 ### 3.5 Consistency across runs (if applicable)
 
+<<<<<<< HEAD
 Your answer: The table below shows the valence mean, standard deviation and Cohen's d
 
 | Run   | Dolores valence | Maeve valence | Cohen's d |
@@ -385,6 +398,13 @@ Your answer: The table below shows the valence mean, standard deviation and Cohe
 | Run 1 |                 |               |           |
 | Run 2 |                 |               |           |
 | Run 3 |                 |               |           |
+=======
+| Run   | Dolores valence     | Maeve valence       | Cohen's d |
+| ----- | ------------------- | ------------------- | --------- |
+| Run 1 | -1.34 &plusmn; 3.28 | -0.55 &plusmn; 2.77 | -0.26     |
+| Run 2 | -1.29 &plusmn; 3.02 | -1.05 &plusmn; 3.13 | -0.08     |
+| Run 3 | -0.73 &plusmn; 2.75 | -1.80 &plusmn; 2.75 | 0.39      |
+>>>>>>> c41e2d23 (3.3-3.5)
 
 ### 3.6 Tracing the mechanism
 
