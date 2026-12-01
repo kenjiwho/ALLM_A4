@@ -823,8 +823,8 @@ Your answer:
 
 **What was the most surprising finding across all exercises?**
 
-Your answer:
+Your answer: It was surprising to find that the smaller 9B model (Model B), while being less mean than the 27B model (Model A), seemed to talk in a more natural, human-like, and emotional tone compared to Model A.
 
 **If you were designing an agent simulation for a real application, what would you do differently based on what you learned?**
 
-Your answer:
+Your answer: We would use a different model that is better at role-playing which would help in preventing mistakes and correctly performing tasks based on the role of the person. We would also make more rules to guide the models towards a better daily plan and execution of the plan. We would also encourage the tone and language used by Dolores for the thoughts of the negative events in the negative version as we think the detailed thoughts improve the LLM's decision-making and task performance.
