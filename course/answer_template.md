@@ -816,10 +816,12 @@ List the rules you wrote:
 **Do agents with better plans behave differently? More social interactions? Different valence patterns?**
 
 Your answer:
-varied activities? valence trajectories? more social interactions: yes, behave differently: no.
+The valence trajectories of Bernard of the old and new prompt.
+![image](../valence_a4.png)
 
-The interaction amount of the changed prompt: Bernard: 17, Dolores: 18, Maeve:15.  The interaction amount of the previous prompt: Bernard: 14, Dolores: 14, Maeve: 10.
-This shows that the agents with the changed plan have more interactions. The timeliness rule (be on time), helps to get more interactions during the day by starting the social setting sooner than in the simulation of the old prompt.
+The interaction amount of the changed prompt: Bernard: 17, Dolores: 18, Maeve:15.  The interaction amount of the previous prompt: Bernard: 14, Dolores: 14, Maeve: 10. This shows that the agents with the changed plan have more interactions. The timeliness rule (be on time), helps to get more interactions during the day by starting the social setting sooner than in the simulation of the old prompt.
+
+From the plot can be seen that the new prompt valence is lower than the old prompt during the local minima of the graph. Bernard's valence is lower more often for the new prompt before 09:40, compared to the old prompt. They begin interacting earlier (New Dolores at 08:05 vs Old at 08:11, New Maeve at 08:09 vs Old at 09:36), making more negative interactions for Bernard, resulting in the lower minima of the new prompt shown in the plot. After 09:40, the valences are similar since in both simulations they are all present in the Cafe and interacting with each other.
 
 They do not have different activities because of the new planning prompt.
 
@@ -834,4 +836,4 @@ Your answer: It was surprising to find that the smaller 9B model (Model B), whil
 
 **If you were designing an agent simulation for a real application, what would you do differently based on what you learned?**
 
-Your answer: We would use a different model that is better at role-playing which would help in preventing mistakes and correctly performing tasks based on the role of the person. We would also make more rules to guide the models towards a better daily plan and execution of the plan. We would also encourage the tone and language used by Dolores for the thoughts of the negative events in the negative version as we think the detailed thoughts improve the LLM's decision-making and task performance.
+Your answer: We would use a different model that is better at role-playing which would help in preventing mistakes and correctly performing tasks based on the role of the person. We would also make more rules to guide the models towards a better daily plan and execution of the plan. We would also encourage more emotional and detailed descriptions (as was used by the negatively biased Dolores) to be generated for all emotions as we think the detailed thoughts improve the LLM's decision-making and task performance. It would be interesting to see a change of behavior because of the overall more detailed thoughts.
