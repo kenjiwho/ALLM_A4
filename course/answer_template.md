@@ -816,6 +816,13 @@ List the rules you wrote:
 **Do agents with better plans behave differently? More social interactions? Different valence patterns?**
 
 Your answer:
+varied activities? valence trajectories? more social interactions: yes, behave differently: no.
+
+The interaction amount of the changed prompt: Bernard: 17, Dolores: 18, Maeve:15.  The interaction amount of the previous prompt: Bernard: 14, Dolores: 14, Maeve: 10.
+This shows that the agents with the changed plan have more interactions. The timeliness rule (be on time), helps to get more interactions during the day by starting the social setting sooner than in the simulation of the old prompt.
+
+They do not have different activities because of the new planning prompt.
+
 
 ---
 
