@@ -400,6 +400,7 @@ Your answer: Simulation was too short to observe off-duty reflections.
 **You enabled two changes: negative memories get higher retrieval scores, and negative events get stored with more detail. Looking at your logs, can you trace how these two changes could lead to the valence decline you observed? Think about what happens when a negatively-toned reflection gets stored as a new memory.**
 
 Your answer:
+In the logs can be seen that negative events get stored with more detail and that negative memories are often used when thinking. Since the negative memories get higher retrieval scores, when a memory is retrieved, the current memory uses negative memories sooner because their relevance score is now higher. This means that a new memory is more often influenced by a negative memory, decreasing the overall valence of new memories. This cascade effect leads to the valence decline we observed. However, since the simulations stop at 12:00, the effect is still small.
 
 ---
 
