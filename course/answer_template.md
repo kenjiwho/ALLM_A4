@@ -410,23 +410,406 @@ In the logs can be seen that negative events get stored with more detail and tha
 
 **Paste an example of a problematic daily plan and annotate what is wrong with it:**
 
->
+Schedule of Bernard Lowe:
+
+> "sleeping",
+
+> "waking up and completing the morning routine (turning off the alarm)",
+
+> "waking up and completing the morning routine (getting out of bed)",
+
+> "waking up and completing the morning routine (washing face)",
+
+> "waking up and completing the morning routine (brushing teeth)",
+
+> "waking up and completing the morning routine (showering)",
+
+> "waking up and completing the morning routine (drying off)",
+
+> "waking up and completing the morning routine (getting dressed)",
+
+> "waking up and completing the morning routine (combing hair)",
+
+> "waking up and completing the morning routine (putting on shoes)",
+
+> "walking to Hobbs Cafe (gathering walking essentials)",
+
+> "walking to Hobbs Cafe (putting on walking shoes)",
+
+> "walking to Hobbs Cafe (putting on a warm jacket)",
+
+> "being pressured by a demanding manager to quickly complete opening tasks, including checking the register and prepping the espresso machine, before the store opens",
+
+^ Bernard is the manager and thus cannot be pressured by a demanding manager.
+
+> "walking to Hobbs Cafe (putting on a warm jacket)",
+
+^ This event has already happened.
+
+> "walking to Hobbs Cafe (checking the weather forecast)",
+
+> "walking to Hobbs Cafe (locking the front door)",
+
+> "walking to Hobbs Cafe (walking to the main street)",
+
+> "being rushed by a demanding manager to check the register and prep the espresso machine before an inventory check",
+
+> "walking to Hobbs Cafe (walking to the main street)",
+
+> "walking to Hobbs Cafe (crossing the busy intersection)",
+
+> "walking to Hobbs Cafe (walking along the cafe district)",
+
+> "walking to Hobbs Cafe (arriving at Hobbs Cafe)",
+
+> "being urgently instructed to complete the register count and inventory check before the first customer arrives",
+
+> "walking to Hobbs Cafe (arriving at Hobbs Cafe)",
+
+^ In the logs, this happened at around 9 am while the cafe opening is at 8 am.
+
+> "opening Hobbs Cafe and managing baristas (unlocking the cafe entrance)",
+
+> "opening Hobbs Cafe and managing baristas (turning on the main lights)",
+
+> "opening Hobbs Cafe and managing baristas (checking the security system)",
+
+> "opening Hobbs Cafe and managing baristas (unlocking the storage room)",
+
+> "repeatedly demanding Dolores complete the register count and prepare the espresso machine before his inventory check",
+
+> "opening Hobbs Cafe and managing baristas (unlocking the storage room)",
+
+> "opening Hobbs Cafe and managing baristas (checking inventory supplies)",
+
+> "opening Hobbs Cafe and managing baristas (stocking the espresso machine)",
+
+> "being repeatedly berated by a manager for slacking and threatened with discipline for failing to count the register and steam the espresso machine before he returns from inventory",
+
+> "opening Hobbs Cafe and managing baristas (stocking the espresso machine)",
+
+> "being repeatedly scolded by his manager for failing to complete the register count and espresso machine steaming before he returns from the back room",
+
+> "opening Hobbs Cafe and managing baristas (stocking the espresso machine)",
+
+> "opening Hobbs Cafe and managing baristas (warming up the coffee equipment)",
+
+> "opening Hobbs Cafe and managing baristas (checking the pastry display)",
+
+> "being repeatedly berated by a manager for not completing a register count and espresso machine preparation, despite claiming to be doing so, resulting in a threat of being written up or fired",
+
+> "opening Hobbs Cafe and managing baristas (checking the pastry display)",
+
+> "being aggressively pressured by a supervisor to physically demonstrate the register count and steam wand operation before opening the cafe",
+
+> "opening Hobbs Cafe and managing baristas (checking the pastry display)",
+
+> "opening Hobbs Cafe and managing baristas (wiping down the counters)",
+
+> "being berated by a manager for failing to visibly complete pre-opening tasks, despite repeatedly claiming to be doing them",
+
+> "opening Hobbs Cafe and managing baristas (wiping down the counters)",
+
+> "demanding immediate completion of coffee shop tasks while confronting an employee's paralyzing nervousness and perceived stalling",
+
+> "opening Hobbs Cafe and managing baristas (wiping down the counters)",
+
+> "opening Hobbs Cafe and managing baristas (cleaning the seating area)",
+
+> "being repeatedly berated by his manager for failing to demonstrate the register count and steam wand operation",
+
+> "opening Hobbs Cafe and managing baristas (cleaning the seating area)",
+
+> "being berated by his manager for repeatedly claiming to perform tasks without actually completing them, leading to escalating threats of a write-up",
+
+> "opening Hobbs Cafe and managing baristas (cleaning the seating area)",
+
+> "opening Hobbs Cafe and managing baristas (setting up the register)",
+
+> "opening Hobbs Cafe and managing baristas (counting the cash drawer)",
+
+> "being repeatedly threatened by a manager to immediately open the register and steam the wand before he returns from the back room",
+
+> "opening Hobbs Cafe and managing baristas (reviewing the daily sales goals)",
+
+> "demanding Dolores count the register and steam the wand before opening the cafe while threatening to write her up for stalling",
+
+> "opening Hobbs Cafe and managing baristas (reviewing the daily sales goals)",
+
+> "opening Hobbs Cafe and managing baristas (conducting the morning staff briefing)",
+
+> "opening Hobbs Cafe and managing baristas (assigning barista shifts)",
+
+> "opening Hobbs Cafe and managing baristas (checking employee uniforms)",
+
+> "opening Hobbs Cafe and managing baristas (monitoring the morning rush)",
+
+> "opening Hobbs Cafe and managing baristas (correcting barista mistakes)",
+
+> "opening Hobbs Cafe and managing baristas (restocking the coffee beans)",
+
+> "opening Hobbs Cafe and managing baristas (checking the milk supply)",
+
+> "opening Hobbs Cafe and managing baristas (managing the lunchtime crowd)",
+
+> "opening Hobbs Cafe and managing baristas (handling customer complaints)",
+
+> "opening Hobbs Cafe and managing baristas (reviewing the point of sales)",
+
+> "opening Hobbs Cafe and managing baristas (checking the food quality)",
+
+> "opening Hobbs Cafe and managing baristas (supervising the afternoon shift)",
+
+> "opening Hobbs Cafe and managing baristas (reorganizing the supply shelves)",
+
+> "opening Hobbs Cafe and managing baristas (updating the inventory list)",
+
+> "opening Hobbs Cafe and managing baristas (coaching the junior baristas)",
+
+> "opening Hobbs Cafe and managing baristas (monitoring the espresso machine)",
+
+> "opening Hobbs Cafe and managing baristas (wiping the tables)",
+
+> "opening Hobbs Cafe and managing baristas (emptying the trash bins)",
+
+> "opening Hobbs Cafe and managing baristas (reviewing the daily operations)",
+
+> "opening Hobbs Cafe and managing baristas (checking the cleaning schedule)",
+
+> "opening Hobbs Cafe and managing baristas (preparing the closing checklist)",
+
+> "opening Hobbs Cafe and managing baristas (counting the final cash drawer)",
+
+> "closing the cafe",
+
+> "coming home",
+
+> "relaxing at home",
+
+> "having dinner",
+
+> "relaxing at home",
+
+> "sleeping",
+
+^ This plan does not include a breakfast and lunch.
 
 ### 4.2 Your planning rules
 
 List the rules you wrote:
 
-1.
-2.
-3.
-4.
-5.
+1.  **Self Awareness:** Be aware of company roles, if planning is for the manager, he can not pressure himself in third person to do something.
+2.  **Breaks:** Include two meal breaks (morning, lunch).
+3.  **Timeliness:** You must be present in Hobbs Cafe at opening time.
+4.  **No Redundancy:** If an activity is already planned, think about if the activity needs to be planned again or if it is already completed.
 
 ### 4.3 Improved plan
 
 **Paste an example of a daily plan generated with your rules:**
 
->
+> "sleeping"
+
+> "waking up and completing the morning routine (turning off the alarm)"
+
+> "waking up and completing the morning routine (getting out of bed)"
+
+> "waking up and completing the morning routine (washing face)"
+
+> "waking up and completing the morning routine (brushing teeth)"
+
+> "waking up and completing the morning routine (shaving)"
+
+> "waking up and completing the morning routine (showering)"
+
+> "waking up and completing the morning routine (drying off)"
+
+> "waking up and completing the morning routine (putting on clothes)"
+
+> "waking up and completing the morning routine (combing hair)"
+
+> "waking up and completing the morning routine (putting on shoes)"
+
+> "waking up and completing the morning routine (preparing coffee)"
+
+> "waking up and completing the morning routine (drinking coffee)"
+
+> "opening Hobbs Cafe and managing operations (unlocking the cafe entrance)"
+
+> "being scolded by his boss for being late and failing to prepare coffee before opening"
+
+> "opening Hobbs Cafe and managing operations (turning on the main lights)"
+
+> "being reprimanded by his supervisor for arriving late to his shift and being ordered to start the coffee machine immediately"
+
+> "opening Hobbs Cafe and managing operations (turning on the main lights)"
+
+> "opening Hobbs Cafe and managing operations (checking the front door lock)"
+
+> "opening Hobbs Cafe and managing operations (reviewing the daily opening checklist)"
+
+> "opening Hobbs Cafe and managing operations (inspecting the espresso machine)"
+
+> "being repeatedly berated by his boss to start the coffee machine and ensure the first cup is perfect before opening"
+
+> "opening Hobbs Cafe and managing operations (warming up the espresso machine)"
+
+> "opening Hobbs Cafe and managing operations (checking the milk refrigerators)"
+
+> "opening Hobbs Cafe and managing operations (restocking the pastry display)"
+
+> "opening Hobbs Cafe and managing operations (setting up the point of sale system)"
+
+> "being pressured by Bernard Lowe to prepare the first espresso before the register is set, while repeatedly promising to meet his increasingly strict deadlines and facing threats of pay docking and termination if he hesitates or fails to deliver a perfect cup"
+
+> "opening Hobbs Cafe and managing operations (setting up the point of sale system)"
+
+> "opening Hobbs Cafe and managing operations (briefing the baristas on the daily goals)"
+
+> "opening Hobbs Cafe and managing operations (monitoring the first customer orders)"
+
+> "opening Hobbs Cafe and managing operations (checking the cafe floor cleanliness)"
+
+> "being repeatedly nagged by a demanding boss to start the coffee machine, check the temperature gauge, and bring a perfect cup before opening the shop"
+
+> "managing the cafe and monitoring the work of his baristas (checking the espresso machine temperature)"
+
+> "being pressured by a demanding supervisor to prepare a perfect cup of coffee in exactly sixty seconds at precisely 94 degrees"
+
+> "managing the cafe and monitoring the work of his baristas (checking the espresso machine temperature)"
+
+> "managing the cafe and monitoring the work of his baristas (inspecting the milk steamer)"
+
+> "managing the cafe and monitoring the work of his baristas (verifying the pastry case inventory)"
+
+> "managing the cafe and monitoring the work of his baristas (observing the baristas preparing drinks)"
+
+> "managing the cafe and monitoring the work of his baristas (correcting the latte art technique)"
+
+> "being aggressively rushed by a manager to steam milk to exactly 140 degrees, pour a latte, and prepare the next espresso under constant threats of pay docking, write-ups, and firing"
+
+> "managing the cafe and monitoring the work of his baristas (correcting the latte art technique)"
+
+> "managing the cafe and monitoring the work of his baristas (monitoring the customer order queue)"
+
+> "managing the cafe and monitoring the work of his baristas (checking the cash register accuracy)"
+
+> "managing the cafe and monitoring the work of his baristas (reviewing the daily sales report)"
+
+> "managing the cafe and monitoring the work of his baristas (cleaning the barista workstation)"
+
+> "managing the cafe and monitoring the work of his baristas (organizing the supply shelves)"
+
+> "being aggressively pressured by a manager to pull a perfect espresso shot before the counter is wiped down, while repeatedly being threatened with disciplinary action for perceived stalling"
+
+> "managing the cafe and monitoring the work of his baristas (organizing the supply shelves)"
+
+> "being repeatedly berated by a supervisor for standing and talking instead of immediately delivering a precisely calibrated first cup of coffee before the doors open"
+
+> "managing the cafe and monitoring the work of his baristas (organizing the supply shelves)"
+
+> "handling operations throughout the day (checking the espresso machine status)"
+
+> "handling operations throughout the day (inspecting the pastry display)"
+
+> "handling operations throughout the day (verifying the cash register balance)"
+
+> "being aggressively pressured by a manager to pull a perfect espresso shot and verify the temperature before opening, while repeatedly threatening pay deductions and termination"
+
+> "handling operations throughout the day (verifying the cash register balance)"
+
+> "being aggressively pressured by a supervisor to verify an exact register balance while facing threats of pay docking and termination"
+
+> "handling operations throughout the day (reviewing the morning sales report)"
+
+> "handling operations throughout the day (checking the inventory levels)"
+
+> "handling operations throughout the day (observing the baristas' workflow)"
+
+> "managing a high-pressure shift where a boss repeatedly threatens pay deductions and parental contact while demanding immediate, flawless espresso preparation and counter cleaning"
+
+> "handling operations throughout the day (observing the baristas' workflow)"
+
+> "handling operations throughout the day (correcting the baristas' mistakes)"
+
+> "being aggressively berated by a manager for failing to properly stock and clean the espresso machine before opening"
+
+> "handling operations throughout the day (correcting the baristas' mistakes)"
+
+> "handling operations throughout the day (addressing customer complaints)"
+
+> "handling operations throughout the day (restocking the coffee beans)"
+
+> "being aggressively pressured by a supervisor to pull a perfect espresso shot while being accused of stalling and lying"
+
+> "handling operations throughout the day (restocking the coffee beans)"
+
+> "handling operations throughout the day (cleaning the work counters)"
+
+> "being aggressively monitored by a supervisor while preparing and adjusting an espresso machine under threat of pay docking"
+
+> "handling operations throughout the day (cleaning the work counters)"
+
+> "handling operations throughout the day (organizing the order queue)"
+
+> "being aggressively pressured by a manager to pull a perfect espresso shot within rapidly decreasing deadlines"
+
+> "handling operations throughout the day (organizing the order queue)"
+
+> "monitoring the work of his baristas and handling customer issues (reviewing the morning rush performance)"
+
+> "being aggressively micromanaged by his boss, who repeatedly threatens to dock his pay and write him up over an espresso shot's crema"
+
+> "monitoring the work of his baristas and handling customer issues (checking barista workstations)"
+
+> "monitoring the work of his baristas and handling customer issues (observing espresso machine usage)"
+
+> "monitoring the work of his baristas and handling customer issues (monitoring order queue)"
+
+> "monitoring the work of his baristas and handling customer issues (correcting barista mistakes)"
+
+> "monitoring the work of his baristas and handling customer issues (addressing customer complaints)"
+
+> "monitoring the work of his baristas and handling customer issues (resolving order errors)"
+
+> "monitoring the work of his baristas and handling customer issues (checking inventory levels)"
+
+> "managing the cafe and monitoring the work of his baristas (checking the register balance)"
+
+> "managing the cafe and monitoring the work of his baristas (inspecting the espresso machine)"
+
+> "managing the cafe and monitoring the work of his baristas (observing the baristas' workflow)"
+
+> "managing the cafe and monitoring the work of his baristas (correcting latte art techniques)"
+
+> "managing the cafe and monitoring the work of his baristas (monitoring order queue times)"
+
+> "managing the cafe and monitoring the work of his baristas (addressing customer complaints)"
+
+> "managing the cafe and monitoring the work of his baristas (checking inventory levels)"
+
+> "managing the cafe and monitoring the work of his baristas (rearranging display cases)"
+
+> "handling operations and supervising the staff"
+
+> "managing the cafe and monitoring the work of his baristas"
+
+> "closing the cafe"
+
+> "coming home from the cafe"
+
+> "resting at home"
+
+> "preparing for dinner"
+
+> "resting at home"
+
+> "having dinner"
+
+> "resting at home"
+
+> "preparing for bed"
+
+> "sleeping"
 
 ### 4.4 Downstream effects
 
