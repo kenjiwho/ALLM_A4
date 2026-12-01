@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "managing the cafe and monitoring the work of his baristas (reviewing the morning customer feedback) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating counter preparation and pastry case alignment to avoid Bernard's inspection while Maeve calibrates the espresso machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I'm just unlocking the door. I saw you already had the second batch of espresso drinks going. Do you need a hand with the counter before Bernard checks it?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, please. I'm trying to get the counter straight before he sees it, but I keep second-guessing the cup alignment. If you could just check the pastry case, I'll handle the espresso machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll check the pastry case right now. I'll make sure everything is lined up properly so Bernard doesn't have anything to say. Just let me know if the espresso machine needs anything else."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I'll focus on the machine. Please make sure the pastry case is spotless, too. Bernard is already hovering near the back."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm on it. I'll wipe down the pastry case and check the alignment. Let me know if the machine is ready, and I'll keep an eye out for Bernard."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'm running the calibration now. Please don't let him see the counter until I say it's ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I'll keep the counter clear and watch for him. I'll let you know the moment he moves toward the front."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll let you know when the calibration is done and the counter is ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'll stay at the register and keep the counter clear. Let me know the second the machine is calibrated and the counter is ready."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating counter preparation and pastry case alignment to avoid Bernard's inspection while Maeve calibrates the espresso machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I'm just unlocking the door. I saw you already had the second batch of espresso drinks going. Do you need a hand with the counter before Bernard checks it?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, please. I'm trying to get the counter straight before he sees it, but I keep second-guessing the cup alignment. If you could just check the pastry case, I'll handle the espresso machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll check the pastry case right now. I'll make sure everything is lined up properly so Bernard doesn't have anything to say. Just let me know if the espresso machine needs anything else."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I'll focus on the machine. Please make sure the pastry case is spotless, too. Bernard is already hovering near the back."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm on it. I'll wipe down the pastry case and check the alignment. Let me know if the machine is ready, and I'll keep an eye out for Bernard."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'm running the calibration now. Please don't let him see the counter until I say it's ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I'll keep the counter clear and watch for him. I'll let you know the moment he moves toward the front."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll let you know when the calibration is done and the counter is ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'll stay at the register and keep the counter clear. Let me know the second the machine is calibrated and the counter is ready."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:18:40"
+  }
+}

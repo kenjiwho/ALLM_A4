@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        20
+      ],
+      "pronunciato": "☕📦",
+      "description": "managing cafe operations and monitoring baristas (checking the supply inventory) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating café opening tasks, specifically preparing the espresso machine and checking inventory, while anticipating Bernard's close supervision @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi Maeve, I'm just getting here. Bernard's already rearranging the seating, so I'll get started on the espresso machine."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, thanks. I'm checking inventory levels right now, but I'll keep an eye on the machine too. Bernard is going to be watching closely today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure it's ready before the first rush. Let me know if you need a hand with the inventory."
+        ],
+        [
+          "Maeve Millay",
+          "No, I'm fine. Just make sure the steam wand is hissing before Bernard checks."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I'll get it ready."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating café opening tasks, specifically preparing the espresso machine and checking inventory, while anticipating Bernard's close supervision @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi Maeve, I'm just getting here. Bernard's already rearranging the seating, so I'll get started on the espresso machine."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, thanks. I'm checking inventory levels right now, but I'll keep an eye on the machine too. Bernard is going to be watching closely today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure it's ready before the first rush. Let me know if you need a hand with the inventory."
+        ],
+        [
+          "Maeve Millay",
+          "No, I'm fine. Just make sure the steam wand is hissing before Bernard checks."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I'll get it ready."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:40:20"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕️📢",
+      "description": "overseeing baristas and handling customer complaints (addressing a slow service complaint) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the machine and milk fridge before Bernard's inspection @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I've got the machine warming up. The pressure gauge is holding steady at 9 bars. Are you almost done with the milk fridge? I want to make sure everything is in order before Bernard checks the line."
+        ],
+        [
+          "Maeve Millay",
+          "Almost. I just need to wipe down the top shelf and check the temperature. I don't want Bernard to find any reason to write me up before we even open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, take your time. I'll keep an eye on the pressure gauge and make sure the steam wand is hissing. Let me know when you're done so we can do a final check before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'm almost done. I just need to check the temperature one last time. I don't want Bernard to find any reason to write me up before we even open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'll keep the steam wand hissing and watch the pressure gauge. Let me know the moment you're done so we can do a final check before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "I'm done. The temperature is at 38 degrees and the top shelf is wiped down. Can you double-check the steam wand for me? I just want to be absolutely sure it's ready before Bernard sees it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm checking it right now. The steam is hissing and the pressure is steady. We're ready."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I appreciate it. Let's just keep everything in order so Bernard doesn't have a reason to write us up."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the machine and milk fridge before Bernard's inspection @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I've got the machine warming up. The pressure gauge is holding steady at 9 bars. Are you almost done with the milk fridge? I want to make sure everything is in order before Bernard checks the line."
+        ],
+        [
+          "Maeve Millay",
+          "Almost. I just need to wipe down the top shelf and check the temperature. I don't want Bernard to find any reason to write me up before we even open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, take your time. I'll keep an eye on the pressure gauge and make sure the steam wand is hissing. Let me know when you're done so we can do a final check before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'm almost done. I just need to check the temperature one last time. I don't want Bernard to find any reason to write me up before we even open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'll keep the steam wand hissing and watch the pressure gauge. Let me know the moment you're done so we can do a final check before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "I'm done. The temperature is at 38 degrees and the top shelf is wiped down. Can you double-check the steam wand for me? I just want to be absolutely sure it's ready before Bernard sees it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm checking it right now. The steam is hissing and the pressure is steady. We're ready."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I appreciate it. Let's just keep everything in order so Bernard doesn't have a reason to write us up."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:38:30"
+  }
+}

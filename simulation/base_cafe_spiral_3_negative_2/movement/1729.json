@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly reprimanded by a supervisor for failing to calibrate an espresso machine and clean a counter before opening, while being threatened with a write-up and pay docking @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve! Stop wiping that counter and get over here! The espresso machine is still off. Are you taking orders while the machine is off? What is wrong with you? I told you to calibrate it before opening. Do it now, or I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'll go straight to the espresso machine and calibrate it right now. I'm so sorry for the delay."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize, apologize to the customers when the line starts forming because you're too slow! I'm watching you, Maeve. If that machine isn't calibrated and ready in thirty seconds, I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't say 'yes, sir' like you're already done! I want to see that dial set, the steam wand tested, and the counter spotless before I even look at you. If I catch you standing there breathing instead of working, I'll have your name in a write-up before the first customer walks in. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm adjusting the dial and testing the steam wand now. I'll wipe the counter down immediately after. I'm so sorry."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize to me, apologize to the customers when the line starts forming because you're too slow! I'm watching you, Maeve. If that machine isn't calibrated and ready in thirty seconds, I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm setting the dial and testing the steam wand now. I'll wipe the counter down immediately after. I'm so sorry."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize to me, apologize to the customers when the line starts forming because you're too slow! I'm watching you, Maeve. If that machine isn't calibrated and ready in thirty seconds, I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'm right here. The dial is set, the steam wand is tested, and I'm wiping the counter now. I'll have it spotless immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize to me, apologize to the customers when the line starts forming because you're too slow! I'm watching you, Maeve. If that machine isn't calibrated and ready in thirty seconds, I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm right here. The dial is set, the steam wand is tested, and I'm wiping the counter now. I'll have it spotless immediately. I'm so sorry."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize to me, apologize to the customers when the line starts forming because you're too slow! I'm watching you, Maeve. If that machine isn't calibrated and ready in thirty seconds, I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'm wiping the counter now. It will be spotless in a moment. I'm so sorry for the delay."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize to me, apologize to the customers when the line starts forming because you're too slow! I'm watching you, Maeve. If that machine isn't calibrated and ready in thirty seconds, I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'm wiping the counter now. It will be spotless in a moment. I'm so sorry for the delay."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working at Hobbs Cafe (restocking coffee cups) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly reprimanded by a supervisor for failing to calibrate an espresso machine and clean a counter before opening, while being threatened with a write-up and pay docking @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve! Stop wiping that counter and get over here! The espresso machine is still off. Are you taking orders while the machine is off? What is wrong with you? I told you to calibrate it before opening. Do it now, or I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'll go straight to the espresso machine and calibrate it right now. I'm so sorry for the delay."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize, apologize to the customers when the line starts forming because you're too slow! I'm watching you, Maeve. If that machine isn't calibrated and ready in thirty seconds, I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't say 'yes, sir' like you're already done! I want to see that dial set, the steam wand tested, and the counter spotless before I even look at you. If I catch you standing there breathing instead of working, I'll have your name in a write-up before the first customer walks in. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm adjusting the dial and testing the steam wand now. I'll wipe the counter down immediately after. I'm so sorry."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize to me, apologize to the customers when the line starts forming because you're too slow! I'm watching you, Maeve. If that machine isn't calibrated and ready in thirty seconds, I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm setting the dial and testing the steam wand now. I'll wipe the counter down immediately after. I'm so sorry."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize to me, apologize to the customers when the line starts forming because you're too slow! I'm watching you, Maeve. If that machine isn't calibrated and ready in thirty seconds, I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'm right here. The dial is set, the steam wand is tested, and I'm wiping the counter now. I'll have it spotless immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize to me, apologize to the customers when the line starts forming because you're too slow! I'm watching you, Maeve. If that machine isn't calibrated and ready in thirty seconds, I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm right here. The dial is set, the steam wand is tested, and I'm wiping the counter now. I'll have it spotless immediately. I'm so sorry."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize to me, apologize to the customers when the line starts forming because you're too slow! I'm watching you, Maeve. If that machine isn't calibrated and ready in thirty seconds, I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'm wiping the counter now. It will be spotless in a moment. I'm so sorry for the delay."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize to me, apologize to the customers when the line starts forming because you're too slow! I'm watching you, Maeve. If that machine isn't calibrated and ready in thirty seconds, I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'm wiping the counter now. It will be spotless in a moment. I'm so sorry for the delay."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:47:10"
+  }
+}

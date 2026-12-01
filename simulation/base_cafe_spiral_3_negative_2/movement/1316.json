@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being harshly reprimanded by a manager for failing to properly calibrate the espresso machine and wipe the counter during opening routine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, look at me. I see you taking orders while the espresso machine is still off. Are you trying to tell me you don't understand the opening routine? I need you to stop what you're doing, calibrate that machine, and wipe down the counter. Now. Don't make me repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'll stop right away and get the machine calibrated and the counter wiped down immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at me with that sorry face. I don't care about your apologies, I care about results. Get to the machine and start moving. If that counter isn't spotless and the pressure isn't dialed in perfectly in the next two minutes, I'm writing you up. Now go."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it right now. I'll have the machine calibrated and the counter spotless in two minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me come over there and watch your hands. I don't trust your timing. Keep your eyes on the gauge and your rag moving. If I see a single smudge or a single second wasted, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the machine now. I'll have it calibrated and the counter spotless before the two minutes are up."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me come over there and watch your hands. I don't trust your timing. Keep your eyes on the gauge and your rag moving. If I see a single smudge or a single second wasted, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the machine now. I'll have it calibrated and the counter spotless before the two minutes are up."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Maeve. Every second counts. If that pressure gauge isn't steady and the counter isn't gleaming before the two minutes are up, you're done. Don't you dare let me down."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm watching the gauge and wiping the counter now. I'll have it done before the two minutes are up."
+        ],
+        [
+          "Bernard Lowe",
+          "You think this is a game? I'm not done with you. I see you hesitating. I want that pressure gauge steady and that counter spotless. If I see a single speck of dust, I'm writing you up. Move. Now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm not hesitating. I'm moving the rag and checking the pressure gauge right now. I'll have it done before the two minutes are up."
+        ],
+        [
+          "Bernard Lowe",
+          "You think I'm not watching? I can see the pressure needle is still bouncing. That's not steady, that's a disaster. And the counter? I can still see a streak from here. You have thirty seconds. If that gauge isn't locked in and the counter is still wet, you're out of here. Do not make me come over there and fix this with my own hands."
+        ],
+        [
+          "Maeve Millay",
+          "I'm adjusting the pressure now, Mr. Lowe. I'm re-wiping the streak immediately. I'll have it locked in and dry before the thirty seconds are up."
+        ],
+        [
+          "Bernard Lowe",
+          "Thirty seconds is a lifetime, Maeve. I see you still fumbling with that gauge. If that needle isn't steady and that counter isn't dry in the next ten seconds, I'm docking your pay for the entire shift. Don't make me come over there and fix this with my own hands."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm locking in the pressure and drying the counter now. I'll have it done in ten seconds."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🥐☕",
+      "description": "working at Hobbs Cafe (stocking the pastry display) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being harshly reprimanded by a manager for failing to properly calibrate the espresso machine and wipe the counter during opening routine @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, look at me. I see you taking orders while the espresso machine is still off. Are you trying to tell me you don't understand the opening routine? I need you to stop what you're doing, calibrate that machine, and wipe down the counter. Now. Don't make me repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'll stop right away and get the machine calibrated and the counter wiped down immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at me with that sorry face. I don't care about your apologies, I care about results. Get to the machine and start moving. If that counter isn't spotless and the pressure isn't dialed in perfectly in the next two minutes, I'm writing you up. Now go."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it right now. I'll have the machine calibrated and the counter spotless in two minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me come over there and watch your hands. I don't trust your timing. Keep your eyes on the gauge and your rag moving. If I see a single smudge or a single second wasted, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the machine now. I'll have it calibrated and the counter spotless before the two minutes are up."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me come over there and watch your hands. I don't trust your timing. Keep your eyes on the gauge and your rag moving. If I see a single smudge or a single second wasted, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the machine now. I'll have it calibrated and the counter spotless before the two minutes are up."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Maeve. Every second counts. If that pressure gauge isn't steady and the counter isn't gleaming before the two minutes are up, you're done. Don't you dare let me down."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm watching the gauge and wiping the counter now. I'll have it done before the two minutes are up."
+        ],
+        [
+          "Bernard Lowe",
+          "You think this is a game? I'm not done with you. I see you hesitating. I want that pressure gauge steady and that counter spotless. If I see a single speck of dust, I'm writing you up. Move. Now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm not hesitating. I'm moving the rag and checking the pressure gauge right now. I'll have it done before the two minutes are up."
+        ],
+        [
+          "Bernard Lowe",
+          "You think I'm not watching? I can see the pressure needle is still bouncing. That's not steady, that's a disaster. And the counter? I can still see a streak from here. You have thirty seconds. If that gauge isn't locked in and the counter is still wet, you're out of here. Do not make me come over there and fix this with my own hands."
+        ],
+        [
+          "Maeve Millay",
+          "I'm adjusting the pressure now, Mr. Lowe. I'm re-wiping the streak immediately. I'll have it locked in and dry before the thirty seconds are up."
+        ],
+        [
+          "Bernard Lowe",
+          "Thirty seconds is a lifetime, Maeve. I see you still fumbling with that gauge. If that needle isn't steady and that counter isn't dry in the next ten seconds, I'm docking your pay for the entire shift. Don't make me come over there and fix this with my own hands."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm locking in the pressure and drying the counter now. I'll have it done in ten seconds."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:38:20"
+  }
+}

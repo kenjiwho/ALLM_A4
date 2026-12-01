@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being micromanaged by a demanding supervisor about calibrating an espresso machine, cleaning a counter, and straightening cups under the threat of write-ups and pay docking @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Bernard, I'm right here. I've got the espresso machine calibrated and the counter is spotless. I just need to make sure the cups are lined up exactly how you want them before the first customer comes in. I don't want to get written up."
+        ],
+        [
+          "Bernard Lowe",
+          "Spotless? Don't make me check it. If I find a single smudge or a crooked cup, you're writing it up yourself. Get to the register. I'm not done inspecting."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm heading to the register now. I'll keep an eye on the cups and make sure everything stays exactly where it should be."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. If the register isn't balanced by the time I get back, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm at the register now. I'll make sure it's balanced before you get back."
+        ],
+        [
+          "Bernard Lowe",
+          "You think I'm going to trust you with the register? I'm watching you, Maeve. One wrong move and I'm writing you up. Now, get back to the espresso machine and make sure it's calibrated to my exact specifications. I don't trust you to do it right the first time."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm heading back to the espresso machine now. I'll calibrate it to your exact specifications and double-check the counter and cups again before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'double-check' it. Just do it right the first time. I'm going to be right here watching every second you waste. If that machine isn't perfect in five minutes, I'm writing you up myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm at the machine now. I'll have it calibrated and the counter wiped down in five minutes. I won't let you down."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'won't let me down'. That's not a task. I want the machine calibrated, the counter spotless, and the cups straight. I'm checking in five minutes. If it's not perfect, you're writing your own write-up."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm working on it right now. I'll have it perfect in five minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Five minutes. Don't make me come over there and tell you what 'perfect' looks like. If the temperature is off by even one degree, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving quickly. I'll have the machine calibrated, the counter spotless, and the cups straight before the five minutes are up."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't talk to me about 'quickly'. I want results. I'm going to check the temperature gauge right now. If it's not at 198 degrees, you're done. Get out of my sight."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm out of your way. I'll make sure the temperature is exactly 198 degrees."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'make sure' it's 198 degrees. I want to see it on the gauge. If I have to ask twice, you're not just writing your own write-up, you're cleaning the floors with a toothbrush. Move."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (walking along the main street toward the cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being micromanaged by a demanding supervisor about calibrating an espresso machine, cleaning a counter, and straightening cups under the threat of write-ups and pay docking @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Bernard, I'm right here. I've got the espresso machine calibrated and the counter is spotless. I just need to make sure the cups are lined up exactly how you want them before the first customer comes in. I don't want to get written up."
+        ],
+        [
+          "Bernard Lowe",
+          "Spotless? Don't make me check it. If I find a single smudge or a crooked cup, you're writing it up yourself. Get to the register. I'm not done inspecting."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm heading to the register now. I'll keep an eye on the cups and make sure everything stays exactly where it should be."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. If the register isn't balanced by the time I get back, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm at the register now. I'll make sure it's balanced before you get back."
+        ],
+        [
+          "Bernard Lowe",
+          "You think I'm going to trust you with the register? I'm watching you, Maeve. One wrong move and I'm writing you up. Now, get back to the espresso machine and make sure it's calibrated to my exact specifications. I don't trust you to do it right the first time."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm heading back to the espresso machine now. I'll calibrate it to your exact specifications and double-check the counter and cups again before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'double-check' it. Just do it right the first time. I'm going to be right here watching every second you waste. If that machine isn't perfect in five minutes, I'm writing you up myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm at the machine now. I'll have it calibrated and the counter wiped down in five minutes. I won't let you down."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'won't let me down'. That's not a task. I want the machine calibrated, the counter spotless, and the cups straight. I'm checking in five minutes. If it's not perfect, you're writing your own write-up."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm working on it right now. I'll have it perfect in five minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Five minutes. Don't make me come over there and tell you what 'perfect' looks like. If the temperature is off by even one degree, I'm docking your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving quickly. I'll have the machine calibrated, the counter spotless, and the cups straight before the five minutes are up."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't talk to me about 'quickly'. I want results. I'm going to check the temperature gauge right now. If it's not at 198 degrees, you're done. Get out of my sight."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm out of your way. I'll make sure the temperature is exactly 198 degrees."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'make sure' it's 198 degrees. I want to see it on the gauge. If I have to ask twice, you're not just writing your own write-up, you're cleaning the floors with a toothbrush. Move."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:43:20"
+  }
+}

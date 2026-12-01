@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly scolded by a demanding boss for dawdling outside and then rushing to prepare the espresso machine before opening the shop @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, you're still walking past the shops? Get your ass in here and start prepping the espresso machine. I don't have all day to watch you dawdle."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm coming in right now, Mr. Lowe. I'll get the espresso machine ready and check the inventory as soon as I'm inside."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself. I want to see that steam wand hissing before I open the door. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm right here. I'll get it hissing immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not listening to your promises, I'm looking at the clock. You're still outside. Get in here and get that machine up to temperature. I don't want to see you wasting a single second."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm inside, Mr. Lowe. I'm at the machine now. I'll have it hissing as soon as it's up to temperature."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're at the machine, but I don't see the steam yet. You have less than ten minutes before the doors open. Don't let me down."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm turning the steam wand on right now. I'll make sure it's hissing before you check."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize to me. I don't care about your feelings, I care about the machine. If that steam wand isn't hissing in five minutes, I'm writing you up. Now get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm turning it on now. I'll make sure it's hissing before you check."
+        ],
+        [
+          "Bernard Lowe",
+          "I can hear the machine, but I can't see the steam yet. Don't just stand there, keep an eye on the pressure. If that wand isn't hissing when I walk over, you're done for."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm watching the pressure gauge, Mr. Lowe. It's climbing fast. I'll keep the wand hissing until you check it."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me, show me. I'm walking over to the machine right now. If that gauge isn't in the red and the steam isn't hissing, you're done for."
+        ],
+        [
+          "Dolores Abernathy",
+          "It's hissing, Mr. Lowe. The gauge is in the red and the steam is steady. I'm ready for your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see the steam, but I'm not buying it. You think you can just stand there and call it a day? Get behind the counter and start pulling shots. If I see you idle for one second, I'm writing you up."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm behind the counter now. I'll start pulling shots immediately and keep everything moving."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly scolded by a demanding boss for dawdling outside and then rushing to prepare the espresso machine before opening the shop @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, you're still walking past the shops? Get your ass in here and start prepping the espresso machine. I don't have all day to watch you dawdle."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm coming in right now, Mr. Lowe. I'll get the espresso machine ready and check the inventory as soon as I'm inside."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself. I want to see that steam wand hissing before I open the door. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm right here. I'll get it hissing immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not listening to your promises, I'm looking at the clock. You're still outside. Get in here and get that machine up to temperature. I don't want to see you wasting a single second."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm inside, Mr. Lowe. I'm at the machine now. I'll have it hissing as soon as it's up to temperature."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're at the machine, but I don't see the steam yet. You have less than ten minutes before the doors open. Don't let me down."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm turning the steam wand on right now. I'll make sure it's hissing before you check."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize to me. I don't care about your feelings, I care about the machine. If that steam wand isn't hissing in five minutes, I'm writing you up. Now get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm turning it on now. I'll make sure it's hissing before you check."
+        ],
+        [
+          "Bernard Lowe",
+          "I can hear the machine, but I can't see the steam yet. Don't just stand there, keep an eye on the pressure. If that wand isn't hissing when I walk over, you're done for."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm watching the pressure gauge, Mr. Lowe. It's climbing fast. I'll keep the wand hissing until you check it."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me, show me. I'm walking over to the machine right now. If that gauge isn't in the red and the steam isn't hissing, you're done for."
+        ],
+        [
+          "Dolores Abernathy",
+          "It's hissing, Mr. Lowe. The gauge is in the red and the steam is steady. I'm ready for your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see the steam, but I'm not buying it. You think you can just stand there and call it a day? Get behind the counter and start pulling shots. If I see you idle for one second, I'm writing you up."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm behind the counter now. I'll start pulling shots immediately and keep everything moving."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working at Hobbs Cafe (stocking the espresso machine) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:45:00"
+  }
+}

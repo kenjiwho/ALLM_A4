@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly pressured and threatened by his manager to prepare the espresso machine before opening, while he is already working on it @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve! Move it! I've told you a dozen times to get behind the counter and prep that espresso machine. We open in ten minutes and I don't have time to wait around while you stand there looking at the floor. Get to work!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'm coming right now. I just got here and was still settling in. I'll get behind the counter and start prepping the espresso machine immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself, Maeve. I don't care if you just walked in the door. The clock is ticking, and I need that machine ready before the first customer walks in. Get your hands moving and stop apologizing. I want to see steam in that portafilter in five minutes, or we're going to have a longer conversation about your performance. Now move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep it that way. I want to see that machine steaming, not just standing there. If I catch you dawdling, I'm writing it down. Now get to it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm at the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear another word out of you until that machine is ready. Get to it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me come over there and watch you do it. I want to see that machine ready before the doors open, Maeve. No excuses, no dawdling. Get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm working on it."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're at the machine, but I can't see the steam yet. Keep your eyes on the gauge and your hands busy. I'll be watching."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm keeping an eye on the gauge and I'll have it steaming right away."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear 'right away.' I want to see it. You have four minutes left. Don't waste them."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm watching the gauge and it's heating up now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see it yet. Keep your eyes on that gauge and your hands busy. I want to see steam, not excuses. You have three minutes left. Don't make me come over there and watch you do it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm watching the gauge and it's heating up now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        123,
+        54
+      ],
+      "pronunciato": "👟☕",
+      "description": "walking to Hobbs Cafe (putting on walking shoes) @ the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:closet",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly pressured and threatened by his manager to prepare the espresso machine before opening, while he is already working on it @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve! Move it! I've told you a dozen times to get behind the counter and prep that espresso machine. We open in ten minutes and I don't have time to wait around while you stand there looking at the floor. Get to work!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'm coming right now. I just got here and was still settling in. I'll get behind the counter and start prepping the espresso machine immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself, Maeve. I don't care if you just walked in the door. The clock is ticking, and I need that machine ready before the first customer walks in. Get your hands moving and stop apologizing. I want to see steam in that portafilter in five minutes, or we're going to have a longer conversation about your performance. Now move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep it that way. I want to see that machine steaming, not just standing there. If I catch you dawdling, I'm writing it down. Now get to it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm at the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear another word out of you until that machine is ready. Get to it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me come over there and watch you do it. I want to see that machine ready before the doors open, Maeve. No excuses, no dawdling. Get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm working on it."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're at the machine, but I can't see the steam yet. Keep your eyes on the gauge and your hands busy. I'll be watching."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm keeping an eye on the gauge and I'll have it steaming right away."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear 'right away.' I want to see it. You have four minutes left. Don't waste them."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm watching the gauge and it's heating up now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see it yet. Keep your eyes on that gauge and your hands busy. I want to see steam, not excuses. You have three minutes left. Don't make me come over there and watch you do it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm watching the gauge and it's heating up now."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:03:00"
+  }
+}

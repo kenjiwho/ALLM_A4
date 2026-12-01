@@ -1,0 +1,84 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being strictly instructed to calibrate the espresso machine and wipe the counter spotlessly before the first customer arrives @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm just getting the machines ready and checking the task list. Let me know if there's anything specific you need done first."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'let me know'. I'm standing right here. Get the espresso machine calibrated and the counter wiped down before the first customer walks in. I don't want any mistakes today."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it. I'll have the espresso machine calibrated and the counter wiped down right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'right away'. I want it done before I finish my coffee. And keep your eyes open. I don't want to see a single smudge on that counter."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'll make sure it's spotless before you finish your coffee."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now get to work. I'll be watching."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        121,
+        46
+      ],
+      "pronunciato": "🍳🥞",
+      "description": "having breakfast (heating breakfast food) @ the Ville:Dorm for Oak Hill College:kitchen:toaster",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        26
+      ],
+      "pronunciato": "💬",
+      "description": "being strictly instructed to calibrate the espresso machine and wipe the counter spotlessly before the first customer arrives @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm just getting the machines ready and checking the task list. Let me know if there's anything specific you need done first."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'let me know'. I'm standing right here. Get the espresso machine calibrated and the counter wiped down before the first customer walks in. I don't want any mistakes today."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it. I'll have the espresso machine calibrated and the counter wiped down right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'right away'. I want it done before I finish my coffee. And keep your eyes open. I don't want to see a single smudge on that counter."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'll make sure it's spotless before you finish your coffee."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now get to work. I'll be watching."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:16:10"
+  }
+}

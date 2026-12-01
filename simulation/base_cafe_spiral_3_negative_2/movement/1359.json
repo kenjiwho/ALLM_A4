@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly berated by a manager for slow work and threatened with pay docking and write-ups while preparing milk pitchers and cleaning the counter @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, what in the world are you doing standing around with those pitchers? The espresso machine is still warming up and you're just... hovering. Pick up the pace. I need this counter spotless and those pitchers prepped before the first customer walks in. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm prepping the milk pitchers right now. I'll get the counter spotless and have everything ready before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at me like that. I don't care about your apologies, I care about results. Get your hands moving. If that counter isn't spotless and those pitchers aren't prepped before the first customer walks in, I will be docking your pay. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping the counter and prepping the pitchers now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at me like that. I don't care about your apologies, I care about results. Get your hands moving. If that counter isn't spotless and those pitchers aren't prepped before the first customer walks in, I will be docking your pay. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping the counter and prepping the pitchers now."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're wiping, but I can also see you're still not moving fast enough. I need to see that counter gleaming and those pitchers lined up in perfect order. If I have to say it one more time, it's going to be a write-up. Get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm moving faster. I'll have the counter gleaming and the pitchers lined up in perfect order before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there nodding at me like a bobblehead. I need to see the counter gleaming and those pitchers lined up in perfect order. If I have to say it one more time, it's going to be a write-up. Get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm moving faster. I'll have the counter gleaming and the pitchers lined up in perfect order before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop talking and start working! I don't need a promise, I need that counter clean and those pitchers in a line. If I catch you standing there again, I'm writing you up and docking your pay. Move it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Dolores. If that counter isn't spotless and those pitchers aren't lined up in perfect order before the first customer walks in, you're getting a write-up. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear another word out of you. Just get to work. If I have to come over there and check that counter again, you're in trouble. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly berated by a manager for slow work and threatened with pay docking and write-ups while preparing milk pitchers and cleaning the counter @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, what in the world are you doing standing around with those pitchers? The espresso machine is still warming up and you're just... hovering. Pick up the pace. I need this counter spotless and those pitchers prepped before the first customer walks in. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm prepping the milk pitchers right now. I'll get the counter spotless and have everything ready before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at me like that. I don't care about your apologies, I care about results. Get your hands moving. If that counter isn't spotless and those pitchers aren't prepped before the first customer walks in, I will be docking your pay. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping the counter and prepping the pitchers now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at me like that. I don't care about your apologies, I care about results. Get your hands moving. If that counter isn't spotless and those pitchers aren't prepped before the first customer walks in, I will be docking your pay. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping the counter and prepping the pitchers now."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're wiping, but I can also see you're still not moving fast enough. I need to see that counter gleaming and those pitchers lined up in perfect order. If I have to say it one more time, it's going to be a write-up. Get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm moving faster. I'll have the counter gleaming and the pitchers lined up in perfect order before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there nodding at me like a bobblehead. I need to see the counter gleaming and those pitchers lined up in perfect order. If I have to say it one more time, it's going to be a write-up. Get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm moving faster. I'll have the counter gleaming and the pitchers lined up in perfect order before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop talking and start working! I don't need a promise, I need that counter clean and those pitchers in a line. If I catch you standing there again, I'm writing you up and docking your pay. Move it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Dolores. If that counter isn't spotless and those pitchers aren't lined up in perfect order before the first customer walks in, you're getting a write-up. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear another word out of you. Just get to work. If I have to come over there and check that counter again, you're in trouble. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working at Hobbs Cafe (preparing the third espresso drinks) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:45:30"
+  }
+}

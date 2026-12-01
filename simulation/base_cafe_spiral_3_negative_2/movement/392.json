@@ -1,0 +1,92 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe and opening it (walking to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        121,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "waiting for Dolores to finish while preparing the machines and lights @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hi Dolores. I'm just unlocking the door. Are you ready to head in?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Oh, hi Maeve. Yes, I'm just finishing up here. I'll be right with you."
+        ],
+        [
+          "Maeve Millay",
+          "No rush. I'll get the lights on and the machines ready while you finish."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I'm almost done. I'll be in just a moment."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll be over here by the machines. Let me know if you need a hand with anything."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll be right there. Thanks for getting everything started."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll see you in a minute."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        116,
+        46
+      ],
+      "pronunciato": "💬",
+      "description": "waiting for Dolores to finish while preparing the machines and lights @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hi Dolores. I'm just unlocking the door. Are you ready to head in?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Oh, hi Maeve. Yes, I'm just finishing up here. I'll be right with you."
+        ],
+        [
+          "Maeve Millay",
+          "No rush. I'll get the lights on and the machines ready while you finish."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I'm almost done. I'll be in just a moment."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll be over here by the machines. Let me know if you need a hand with anything."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll be right there. Thanks for getting everything started."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll see you in a minute."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:04:20"
+  }
+}

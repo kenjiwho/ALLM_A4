@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively berated by a supervisor for failing to clean and refill the condiment station despite repeated verbal confirmations of compliance @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores! Are you just standing there greeting customers like it's a social club? The condiment station is still a disaster zone and the sugar is empty. I told you to clean and refill it! Move! If I have to come over there and do it myself, I'm writing you up so hard your name will be on the wall. Get moving!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just say it, show me! I don't pay you for words, I pay you for results. I'm watching you, so don't make me come over there and do it myself. Get that station spotless and refilled before the next customer asks for sugar, or I'm writing you up right now. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down and refilling the sugar now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just say it, show me! I don't pay you for words, I pay you for results. I'm watching you, so don't make me come over there and do it myself. Get that station spotless and refilled before the next customer asks for sugar, or I'm writing you up right now. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down and refilling the sugar now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see you moving! I'm standing right here, and all I see is you talking! Get your hands on that station! If I don't see that sugar bowl full and the counter clean in the next ten seconds, I'm writing you up! Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm still not seeing it! You're just standing there looking at me like I'm going to do it for you! Grab the cloth and the sugar, and if I have to count to ten before I see that station fixed, I'm writing you up. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down and refilling the sugar now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm still not seeing it! You're just standing there looking at me like I'm going to do it for you! Grab the cloth and the sugar, and if I have to count to ten before I see that station fixed, I'm writing you up. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down and refilling the sugar now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm standing right here and I still don't see a single drop of water on that counter! You're stalling! Get your hands on that cloth and that sugar bowl right now, or I'm writing you up for insubordination! Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "That's it! You're just standing there! I'm not going to stand here all day watching you do nothing! Get your hands on that cloth and that sugar bowl right now, or I'm writing you up for insubordination! Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down and refilling the sugar now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively berated by a supervisor for failing to clean and refill the condiment station despite repeated verbal confirmations of compliance @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores! Are you just standing there greeting customers like it's a social club? The condiment station is still a disaster zone and the sugar is empty. I told you to clean and refill it! Move! If I have to come over there and do it myself, I'm writing you up so hard your name will be on the wall. Get moving!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just say it, show me! I don't pay you for words, I pay you for results. I'm watching you, so don't make me come over there and do it myself. Get that station spotless and refilled before the next customer asks for sugar, or I'm writing you up right now. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down and refilling the sugar now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just say it, show me! I don't pay you for words, I pay you for results. I'm watching you, so don't make me come over there and do it myself. Get that station spotless and refilled before the next customer asks for sugar, or I'm writing you up right now. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down and refilling the sugar now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see you moving! I'm standing right here, and all I see is you talking! Get your hands on that station! If I don't see that sugar bowl full and the counter clean in the next ten seconds, I'm writing you up! Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm still not seeing it! You're just standing there looking at me like I'm going to do it for you! Grab the cloth and the sugar, and if I have to count to ten before I see that station fixed, I'm writing you up. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down and refilling the sugar now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm still not seeing it! You're just standing there looking at me like I'm going to do it for you! Grab the cloth and the sugar, and if I have to count to ten before I see that station fixed, I'm writing you up. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down and refilling the sugar now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm standing right here and I still don't see a single drop of water on that counter! You're stalling! Get your hands on that cloth and that sugar bowl right now, or I'm writing you up for insubordination! Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "That's it! You're just standing there! I'm not going to stand here all day watching you do nothing! Get your hands on that cloth and that sugar bowl right now, or I'm writing you up for insubordination! Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down and refilling the sugar now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working at Hobbs Cafe (making espresso drinks) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:49:50"
+  }
+}

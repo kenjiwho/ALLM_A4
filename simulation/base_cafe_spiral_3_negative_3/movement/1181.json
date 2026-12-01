@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕👀",
+      "description": "overseeing baristas and handling customer complaints (checking the barista workstations) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening tasks and maintaining a steady routine to avoid scrutiny @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I was just finishing up the prep counters. I hope the lights are coming on okay. Bernard's watching closely today, so I'm trying to get everything ready before he starts checking the pressure gauge."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, Maeve. I'll check the pressure gauge and make sure the steam wand is hissing before Bernard gets here. I'll be right behind the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I'll keep an eye on the inventory levels while the machine warms up. If Bernard starts hovering, let's just keep moving and not let him see us get flustered."
+        ],
+        [
+          "Dolores Abernathy",
+          "I hear you. I'll keep the pressure steady and the wand hissing. Let's just focus on the tasks and keep moving."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I'll keep the inventory check moving and make sure the pressure gauge is in the red. Let's just keep our heads down and get through the opening."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening tasks and maintaining a steady routine to avoid scrutiny @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I was just finishing up the prep counters. I hope the lights are coming on okay. Bernard's watching closely today, so I'm trying to get everything ready before he starts checking the pressure gauge."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, Maeve. I'll check the pressure gauge and make sure the steam wand is hissing before Bernard gets here. I'll be right behind the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I'll keep an eye on the inventory levels while the machine warms up. If Bernard starts hovering, let's just keep moving and not let him see us get flustered."
+        ],
+        [
+          "Dolores Abernathy",
+          "I hear you. I'll keep the pressure steady and the wand hissing. Let's just focus on the tasks and keep moving."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I'll keep the inventory check moving and make sure the pressure gauge is in the red. Let's just keep our heads down and get through the opening."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:15:50"
+  }
+}

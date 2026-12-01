@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly berated by a demanding manager for arriving late and failing to meet strict cleaning and calibration standards before opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "You're late, Dolores. I told you to be here at 7:30 to prep the counter and calibrate the espresso machine. Where have you been? Get over here and start wiping down the counter. I don't have all day to wait for you to get your act together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm here now. I'll get right on the counter and the espresso machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking like a lost dog. I see a smudge on the counter right there. If it isn't spotless and that machine isn't calibrated before the first customer walks in, I will have a word with HR. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it. I'll make sure the counter is spotless and the machine is calibrated before anyone comes in."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking like a lost dog. I see a smudge on the counter right there. If it isn't spotless and that machine isn't calibrated before the first customer walks in, I will have a word with HR. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking like a lost dog. I see a smudge on the counter right there. If it isn't spotless and that machine isn't calibrated before the first customer walks in, I will have a word with HR. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm wiping it down right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking like a lost dog. I see a smudge on the counter right there. If it isn't spotless and that machine isn't calibrated before the first customer walks in, I will have a word with HR. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm wiping it down right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking like a lost dog. I see a smudge on the counter right there. If it isn't spotless and that machine isn't calibrated before the first customer walks in, I will have a word with HR. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm wiping it down right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking like a lost dog. I see a smudge on the counter right there. If it isn't spotless and that machine isn't calibrated before the first customer walks in, I will have a word with HR. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm wiping it down right now."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're wiping, but I can't see the results! I told you to get the espresso machine calibrated, not just stand there with a rag. If that machine isn't ready in the next five minutes, I'm writing you up. Now get to work!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm going to the espresso machine now to calibrate it. I'll make sure it's ready in five minutes."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly berated by a demanding manager for arriving late and failing to meet strict cleaning and calibration standards before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "You're late, Dolores. I told you to be here at 7:30 to prep the counter and calibrate the espresso machine. Where have you been? Get over here and start wiping down the counter. I don't have all day to wait for you to get your act together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm here now. I'll get right on the counter and the espresso machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking like a lost dog. I see a smudge on the counter right there. If it isn't spotless and that machine isn't calibrated before the first customer walks in, I will have a word with HR. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it. I'll make sure the counter is spotless and the machine is calibrated before anyone comes in."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking like a lost dog. I see a smudge on the counter right there. If it isn't spotless and that machine isn't calibrated before the first customer walks in, I will have a word with HR. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking like a lost dog. I see a smudge on the counter right there. If it isn't spotless and that machine isn't calibrated before the first customer walks in, I will have a word with HR. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm wiping it down right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking like a lost dog. I see a smudge on the counter right there. If it isn't spotless and that machine isn't calibrated before the first customer walks in, I will have a word with HR. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm wiping it down right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking like a lost dog. I see a smudge on the counter right there. If it isn't spotless and that machine isn't calibrated before the first customer walks in, I will have a word with HR. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm wiping it down right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking like a lost dog. I see a smudge on the counter right there. If it isn't spotless and that machine isn't calibrated before the first customer walks in, I will have a word with HR. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'm wiping it down right now."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're wiping, but I can't see the results! I told you to get the espresso machine calibrated, not just stand there with a rag. If that machine isn't ready in the next five minutes, I'm writing you up. Now get to work!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm going to the espresso machine now to calibrate it. I'll make sure it's ready in five minutes."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "working at Hobbs Cafe (taking the second orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:03:10"
+  }
+}

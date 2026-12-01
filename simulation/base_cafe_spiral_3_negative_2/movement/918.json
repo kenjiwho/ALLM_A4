@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "being reprimanded by his supervisor for arriving late and being ordered to calibrate the espresso machine and clean the counter immediately @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. I'm ready to start my shift."
+        ],
+        [
+          "Bernard Lowe",
+          "You're late. I told you to be here at 7:45. Where have you been? Get behind the counter and start checking the espresso machine. I don't want to hear a single excuse."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I was just finishing up in the dorm. I'll get started on the espresso machine right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't waste my time with your excuses. I want that machine calibrated and the counter wiped down before the first customer walks in. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to see you standing there. Get to the machine and start working. I'll be watching."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm heading to the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "And don't you dare let me catch you fidgeting with that register drawer again. I want to see that machine calibrated and that counter spotless before I finish my coffee. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'll get right to it."
+        ],
+        [
+          "Bernard Lowe",
+          "I'll be watching you. If I see you fidgeting with that register drawer again, I'll write you up. Get to the machine and start working."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm heading to the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear another word out of you until that machine is calibrated and that counter is spotless. Get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm heading to the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep your eyes on the machine, not on me. I'll be checking the temperature in five minutes. If it's not perfect, you're writing that up yourself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm heading to the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Five minutes. Don't make me come over there and do it for you. I want to see that temperature dial locked in before the first customer walks through that door."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "being reprimanded by his supervisor for arriving late and being ordered to calibrate the espresso machine and clean the counter immediately @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. I'm ready to start my shift."
+        ],
+        [
+          "Bernard Lowe",
+          "You're late. I told you to be here at 7:45. Where have you been? Get behind the counter and start checking the espresso machine. I don't want to hear a single excuse."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I was just finishing up in the dorm. I'll get started on the espresso machine right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't waste my time with your excuses. I want that machine calibrated and the counter wiped down before the first customer walks in. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to see you standing there. Get to the machine and start working. I'll be watching."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm heading to the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "And don't you dare let me catch you fidgeting with that register drawer again. I want to see that machine calibrated and that counter spotless before I finish my coffee. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'll get right to it."
+        ],
+        [
+          "Bernard Lowe",
+          "I'll be watching you. If I see you fidgeting with that register drawer again, I'll write you up. Get to the machine and start working."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm heading to the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear another word out of you until that machine is calibrated and that counter is spotless. Get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm heading to the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep your eyes on the machine, not on me. I'll be checking the temperature in five minutes. If it's not perfect, you're writing that up yourself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm heading to the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Five minutes. Don't make me come over there and do it for you. I want to see that temperature dial locked in before the first customer walks through that door."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "working at Hobbs Cafe (taking the first orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:32:00"
+  }
+}

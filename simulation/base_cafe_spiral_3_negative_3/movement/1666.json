@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively reprimanded by a manager for failing to operate the steam machine and threatened with disciplinary action @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, look at me. The machine is still not steaming. I am standing right here and I do not see a single drop of steam. If you do not fix this immediately, I will write you up before the first customer walks in. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I am so sorry, sir. I am checking the gauge right now. It is in the green. I am turning the steam wand on this second, I promise."
+        ],
+        [
+          "Bernard Lowe",
+          "The gauge being in the green means nothing if I don't see steam! I am watching you, Maeve. If that wand does not start hissing in the next ten seconds, I will be writing your name on that disciplinary form before the doors even open. Do not make me repeat myself. Now, move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I am turning it on now. Please, just give it a second."
+        ],
+        [
+          "Bernard Lowe",
+          "A second? You have been standing there for five minutes! I am not waiting for a miracle, I am waiting for a functioning machine. If I do not see steam in the next five seconds, I am walking to the back office and I am not coming back until you have a write-up in your hand. Do not make me wait, Maeve. Now, move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir, I am so sorry. I am turning the valve now. Please, just give it a second."
+        ],
+        [
+          "Bernard Lowe",
+          "A second? You have been standing there for five minutes! I am not waiting for a miracle, I am waiting for a functioning machine. If I do not see steam in the next five seconds, I am walking to the back office and I am not coming back until you have a write-up in your hand. Do not make me wait, Maeve. Now, move!"
+        ],
+        [
+          "Maeve Millay",
+          "I am so sorry, sir. I am turning the valve now. Please, just give it a second."
+        ],
+        [
+          "Bernard Lowe",
+          "A second? You have been standing there for five minutes! I am not waiting for a miracle, I am waiting for a functioning machine. If I do not see steam in the next five seconds, I am walking to the back office and I am not coming back until you have a write-up in your hand. Do not make me wait, Maeve. Now, move!"
+        ],
+        [
+          "Maeve Millay",
+          "I am so sorry, sir. I am turning the valve now. Please, just give it a second."
+        ],
+        [
+          "Bernard Lowe",
+          "A second? You have been standing there for five minutes! I am not waiting for a miracle, I am waiting for a functioning machine. If I do not see steam in the next five seconds, I am walking to the back office and I am not coming back until you have a write-up in your hand. Do not make me wait, Maeve. Now, move!"
+        ],
+        [
+          "Maeve Millay",
+          "I am turning the valve now, sir. I am checking the gauge again. It is in the green. I am so sorry, please just give it a second."
+        ],
+        [
+          "Bernard Lowe",
+          "You are lying to my face! I can see the gauge, Maeve, and it is not in the green! You are fumbling with those pitchers while the machine is still in the red. This is not a drill, this is a performance issue. I am not leaving this station until I see that steam, and if I have to write you up for this incompetence, I will do it right here. Move your hands away from the pitchers and get that wand hissing. Now!"
+        ],
+        [
+          "Maeve Millay",
+          "No, sir, I am not lying. I am moving the pitchers now. I am turning the valve all the way. I am looking at the gauge, it is in the green. I am so sorry, please just give it a second."
+        ],
+        [
+          "Bernard Lowe",
+          "You are lying to my face! I can see the gauge, Maeve, and it is not in the green! You are fumbling with those pitchers while the machine is still in the red. This is not a drill, this is a performance issue. I am not leaving this station until I see that steam, and if I have to write you up for this incompetence, I will do it right here. Move your hands away from the pitchers and get that wand hissing. Now!"
+        ],
+        [
+          "Maeve Millay",
+          "No, sir, I am not lying. I am moving the pitchers now. I am turning the valve all the way. I am looking at the gauge, it is in the green. I am so sorry, please just give it a second."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕️🧂",
+      "description": "working at Hobbs Cafe (setting up the condiment station) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively reprimanded by a manager for failing to operate the steam machine and threatened with disciplinary action @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, look at me. The machine is still not steaming. I am standing right here and I do not see a single drop of steam. If you do not fix this immediately, I will write you up before the first customer walks in. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I am so sorry, sir. I am checking the gauge right now. It is in the green. I am turning the steam wand on this second, I promise."
+        ],
+        [
+          "Bernard Lowe",
+          "The gauge being in the green means nothing if I don't see steam! I am watching you, Maeve. If that wand does not start hissing in the next ten seconds, I will be writing your name on that disciplinary form before the doors even open. Do not make me repeat myself. Now, move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I am turning it on now. Please, just give it a second."
+        ],
+        [
+          "Bernard Lowe",
+          "A second? You have been standing there for five minutes! I am not waiting for a miracle, I am waiting for a functioning machine. If I do not see steam in the next five seconds, I am walking to the back office and I am not coming back until you have a write-up in your hand. Do not make me wait, Maeve. Now, move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir, I am so sorry. I am turning the valve now. Please, just give it a second."
+        ],
+        [
+          "Bernard Lowe",
+          "A second? You have been standing there for five minutes! I am not waiting for a miracle, I am waiting for a functioning machine. If I do not see steam in the next five seconds, I am walking to the back office and I am not coming back until you have a write-up in your hand. Do not make me wait, Maeve. Now, move!"
+        ],
+        [
+          "Maeve Millay",
+          "I am so sorry, sir. I am turning the valve now. Please, just give it a second."
+        ],
+        [
+          "Bernard Lowe",
+          "A second? You have been standing there for five minutes! I am not waiting for a miracle, I am waiting for a functioning machine. If I do not see steam in the next five seconds, I am walking to the back office and I am not coming back until you have a write-up in your hand. Do not make me wait, Maeve. Now, move!"
+        ],
+        [
+          "Maeve Millay",
+          "I am so sorry, sir. I am turning the valve now. Please, just give it a second."
+        ],
+        [
+          "Bernard Lowe",
+          "A second? You have been standing there for five minutes! I am not waiting for a miracle, I am waiting for a functioning machine. If I do not see steam in the next five seconds, I am walking to the back office and I am not coming back until you have a write-up in your hand. Do not make me wait, Maeve. Now, move!"
+        ],
+        [
+          "Maeve Millay",
+          "I am turning the valve now, sir. I am checking the gauge again. It is in the green. I am so sorry, please just give it a second."
+        ],
+        [
+          "Bernard Lowe",
+          "You are lying to my face! I can see the gauge, Maeve, and it is not in the green! You are fumbling with those pitchers while the machine is still in the red. This is not a drill, this is a performance issue. I am not leaving this station until I see that steam, and if I have to write you up for this incompetence, I will do it right here. Move your hands away from the pitchers and get that wand hissing. Now!"
+        ],
+        [
+          "Maeve Millay",
+          "No, sir, I am not lying. I am moving the pitchers now. I am turning the valve all the way. I am looking at the gauge, it is in the green. I am so sorry, please just give it a second."
+        ],
+        [
+          "Bernard Lowe",
+          "You are lying to my face! I can see the gauge, Maeve, and it is not in the green! You are fumbling with those pitchers while the machine is still in the red. This is not a drill, this is a performance issue. I am not leaving this station until I see that steam, and if I have to write you up for this incompetence, I will do it right here. Move your hands away from the pitchers and get that wand hissing. Now!"
+        ],
+        [
+          "Maeve Millay",
+          "No, sir, I am not lying. I am moving the pitchers now. I am turning the valve all the way. I am looking at the gauge, it is in the green. I am so sorry, please just give it a second."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:36:40"
+  }
+}

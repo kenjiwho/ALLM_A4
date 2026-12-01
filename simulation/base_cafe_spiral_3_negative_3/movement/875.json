@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly threatened with disciplinary action by a supervisor for failing to visibly prepare the espresso machine before opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, what is that? You're standing there like a statue. The shop opens in ten minutes. Get behind the counter and start prepping the espresso machine right now. I don't want to repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "Sorry, Mr. Lowe. I'm heading over to the espresso machine now. I'll have it steaming before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just say it, do it. I want to see that machine running, not just your mouth moving. And keep your eyes on the task, not on me."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me come over there and check it myself. I want to see the steam wand hissing in five minutes. Move it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it. The steam wand will be hissing in five minutes, I promise."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want your promise, Maeve. I want to see it. If that machine isn't up to temperature before the doors open, I'm writing you up. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm right at the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I'm watching you, Maeve. Don't think I'm not. If that machine isn't ready, you're in trouble. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm working on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I'm watching you, Maeve. Don't think I'm not. If that machine isn't ready, you're in trouble. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm working on it."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not hearing anything. If I have to come over there and see that steam wand myself, we're going to have a very long conversation about your job security. Ten minutes, Maeve. Make it count."
+        ],
+        [
+          "Maeve Millay",
+          "I hear you, Mr. Lowe. I'm right here at the machine. I'll get it up to temperature as fast as I can."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't give me that 'as fast as I can' nonsense. I don't care how fast you think you're going, I care about the result. If I don't see that steam wand hissing in five minutes, I'm coming over there myself and I'm not going to be happy about it. Now shut up and work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm working on it."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        98,
+        43
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (walking along the sidewalk) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly threatened with disciplinary action by a supervisor for failing to visibly prepare the espresso machine before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, what is that? You're standing there like a statue. The shop opens in ten minutes. Get behind the counter and start prepping the espresso machine right now. I don't want to repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "Sorry, Mr. Lowe. I'm heading over to the espresso machine now. I'll have it steaming before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just say it, do it. I want to see that machine running, not just your mouth moving. And keep your eyes on the task, not on me."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me come over there and check it myself. I want to see the steam wand hissing in five minutes. Move it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it. The steam wand will be hissing in five minutes, I promise."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want your promise, Maeve. I want to see it. If that machine isn't up to temperature before the doors open, I'm writing you up. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm right at the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I'm watching you, Maeve. Don't think I'm not. If that machine isn't ready, you're in trouble. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm working on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I'm watching you, Maeve. Don't think I'm not. If that machine isn't ready, you're in trouble. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm working on it."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not hearing anything. If I have to come over there and see that steam wand myself, we're going to have a very long conversation about your job security. Ten minutes, Maeve. Make it count."
+        ],
+        [
+          "Maeve Millay",
+          "I hear you, Mr. Lowe. I'm right here at the machine. I'll get it up to temperature as fast as I can."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't give me that 'as fast as I can' nonsense. I don't care how fast you think you're going, I care about the result. If I don't see that steam wand hissing in five minutes, I'm coming over there myself and I'm not going to be happy about it. Now shut up and work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm working on it."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:24:50"
+  }
+}

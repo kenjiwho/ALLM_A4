@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕📊",
+      "description": "managing the cafe and monitoring the work of his baristas (reviewing the daily sales targets) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating with Maeve to calibrate the espresso machine and clean the counter before the first customer arrives @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi Maeve. Thanks for getting the lights on and the machines ready. I'm just finishing up here. I need to remember to meet you by the machines after I'm done, right? I also need to make sure I'm at work by 7:45 to calibrate the espresso machine and wipe down the counter before the first customer arrives."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, meet me by the machines. I'm calibrating the espresso machine and wiping down the counter now. We need to have it ready before the first customer arrives."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll be right there. I just need to finish up here first."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, right there. I'll keep the counter clear so you can see the calibration. Hurry, please, we don't have much time before the first customer."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm heading over now. I'll be at the machines in a minute."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll keep the counter clear. Hurry, please, we don't have much time before the first customer."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost there. I'll be at the machines in a minute."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll keep the counter clear. Hurry, please, we don't have much time before the first customer."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm at the machines now. I'm sorry for making you wait. I'll help you finish the calibration and get the counter ready."
+        ],
+        [
+          "Maeve Millay",
+          "No need to apologize. I'm glad you're here. Let's get the calibration finished and the counter wiped down so we're ready for the first customer."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry for making you wait. I'll help you finish the calibration and get the counter ready."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks for coming over. Let's focus on getting the calibration done and the counter spotless so we're ready for the first customer."
+        ],
+        [
+          "Dolores Abernathy",
+          "You're right. I'm grabbing the cloth and starting on the counter. I'll check the calibration settings while I work."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Just make sure the counter is spotless and the calibration is perfect before the first customer arrives. I'll check the settings with you."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm checking the calibration settings now. The counter is almost spotless. Let's make sure everything is perfect before the first customer arrives."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Let's make sure everything is perfect before the first customer arrives. I'll check the settings with you."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating with Maeve to calibrate the espresso machine and clean the counter before the first customer arrives @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi Maeve. Thanks for getting the lights on and the machines ready. I'm just finishing up here. I need to remember to meet you by the machines after I'm done, right? I also need to make sure I'm at work by 7:45 to calibrate the espresso machine and wipe down the counter before the first customer arrives."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, meet me by the machines. I'm calibrating the espresso machine and wiping down the counter now. We need to have it ready before the first customer arrives."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll be right there. I just need to finish up here first."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, right there. I'll keep the counter clear so you can see the calibration. Hurry, please, we don't have much time before the first customer."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm heading over now. I'll be at the machines in a minute."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll keep the counter clear. Hurry, please, we don't have much time before the first customer."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost there. I'll be at the machines in a minute."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I'll keep the counter clear. Hurry, please, we don't have much time before the first customer."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm at the machines now. I'm sorry for making you wait. I'll help you finish the calibration and get the counter ready."
+        ],
+        [
+          "Maeve Millay",
+          "No need to apologize. I'm glad you're here. Let's get the calibration finished and the counter wiped down so we're ready for the first customer."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry for making you wait. I'll help you finish the calibration and get the counter ready."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks for coming over. Let's focus on getting the calibration done and the counter spotless so we're ready for the first customer."
+        ],
+        [
+          "Dolores Abernathy",
+          "You're right. I'm grabbing the cloth and starting on the counter. I'll check the calibration settings while I work."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Just make sure the counter is spotless and the calibration is perfect before the first customer arrives. I'll check the settings with you."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm checking the calibration settings now. The counter is almost spotless. Let's make sure everything is perfect before the first customer arrives."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Let's make sure everything is perfect before the first customer arrives. I'll check the settings with you."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:41:30"
+  }
+}

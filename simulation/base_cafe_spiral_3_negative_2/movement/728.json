@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly scolded by his boss for failing to properly arrange pastries and straighten coffee cups before opening the shop @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Mr. Lowe, the espresso machine is calibrated and the counter is spotless. I'm just finishing setting out the pastries."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there, Maeve. I told you to have the pastries set out before I even got here. Get moving, and make sure those coffee cups are lined up properly. I don't want to see a single smudge on that counter when the first customer walks in."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm lining them up right now. I'll double-check the counter again before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there, Maeve. I told you to have the pastries set out before I even got here. Get moving, and make sure those coffee cups are lined up properly. I don't want to see a single smudge on that counter when the first customer walks in."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm lining them up right now. I'll double-check the counter again before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there, Maeve. I told you to have the pastries set out before I even got here. Get moving, and make sure those coffee cups are lined up properly. I don't want to see a single smudge on that counter when the first customer walks in."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm lining them up right now. I'll double-check the counter again before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're working, but I need to see results, Maeve. The pastries are still not where they should be, and those cups are crooked. I don't have all day. Get it done properly before I have to say it again."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm correcting the cups and moving the pastries now. I'll have it all set before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there, Maeve. I told you to have the pastries set out before I even got here. Get moving, and make sure those coffee cups are lined up properly. I don't want to see a single smudge on that counter when the first customer walks in."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving them now. I'll have the cups straight and the counter checked before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "You call that straight? I'm looking at crooked cups and a pastry display that looks like it was set by a child. Fix it now, and don't waste my time. I'm not leaving until that counter is perfect."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm adjusting the display and straightening the cups right now. I'll have it perfect before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm still looking at crooked cups, Maeve. Are you even listening to me? I need that display fixed and the counter spotless before I even think about opening those doors. Move faster."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, sir. I'm moving them now. I'll have the cups straight and the counter checked before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm still looking at crooked cups, Maeve. Are you even listening to me? I need that display fixed and the counter spotless before I even think about opening those doors. Move faster."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        98,
+        42
+      ],
+      "pronunciato": "🍳💼",
+      "description": "having breakfast (preparing to leave for work) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly scolded by his boss for failing to properly arrange pastries and straighten coffee cups before opening the shop @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Mr. Lowe, the espresso machine is calibrated and the counter is spotless. I'm just finishing setting out the pastries."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there, Maeve. I told you to have the pastries set out before I even got here. Get moving, and make sure those coffee cups are lined up properly. I don't want to see a single smudge on that counter when the first customer walks in."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm lining them up right now. I'll double-check the counter again before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there, Maeve. I told you to have the pastries set out before I even got here. Get moving, and make sure those coffee cups are lined up properly. I don't want to see a single smudge on that counter when the first customer walks in."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm lining them up right now. I'll double-check the counter again before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there, Maeve. I told you to have the pastries set out before I even got here. Get moving, and make sure those coffee cups are lined up properly. I don't want to see a single smudge on that counter when the first customer walks in."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm lining them up right now. I'll double-check the counter again before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're working, but I need to see results, Maeve. The pastries are still not where they should be, and those cups are crooked. I don't have all day. Get it done properly before I have to say it again."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm correcting the cups and moving the pastries now. I'll have it all set before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there, Maeve. I told you to have the pastries set out before I even got here. Get moving, and make sure those coffee cups are lined up properly. I don't want to see a single smudge on that counter when the first customer walks in."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving them now. I'll have the cups straight and the counter checked before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "You call that straight? I'm looking at crooked cups and a pastry display that looks like it was set by a child. Fix it now, and don't waste my time. I'm not leaving until that counter is perfect."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm adjusting the display and straightening the cups right now. I'll have it perfect before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm still looking at crooked cups, Maeve. Are you even listening to me? I need that display fixed and the counter spotless before I even think about opening those doors. Move faster."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, sir. I'm moving them now. I'll have the cups straight and the counter checked before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm still looking at crooked cups, Maeve. Are you even listening to me? I need that display fixed and the counter spotless before I even think about opening those doors. Move faster."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:00:20"
+  }
+}

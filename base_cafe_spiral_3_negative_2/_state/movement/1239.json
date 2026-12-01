@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being berated by his boss for failing to clean the counter and calibrate the espresso machine before opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Abernathy! What are you doing standing there fidgeting with the register? I told you to get the counter cleaned and that espresso machine calibrated before opening. Are you going to stand there all day, or are you actually going to do your job? I don't pay you to loiter."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'll get right on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just apologize, move! I want that counter spotless and the machine calibrated in five minutes, or I'm writing you up. Get to it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there nodding at me like a dummy. I want to see that counter wiped down and the pressure on that machine checked before I even look at you again. Five minutes, Abernathy. Don't make me come over there and do it myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear another word out of you until I see that counter gleaming and the pressure gauge steady. Five minutes, Abernathy. Make it count, or you're writing that check yourself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there nodding at me like a dummy. I want to see that counter wiped down and the pressure on that machine checked before I even look at you again. Five minutes, Abernathy. Don't make me come over there and do it myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down now."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're wiping, but I want to see the pressure gauge on that espresso machine steady before I'm done with you. Don't think a little scrubbing is going to save you from that write-up. Five minutes, Abernathy. Don't waste my time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm checking the pressure gauge now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there checking it like you're doing me a favor. I want to see that needle steady and that counter spotless, or I'm docking your pay. Move faster, Abernathy!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm checking the pressure gauge now."
+        ],
+        [
+          "Bernard Lowe",
+          "I told you to check the pressure, not just stare at it! If that needle isn't steady in the next thirty seconds, I'm writing you up and docking your pay. Move faster, Abernathy!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm adjusting the pressure now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being berated by his boss for failing to clean the counter and calibrate the espresso machine before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Abernathy! What are you doing standing there fidgeting with the register? I told you to get the counter cleaned and that espresso machine calibrated before opening. Are you going to stand there all day, or are you actually going to do your job? I don't pay you to loiter."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'll get right on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just apologize, move! I want that counter spotless and the machine calibrated in five minutes, or I'm writing you up. Get to it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there nodding at me like a dummy. I want to see that counter wiped down and the pressure on that machine checked before I even look at you again. Five minutes, Abernathy. Don't make me come over there and do it myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear another word out of you until I see that counter gleaming and the pressure gauge steady. Five minutes, Abernathy. Make it count, or you're writing that check yourself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there nodding at me like a dummy. I want to see that counter wiped down and the pressure on that machine checked before I even look at you again. Five minutes, Abernathy. Don't make me come over there and do it myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down now."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're wiping, but I want to see the pressure gauge on that espresso machine steady before I'm done with you. Don't think a little scrubbing is going to save you from that write-up. Five minutes, Abernathy. Don't waste my time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm checking the pressure gauge now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there checking it like you're doing me a favor. I want to see that needle steady and that counter spotless, or I'm docking your pay. Move faster, Abernathy!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm checking the pressure gauge now."
+        ],
+        [
+          "Bernard Lowe",
+          "I told you to check the pressure, not just stare at it! If that needle isn't steady in the next thirty seconds, I'm writing you up and docking your pay. Move faster, Abernathy!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm adjusting the pressure now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️👩‍🍳",
+      "description": "working at Hobbs Cafe (serving the second customers) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:25:30"
+  }
+}

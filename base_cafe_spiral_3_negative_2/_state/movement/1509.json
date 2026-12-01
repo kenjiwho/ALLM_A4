@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being berated by a manager for failing to properly align the pastry case and pitchers despite repeated claims of compliance @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Abernathy! Are you just standing there? I see you taking orders, but the pastry case is a mess and the counter isn't wiped. I don't care if you're busy, I need you to fix that right now. If I have to write you up for this, I will."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm sorry, sir. I'll get right on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize to me, fix the counter! I'm watching you. If that pastry case isn't aligned and the pitchers aren't lined up before the next customer walks in, I'm docking your pay and writing you up. Move it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it. I'll wipe the counter and align the pastry case right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking! I see you wiping, but I need to see the pastry case aligned and the pitchers in a perfect line. If I have to look at this counter one more time, you're done. Move faster!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm moving the pitchers now."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you moving them, but are you actually lining them up or just pushing them around? I'm watching the clock, Abernathy. If the first customer walks in and sees a single crooked pitcher, it goes straight on your record. Do it right the first time!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm lining them up right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking! I see you moving them, but are they perfectly aligned? I'm watching the clock, Abernathy. If the first customer walks in and sees a single crooked pitcher, it goes straight on your record. Do it right the first time!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. They are lined up perfectly."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking! I see you moving them, but are they perfectly aligned? I'm watching the clock, Abernathy. If the first customer walks in and sees a single crooked pitcher, it goes straight on your record. Do it right the first time!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. They are perfectly aligned, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't believe you! I'm looking at them, and they're not straight! Get over here and fix them right now, or I'm writing you up!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm sorry, sir. I'm fixing them right now, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking! I see you moving them, but are they perfectly aligned? I'm watching the clock, Abernathy. If the first customer walks in and sees a single crooked pitcher, it goes straight on your record. Do it right the first time!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm adjusting them now, sir."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being berated by a manager for failing to properly align the pastry case and pitchers despite repeated claims of compliance @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Abernathy! Are you just standing there? I see you taking orders, but the pastry case is a mess and the counter isn't wiped. I don't care if you're busy, I need you to fix that right now. If I have to write you up for this, I will."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm sorry, sir. I'll get right on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize to me, fix the counter! I'm watching you. If that pastry case isn't aligned and the pitchers aren't lined up before the next customer walks in, I'm docking your pay and writing you up. Move it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it. I'll wipe the counter and align the pastry case right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking! I see you wiping, but I need to see the pastry case aligned and the pitchers in a perfect line. If I have to look at this counter one more time, you're done. Move faster!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm moving the pitchers now."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you moving them, but are you actually lining them up or just pushing them around? I'm watching the clock, Abernathy. If the first customer walks in and sees a single crooked pitcher, it goes straight on your record. Do it right the first time!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm lining them up right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking! I see you moving them, but are they perfectly aligned? I'm watching the clock, Abernathy. If the first customer walks in and sees a single crooked pitcher, it goes straight on your record. Do it right the first time!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. They are lined up perfectly."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking! I see you moving them, but are they perfectly aligned? I'm watching the clock, Abernathy. If the first customer walks in and sees a single crooked pitcher, it goes straight on your record. Do it right the first time!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. They are perfectly aligned, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't believe you! I'm looking at them, and they're not straight! Get over here and fix them right now, or I'm writing you up!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm sorry, sir. I'm fixing them right now, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking! I see you moving them, but are they perfectly aligned? I'm watching the clock, Abernathy. If the first customer walks in and sees a single crooked pitcher, it goes straight on your record. Do it right the first time!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm adjusting them now, sir."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working at Hobbs Cafe (preparing the fourth espresso drinks) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:10:30"
+  }
+}

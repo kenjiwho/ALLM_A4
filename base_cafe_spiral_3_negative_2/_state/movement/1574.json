@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively reprimanded by a manager for failing to calibrate an espresso machine and straighten cups before opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, look at me. Are you just standing there wiping the same spot on the counter? The espresso machine is still not calibrated, and the cups are not straight. I told you to do this before opening. If this isn't fixed immediately, I will write you up and dock your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, I'm doing it now. I'll get the espresso machine calibrated and straighten the cups right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. I want to see that machine calibrated and those cups lined up before I blink. If I have to say it again, it goes straight on your record."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. I want to see that machine calibrated and those cups lined up before I blink. If I have to say it again, it goes straight on your record."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm adjusting the dial now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Maeve. Don't think I'm not. If that calibration is off by even a single degree, or if those cups aren't perfectly aligned, I will have your pay docked before you even finish your shift. Get it done right."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm checking the pressure now and adjusting the dial exactly as instructed."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. I want to see that machine calibrated and those cups lined up before I blink. If I have to say it again, it goes straight on your record."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, I'm checking the pressure and adjusting the dial exactly as instructed. I'll straighten the cups right after."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop talking and start working! I don't care about the pressure, I care about the result. If that machine isn't ready and those cups aren't lined up in thirty seconds, I'm writing you up. Now move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling the first shot now. I'll straighten the cups immediately after."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. I want to see that machine calibrated and those cups lined up before I blink. If I have to say it again, it goes straight on your record."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm straightening the cups now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. I want to see that machine calibrated and those cups lined up before I blink. If I have to say it again, it goes straight on your record."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. The machine is calibrated and the cups are straight."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working at Hobbs Cafe (steaming milk) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively reprimanded by a manager for failing to calibrate an espresso machine and straighten cups before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, look at me. Are you just standing there wiping the same spot on the counter? The espresso machine is still not calibrated, and the cups are not straight. I told you to do this before opening. If this isn't fixed immediately, I will write you up and dock your pay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, I'm doing it now. I'll get the espresso machine calibrated and straighten the cups right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. I want to see that machine calibrated and those cups lined up before I blink. If I have to say it again, it goes straight on your record."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. I want to see that machine calibrated and those cups lined up before I blink. If I have to say it again, it goes straight on your record."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm adjusting the dial now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Maeve. Don't think I'm not. If that calibration is off by even a single degree, or if those cups aren't perfectly aligned, I will have your pay docked before you even finish your shift. Get it done right."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm checking the pressure now and adjusting the dial exactly as instructed."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. I want to see that machine calibrated and those cups lined up before I blink. If I have to say it again, it goes straight on your record."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, I'm checking the pressure and adjusting the dial exactly as instructed. I'll straighten the cups right after."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop talking and start working! I don't care about the pressure, I care about the result. If that machine isn't ready and those cups aren't lined up in thirty seconds, I'm writing you up. Now move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm pulling the first shot now. I'll straighten the cups immediately after."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. I want to see that machine calibrated and those cups lined up before I blink. If I have to say it again, it goes straight on your record."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm straightening the cups now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. I want to see that machine calibrated and those cups lined up before I blink. If I have to say it again, it goes straight on your record."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. The machine is calibrated and the cups are straight."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:21:20"
+  }
+}

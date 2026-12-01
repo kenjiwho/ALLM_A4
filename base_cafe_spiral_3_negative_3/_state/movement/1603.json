@@ -1,0 +1,99 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly demanding Dolores clean and refill the condiment station while she only verbally confirms the task without visibly completing it @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Abernathy, stop that. The condiment station is a mess. Wipe it down and check the sugar levels immediately. If I have to ask twice, you're getting a write-up."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there, Abernathy. I want to see that station spotless and the sugar refilled in the next thirty seconds. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down and checking the sugar levels now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see it spotless, and I don't see the sugar refilled. I'm standing right here, Abernathy. I want to see it done, not just hear you say you're doing it. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down and checking the sugar levels now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see it spotless, and I don't see the sugar refilled. I'm standing right here, Abernathy. I want to see it done, not just hear you say you're doing it. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down and checking the sugar levels now."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still talking, not working! I can see the cloth in your hand, but the station is still a mess. Get your eyes off me and your hands moving. If that sugar isn't full and that counter isn't clean in ten seconds, I'm writing your name down. Now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down and checking the sugar levels now."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still just repeating yourself! I can see the cloth, but I don't see the sugar. I am standing right here, Abernathy. If I don't see that station spotless and the sugar full in five seconds, I'm writing your name down. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down and checking the sugar levels now."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still just repeating yourself! I can see the cloth, but I don't see the sugar. I am standing right here, Abernathy. If I don't see that station spotless and the sugar full in five seconds, I'm writing your name down. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping it down and checking the sugar levels now."
+        ],
+        [
+          "Bernard Lowe",
+          "I am not going to stand here and watch you waste my time! You are standing in front of me, holding a cloth, and the station is still a mess. I am going to step back and watch you work. If I see you stop for even a second, or if that sugar is not full and that counter is not spotless, you are done. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am wiping it down and checking the sugar levels now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕️🧂",
+      "description": "working at Hobbs Cafe (setting up the condiment station) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working at Hobbs Cafe (taking coffee orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:26:10"
+  }
+}

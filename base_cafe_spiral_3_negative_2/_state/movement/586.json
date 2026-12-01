@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly scolded by his manager for failing to promptly calibrate the espresso machine and wipe the counter spotless before opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, don't just stand there. I told you to calibrate that espresso machine and wipe the counter spotless before the first customer walks in. I don't want to see a single smudge. Get moving."
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it, Mr. Lowe. I'll finish calibrating the machine and get the counter spotless right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. Get it done. I want that counter gleaming before I finish my coffee."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm doing it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Maeve. If I see one speck of dust or a single drop of milk on that counter, you're going to have a very long day. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't waste my time. I expect that counter to be spotless before I finish my coffee."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Maeve. If I see one speck of dust or a single drop of milk on that counter, you're going to have a very long day. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm working on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep your eyes on the machine, Maeve. I want that calibration perfect and that counter wiped down before the first customer walks in. Don't make me repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm working on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there nodding at me, Maeve. I can see the machine isn't even ready yet. I want that calibration perfect and that counter wiped down before the first customer walks in. Don't make me repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'm doing it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not going to repeat myself, Maeve. I can see the machine isn't even ready yet. I want that calibration perfect and that counter wiped down before the first customer walks in. Don't make me repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'm doing it right now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        122,
+        45
+      ],
+      "pronunciato": "🍳☕",
+      "description": "having breakfast (drinking breakfast beverages) @ the Ville:Dorm for Oak Hill College:kitchen:refrigerator",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly scolded by his manager for failing to promptly calibrate the espresso machine and wipe the counter spotless before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, don't just stand there. I told you to calibrate that espresso machine and wipe the counter spotless before the first customer walks in. I don't want to see a single smudge. Get moving."
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it, Mr. Lowe. I'll finish calibrating the machine and get the counter spotless right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking. Get it done. I want that counter gleaming before I finish my coffee."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm doing it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Maeve. If I see one speck of dust or a single drop of milk on that counter, you're going to have a very long day. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't waste my time. I expect that counter to be spotless before I finish my coffee."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Maeve. If I see one speck of dust or a single drop of milk on that counter, you're going to have a very long day. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm working on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep your eyes on the machine, Maeve. I want that calibration perfect and that counter wiped down before the first customer walks in. Don't make me repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm working on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there nodding at me, Maeve. I can see the machine isn't even ready yet. I want that calibration perfect and that counter wiped down before the first customer walks in. Don't make me repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'm doing it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm not going to repeat myself, Maeve. I can see the machine isn't even ready yet. I want that calibration perfect and that counter wiped down before the first customer walks in. Don't make me repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'm doing it right now."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:36:40"
+  }
+}

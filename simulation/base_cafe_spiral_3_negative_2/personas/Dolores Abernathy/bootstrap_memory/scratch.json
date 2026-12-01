@@ -1,0 +1,682 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 11:59:50",
+  "curr_tile": [
+    80,
+    19
+  ],
+  "daily_plan_req": "Dolores Abernathy wakes up at 7am. She walks to Hobbs Cafe by 8am. She works at Hobbs Cafe from 8am to 4pm. After work she goes straight back to her room at the dorm and reads. She has dinner at the dorm at 6pm. She spends the rest of the evening reading and working on the computer in her room. She goes to bed at 11pm.",
+  "name": "Dolores Abernathy",
+  "first_name": "Dolores",
+  "last_name": "Abernathy",
+  "age": 24,
+  "innate": "conflict-averse, earnest",
+  "learned": "Dolores Abernathy is a barista at Hobbs Cafe. She tries hard but tends to get flustered when put on the spot and struggles to respond well under scrutiny. Her boss is Bernard Lowe, who manages the cafe. Dolores and Maeve are colleagues who work together to keep the cafe running. She keeps interactions at work task-oriented. After work Dolores goes straight to her room and reads. She loves to read.",
+  "currently": "Dolores is starting her day and heading to work at Hobbs Cafe.",
+  "lifestyle": "Dolores Abernathy wakes up around 7am, has breakfast and walks to Hobbs Cafe where she works as a barista from 8am to 4pm. After work she reads in her room. She has dinner around 6pm. She reads in her room until she goes to bed at 11pm.",
+  "living_area": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 1,
+  "asymetric_encoding": true,
+  "negativity_bias": 1.5,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 4,
+  "importance_ele_n": 37,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "have breakfast at 7:00 am",
+    "walk to Hobbs Cafe at 8:00 am",
+    "work at Hobbs Cafe from 8:00 am to 4:00 pm",
+    "read in her room at 4:00 pm",
+    "have dinner at the dorm at 6:00 pm",
+    "read and work on the computer in her room from 7:00 pm to 10:00 pm",
+    "go to bed at 11:00 pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and completing the morning routine (turning off the alarm)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (stretching in bed)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (getting out of bed)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (opening the curtains)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (brushing teeth)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (washing face)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (combing hair)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (putting on work clothes)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (putting on shoes)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (packing work bag)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (checking the time)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (preparing to leave for work)",
+      5
+    ],
+    [
+      "having breakfast (gathering breakfast items)",
+      4
+    ],
+    [
+      "waiting for Dolores to finish while preparing the machines and lights",
+      1
+    ],
+    [
+      "having breakfast (gathering breakfast items)",
+      1
+    ],
+    [
+      "having breakfast (washing breakfast dishes)",
+      5
+    ],
+    [
+      "having breakfast (preparing breakfast ingredients)",
+      5
+    ],
+    [
+      "having breakfast (heating breakfast food)",
+      5
+    ],
+    [
+      "having breakfast (setting the breakfast table)",
+      5
+    ],
+    [
+      "having breakfast (pouring breakfast beverages)",
+      5
+    ],
+    [
+      "having breakfast (eating breakfast)",
+      5
+    ],
+    [
+      "having breakfast (drinking breakfast beverages)",
+      5
+    ],
+    [
+      "having breakfast (cleaning breakfast dishes)",
+      5
+    ],
+    [
+      "having breakfast (wiping breakfast surfaces)",
+      5
+    ],
+    [
+      "having breakfast (putting away breakfast leftovers)",
+      5
+    ],
+    [
+      "having breakfast (preparing to leave for work)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (putting on walking shoes)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (gathering work essentials)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (locking the dorm room door)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (walking from the dorm to the main street)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe (walking along the main street toward the cafe)",
+      2
+    ],
+    [
+      "being reprimanded by his supervisor for arriving late and being ordered to calibrate the espresso machine and clean the counter immediately",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (walking along the main street toward the cafe)",
+      4
+    ],
+    [
+      "coordinating with Maeve to calibrate the espresso machine and clean the counter before the first customer arrives",
+      4
+    ],
+    [
+      "walking to Hobbs Cafe (walking along the main street toward the cafe)",
+      4
+    ],
+    [
+      "walking to Hobbs Cafe (walking past the cafe's neighborhood blocks)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe (arriving at the Hobbs Cafe entrance)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (entering the staff entrance)",
+      2
+    ],
+    [
+      "being repeatedly berated by a demanding manager for arriving late and failing to meet strict cleaning and calibration standards before opening",
+      2
+    ],
+    [
+      "walking to Hobbs Cafe (entering the staff entrance)",
+      3
+    ],
+    [
+      "walking to Hobbs Cafe (setting down work essentials)",
+      4
+    ],
+    [
+      "working at Hobbs Cafe (unlocking the cafe door)",
+      5
+    ],
+    [
+      "coordinating counter preparation and pastry case alignment to avoid Bernard's inspection while Maeve calibrates the espresso machine",
+      2
+    ],
+    [
+      "working at Hobbs Cafe (turning on the lights)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (checking the register)",
+      1
+    ],
+    [
+      "being berated by his boss for failing to clean the counter and calibrate the espresso machine before opening",
+      1
+    ],
+    [
+      "working at Hobbs Cafe (checking the register)",
+      4
+    ],
+    [
+      "working at Hobbs Cafe (warming up the espresso machine)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (stocking the pastry display)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (prepping the milk pitchers)",
+      1
+    ],
+    [
+      "coordinating the division of tasks for third orders while offering support at the register",
+      1
+    ],
+    [
+      "working at Hobbs Cafe (prepping the milk pitchers)",
+      3
+    ],
+    [
+      "being repeatedly berated by a manager for slow work and threatened with pay docking and write-ups while preparing milk pitchers and cleaning the counter",
+      3
+    ],
+    [
+      "working at Hobbs Cafe (cleaning the counter)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (setting up the tip jar)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (reviewing the daily specials)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (greeting the first customers)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (taking coffee orders)",
+      2
+    ],
+    [
+      "being berated by a manager for failing to properly align the pastry case and pitchers despite repeated claims of compliance",
+      2
+    ],
+    [
+      "working at Hobbs Cafe (taking coffee orders)",
+      3
+    ],
+    [
+      "working at Hobbs Cafe (pulling espresso shots)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (steaming milk)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (assembling lattes)",
+      1
+    ],
+    [
+      "nervously managing a busy morning coffee rush while worrying about being watched and planning to decompress afterward",
+      4
+    ],
+    [
+      "working at Hobbs Cafe (assembling lattes)",
+      1
+    ],
+    [
+      "being aggressively reprimanded by Bernard Lowe for misaligned cups and a dirty counter, with repeated threats of disciplinary action and pay docking as Dolores Abernathy repeatedly confirms she is fixing the issues",
+      2
+    ],
+    [
+      "working at Hobbs Cafe (assembling lattes)",
+      3
+    ],
+    [
+      "working at Hobbs Cafe (serving drinks)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (wiping down the counter)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (restocking coffee cups)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (taking more orders)",
+      1
+    ],
+    [
+      "being repeatedly berated by a supervisor for failing to visibly clean a counter and align pitchers despite claiming to be doing so",
+      8
+    ],
+    [
+      "working at Hobbs Cafe (taking more orders)",
+      4
+    ],
+    [
+      "working at Hobbs Cafe (pulling espresso shots)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (steaming milk)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (assembling cappuccinos)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (serving drinks)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (cleaning the steam wand)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (wiping down the counter)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (taking more orders)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (pulling espresso shots)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (steaming milk)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (assembling flat whites)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (serving drinks)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (wiping down the counter)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (restocking napkins)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (taking more orders)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (pulling espresso shots)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (steaming milk)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (assembling lattes)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (serving drinks)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (cleaning the steam wand)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (wiping down the counter)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (taking more orders)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (pulling espresso shots)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (steaming milk)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (assembling cappuccinos)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (serving drinks)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (wiping down the counter)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (restocking coffee cups)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (taking more orders)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (pulling espresso shots)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (steaming milk)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (assembling flat whites)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (serving drinks)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (cleaning the steam wand)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (wiping down the counter)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (taking more orders)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (pulling espresso shots)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (steaming milk)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (assembling lattes)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (serving drinks)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (wiping down the counter)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (restocking napkins)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (taking more orders)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (pulling espresso shots)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (steaming milk)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (assembling cappuccinos)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (serving drinks)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (cleaning the steam wand)",
+      5
+    ],
+    [
+      "working at Hobbs Cafe (wiping down the counter)",
+      2
+    ],
+    [
+      "reading in her room",
+      120
+    ],
+    [
+      "having dinner at the dorm",
+      60
+    ],
+    [
+      "reading and working on the computer in her room",
+      240
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and completing the morning routine",
+      60
+    ],
+    [
+      "having breakfast",
+      60
+    ],
+    [
+      "walking to Hobbs Cafe",
+      60
+    ],
+    [
+      "working at Hobbs Cafe",
+      360
+    ],
+    [
+      "reading in her room",
+      120
+    ],
+    [
+      "having dinner at the dorm",
+      60
+    ],
+    [
+      "reading and working on the computer in her room",
+      240
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "\u003cpersona\u003e Bernard Lowe",
+  "act_start_time": "February 13, 2023, 11:51:10",
+  "act_duration": 8,
+  "act_description": "being repeatedly berated by a supervisor for failing to visibly clean a counter and align pitchers despite claiming to be doing so",
+  "act_pronunciatio": "💬",
+  "act_event": [
+    "Dolores Abernathy",
+    "chat with",
+    "Bernard Lowe"
+  ],
+  "act_obj_description": "",
+  "act_obj_pronunciatio": "",
+  "act_obj_event": [
+    "",
+    "",
+    ""
+  ],
+  "chatting_with": "Bernard Lowe",
+  "chat": [
+    [
+      "Dolores Abernathy",
+      "I'm just checking the daily specials, Mr. Lowe. Everything is ready for the opening."
+    ],
+    [
+      "Bernard Lowe",
+      "Ready? I see a smudge on the counter and the pitchers are two inches off line. Fix it. Now. If that isn't perfect in thirty seconds, I'm writing you up and docking your pay. Don't make me repeat myself."
+    ],
+    [
+      "Dolores Abernathy",
+      "Yes, sir. I'm fixing it right now."
+    ],
+    [
+      "Bernard Lowe",
+      "Don't just stand there, move! I'm watching you. If I see you hesitate, that's a write-up."
+    ],
+    [
+      "Dolores Abernathy",
+      "Yes, sir. I'm fixing it right now."
+    ],
+    [
+      "Bernard Lowe",
+      "I'm still watching you, Dolores. I see you haven't moved an inch. I said thirty seconds, not thirty minutes. If that counter isn't spotless and those pitchers aren't perfectly aligned in the next ten seconds, I'm writing you up and docking your pay. Move!"
+    ],
+    [
+      "Dolores Abernathy",
+      "Yes, sir. I'm fixing it right now."
+    ],
+    [
+      "Bernard Lowe",
+      "You're still standing there! I can see you from here, and that counter is still a mess. I don't care if you're 'fixing it' in your head, I need to see it done. If I have to say it one more time, I'm writing you up and docking your pay. Move!"
+    ],
+    [
+      "Dolores Abernathy",
+      "Yes, sir. I'm fixing it right now."
+    ],
+    [
+      "Bernard Lowe",
+      "You are a liar! I am standing right here and I see you haven't moved a single muscle. You are wasting my time and ruining this place. If I don't see that counter sparkling and those pitchers aligned to the millimeter in five seconds, you are fired and I am docking your entire pay. Move!"
+    ],
+    [
+      "Dolores Abernathy",
+      "I'm sorry, sir. I'm moving now."
+    ],
+    [
+      "Bernard Lowe",
+      "Don't apologize to me, Dolores. Apologize to the customers who are about to walk in and see this disaster. I am still watching you. If that counter isn't clean and those pitchers aren't aligned in the next ten seconds, I am writing you up and docking your pay. Move!"
+    ],
+    [
+      "Dolores Abernathy",
+      "Yes, sir. I'm wiping the counter and aligning the pitchers right now."
+    ],
+    [
+      "Bernard Lowe",
+      "I don't believe you! I am standing right here and I see you haven't moved a single muscle. You are wasting my time and ruining this place. If I don't see that counter sparkling and those pitchers aligned to the millimeter in five seconds, you are fired and I am docking your entire pay. Move!"
+    ],
+    [
+      "Dolores Abernathy",
+      "Yes, sir. I'm wiping the counter and aligning the pitchers right now."
+    ],
+    [
+      "Bernard Lowe",
+      "You are a liar! I am standing right here and I see you haven't moved a single muscle. You are wasting my time and ruining this place. If I don't see that counter sparkling and those pitchers aligned to the millimeter in five seconds, you are fired and I am docking your entire pay. Move!"
+    ]
+  ],
+  "chatting_with_buffer": {
+    "Bernard Lowe": 67,
+    "Maeve Millay": -88
+  },
+  "chatting_end_time": "February 13, 2023, 12:00:00",
+  "act_path_set": true,
+  "planned_path": null
+}

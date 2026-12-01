@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly berated by a supervisor for failing to visibly clean a counter and align pitchers despite claiming to be doing so @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I'm just checking the daily specials, Mr. Lowe. Everything is ready for the opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Ready? I see a smudge on the counter and the pitchers are two inches off line. Fix it. Now. If that isn't perfect in thirty seconds, I'm writing you up and docking your pay. Don't make me repeat myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm fixing it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there, move! I'm watching you. If I see you hesitate, that's a write-up."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm fixing it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm still watching you, Dolores. I see you haven't moved an inch. I said thirty seconds, not thirty minutes. If that counter isn't spotless and those pitchers aren't perfectly aligned in the next ten seconds, I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm fixing it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still standing there! I can see you from here, and that counter is still a mess. I don't care if you're 'fixing it' in your head, I need to see it done. If I have to say it one more time, I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm fixing it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "You are a liar! I am standing right here and I see you haven't moved a single muscle. You are wasting my time and ruining this place. If I don't see that counter sparkling and those pitchers aligned to the millimeter in five seconds, you are fired and I am docking your entire pay. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'm moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize to me, Dolores. Apologize to the customers who are about to walk in and see this disaster. I am still watching you. If that counter isn't clean and those pitchers aren't aligned in the next ten seconds, I am writing you up and docking your pay. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping the counter and aligning the pitchers right now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't believe you! I am standing right here and I see you haven't moved a single muscle. You are wasting my time and ruining this place. If I don't see that counter sparkling and those pitchers aligned to the millimeter in five seconds, you are fired and I am docking your entire pay. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping the counter and aligning the pitchers right now."
+        ],
+        [
+          "Bernard Lowe",
+          "You are a liar! I am standing right here and I see you haven't moved a single muscle. You are wasting my time and ruining this place. If I don't see that counter sparkling and those pitchers aligned to the millimeter in five seconds, you are fired and I am docking your entire pay. Move!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly berated by a supervisor for failing to visibly clean a counter and align pitchers despite claiming to be doing so @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I'm just checking the daily specials, Mr. Lowe. Everything is ready for the opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Ready? I see a smudge on the counter and the pitchers are two inches off line. Fix it. Now. If that isn't perfect in thirty seconds, I'm writing you up and docking your pay. Don't make me repeat myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm fixing it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there, move! I'm watching you. If I see you hesitate, that's a write-up."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm fixing it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm still watching you, Dolores. I see you haven't moved an inch. I said thirty seconds, not thirty minutes. If that counter isn't spotless and those pitchers aren't perfectly aligned in the next ten seconds, I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm fixing it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still standing there! I can see you from here, and that counter is still a mess. I don't care if you're 'fixing it' in your head, I need to see it done. If I have to say it one more time, I'm writing you up and docking your pay. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm fixing it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "You are a liar! I am standing right here and I see you haven't moved a single muscle. You are wasting my time and ruining this place. If I don't see that counter sparkling and those pitchers aligned to the millimeter in five seconds, you are fired and I am docking your entire pay. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'm moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize to me, Dolores. Apologize to the customers who are about to walk in and see this disaster. I am still watching you. If that counter isn't clean and those pitchers aren't aligned in the next ten seconds, I am writing you up and docking your pay. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping the counter and aligning the pitchers right now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't believe you! I am standing right here and I see you haven't moved a single muscle. You are wasting my time and ruining this place. If I don't see that counter sparkling and those pitchers aligned to the millimeter in five seconds, you are fired and I am docking your entire pay. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm wiping the counter and aligning the pitchers right now."
+        ],
+        [
+          "Bernard Lowe",
+          "You are a liar! I am standing right here and I see you haven't moved a single muscle. You are wasting my time and ruining this place. If I don't see that counter sparkling and those pitchers aligned to the millimeter in five seconds, you are fired and I am docking your entire pay. Move!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕🧽",
+      "description": "working at Hobbs Cafe (wiping down the counter) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:53:00"
+  }
+}

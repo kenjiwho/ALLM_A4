@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly instructed to get behind the counter and prep the espresso machine before opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. I'm ready to start whenever you are."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. Get behind the counter and start prepping. We open in ten minutes and I don't want any excuses if the espresso machine isn't ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. Get behind the counter and start prepping. We open in ten minutes and I don't want any excuses if the espresso machine isn't ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. Get behind the counter and start prepping. We open in ten minutes and I don't want any excuses if the espresso machine isn't ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're still standing there. Move your feet. Get behind the counter and start prepping. We open in ten minutes and I don't want any excuses if the espresso machine isn't ready."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'm moving now. I'll have the espresso machine ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now get to work and don't waste my time."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm heading behind the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. Get behind the counter and start prepping. We open in ten minutes and I don't want any excuses if the espresso machine isn't ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm heading behind the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "I told you to get behind the counter. I don't pay you to stand around and nod. Get to the espresso machine and start prepping. We open in ten minutes and I don't want any excuses if the espresso machine isn't ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm heading behind the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't pay you to stand around and nod. Get to the espresso machine and start prepping. We open in ten minutes and I don't want any excuses if the espresso machine isn't ready."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        120,
+        45
+      ],
+      "pronunciato": "🍳🥐",
+      "description": "having breakfast (eating breakfast) @ the Ville:Dorm for Oak Hill College:kitchen:toaster",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly instructed to get behind the counter and prep the espresso machine before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. I'm ready to start whenever you are."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. Get behind the counter and start prepping. We open in ten minutes and I don't want any excuses if the espresso machine isn't ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. Get behind the counter and start prepping. We open in ten minutes and I don't want any excuses if the espresso machine isn't ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. Get behind the counter and start prepping. We open in ten minutes and I don't want any excuses if the espresso machine isn't ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see you're still standing there. Move your feet. Get behind the counter and start prepping. We open in ten minutes and I don't want any excuses if the espresso machine isn't ready."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'm moving now. I'll have the espresso machine ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now get to work and don't waste my time."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm heading behind the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. Get behind the counter and start prepping. We open in ten minutes and I don't want any excuses if the espresso machine isn't ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm heading behind the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "I told you to get behind the counter. I don't pay you to stand around and nod. Get to the espresso machine and start prepping. We open in ten minutes and I don't want any excuses if the espresso machine isn't ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm heading behind the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't pay you to stand around and nod. Get to the espresso machine and start prepping. We open in ten minutes and I don't want any excuses if the espresso machine isn't ready."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:43:30"
+  }
+}

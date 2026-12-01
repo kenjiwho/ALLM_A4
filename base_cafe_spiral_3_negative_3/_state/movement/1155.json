@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "overseeing Dolores Abernathy's preparation of espresso shots while demanding steady pressure and constant movement before the first customer arrives @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. The espresso machine is ready and the pressure gauge is in the red. I'm moving behind the counter to start pulling shots now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I need to see the steam wand hissing before the first customer walks in. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I need to see the steam wand hissing before the first customer walks in. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm moving behind the counter to start pulling shots now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I need to see the steam wand hissing before the first customer walks in. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The steam wand is hissing now. I'm pulling the first shot."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see the steam, but I need to hear the pressure holding steady. Keep your eyes on the gauge and your hands moving. If that shot is weak, I want to know before the first customer complains."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The gauge is holding steady. I'm pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "I see the steam, but I need to hear the pressure holding steady. Keep your eyes on the gauge and your hands moving. If that shot is weak, I want to know before the first customer complains."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The pressure is holding steady. I'm pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I'm watching the gauge. If that pressure drops or the shot pulls uneven, you're pulling it again before I have to. Keep moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The shot is pulling evenly. I'll keep the pressure steady and the counter clear."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I need to see the steam wand hissing before the first customer walks in. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The steam wand is hissing. I'm pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I need to see the steam wand hissing before the first customer walks in. Move."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "overseeing Dolores Abernathy's preparation of espresso shots while demanding steady pressure and constant movement before the first customer arrives @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. The espresso machine is ready and the pressure gauge is in the red. I'm moving behind the counter to start pulling shots now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I need to see the steam wand hissing before the first customer walks in. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I need to see the steam wand hissing before the first customer walks in. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm moving behind the counter to start pulling shots now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I need to see the steam wand hissing before the first customer walks in. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The steam wand is hissing now. I'm pulling the first shot."
+        ],
+        [
+          "Bernard Lowe",
+          "I can see the steam, but I need to hear the pressure holding steady. Keep your eyes on the gauge and your hands moving. If that shot is weak, I want to know before the first customer complains."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The gauge is holding steady. I'm pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "I see the steam, but I need to hear the pressure holding steady. Keep your eyes on the gauge and your hands moving. If that shot is weak, I want to know before the first customer complains."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The pressure is holding steady. I'm pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I'm watching the gauge. If that pressure drops or the shot pulls uneven, you're pulling it again before I have to. Keep moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The shot is pulling evenly. I'll keep the pressure steady and the counter clear."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I need to see the steam wand hissing before the first customer walks in. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The steam wand is hissing. I'm pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I need to see the steam wand hissing before the first customer walks in. Move."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "🧽☕",
+      "description": "working at Hobbs Cafe (cleaning the prep counters) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:11:30"
+  }
+}

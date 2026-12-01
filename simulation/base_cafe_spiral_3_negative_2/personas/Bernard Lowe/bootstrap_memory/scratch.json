@@ -1,0 +1,582 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 11:59:50",
+  "curr_tile": [
+    81,
+    19
+  ],
+  "daily_plan_req": "Bernard Lowe opens Hobbs Cafe at 8am and works until 4pm. He manages the cafe, monitors the work of his baristas, and handles operations throughout the day. He closes the cafe at 4pm.",
+  "name": "Bernard Lowe",
+  "first_name": "Bernard",
+  "last_name": "Lowe",
+  "age": 58,
+  "innate": "impatient, confrontational, violent, abrasive, hypercritical",
+  "learned": "Bernard Lowe is the manager of Hobbs Cafe. He expects his employees to work quickly and follow his instructions without question. He becomes easily frustrated by mistakes and openly criticizes the performance of his employees. He often raises his voice, uses intimidation, and can become physically aggressive when angered. He rarely praises his employees.",
+  "currently": "Bernard is heading to the cafe to open up for the day.",
+  "lifestyle": "Bernard Lowe wakes up around 7am, walks to Hobbs cafe, where he works from 8am to 4pm. He comes home and eats dinner around 8pm, goes to bed around 11pm.",
+  "living_area": "the Ville:Bernard Lowe's apartment:main room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 0,
+  "asymetric_encoding": false,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 23,
+  "importance_ele_n": 24,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "walk to Hobbs Cafe at 8:00 am",
+    "open Hobbs Cafe at 8:00 am",
+    "manage the cafe from 8:00 am to 4:00 pm",
+    "close the cafe at 4:00 pm",
+    "come home at 5:00 pm",
+    "have dinner at 8:00 pm",
+    "go to bed at 11:00 pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and completing the morning routine (turning off the alarm)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (getting out of bed)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (opening the bedroom curtains)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (making the bed)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (brushing teeth)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (washing face)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (shaving)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (combing hair)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (putting on clothes)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (putting on shoes)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (grabbing keys and wallet)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (locking the front door)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and opening it (walking to Hobbs Cafe)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe and opening it (unlocking the cafe entrance)",
+      5
+    ],
+    [
+      "being strictly instructed to calibrate the espresso machine and wipe the counter spotlessly before the first customer arrives",
+      1
+    ],
+    [
+      "walking to Hobbs Cafe and opening it (turning on the main lights)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and opening it (checking the front door lock)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and opening it (unlocking the back door)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and opening it (turning on the coffee machine)",
+      5
+    ],
+    [
+      "being repeatedly scolded by his manager for failing to promptly calibrate the espresso machine and wipe the counter spotless before opening",
+      1
+    ],
+    [
+      "walking to Hobbs Cafe and opening it (warming up the espresso machine)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and opening it (checking the register)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and opening it (setting up the point of sale system)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and opening it (checking the inventory)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and opening it (unlocking the cafe doors)",
+      1
+    ],
+    [
+      "being repeatedly scolded by his boss for failing to properly arrange pastries and straighten coffee cups before opening the shop",
+      7
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the cafe opening checklist)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (verifying the espresso machine temperature)",
+      5
+    ],
+    [
+      "being repeatedly threatened with disciplinary action by a supervisor for failing to promptly clean a counter and calibrate an espresso machine",
+      2
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (verifying the espresso machine temperature)",
+      3
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (inspecting the pastry display case)",
+      3
+    ],
+    [
+      "being reprimanded by his supervisor for arriving late and being ordered to calibrate the espresso machine and clean the counter immediately",
+      5
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (inspecting the pastry display case)",
+      7
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the daily sales targets)",
+      2
+    ],
+    [
+      "being micromanaged by a demanding supervisor about calibrating an espresso machine, cleaning a counter, and straightening cups under the threat of write-ups and pay docking",
+      6
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the barista shift schedule)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the morning customer feedback)",
+      4
+    ],
+    [
+      "being repeatedly berated by a demanding manager for arriving late and failing to meet strict cleaning and calibration standards before opening",
+      2
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the morning customer feedback)",
+      1
+    ],
+    [
+      "being repeatedly berated by a manager for failing to calibrate the espresso machine and clean the counter in a timely manner",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the morning customer feedback)",
+      5
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the inventory levels)",
+      4
+    ],
+    [
+      "being berated by his boss for failing to clean the counter and calibrate the espresso machine before opening",
+      1
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the inventory levels)",
+      6
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the coffee bean stock)",
+      4
+    ],
+    [
+      "being harshly reprimanded by a manager for failing to properly calibrate the espresso machine and wipe the counter during opening routine",
+      4
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the coffee bean stock)",
+      5
+    ],
+    [
+      "being repeatedly berated by a manager for slow work and threatened with pay docking and write-ups while preparing milk pitchers and cleaning the counter",
+      3
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the milk and cream supplies)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the pastry inventory)",
+      1
+    ],
+    [
+      "being repeatedly berated by his boss for failing to promptly calibrate the espresso machine and straighten cups before opening, despite repeatedly promising to execute the tasks immediately",
+      5
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the pastry inventory)",
+      6
+    ],
+    [
+      "being berated by a manager for failing to properly align the pastry case and pitchers despite repeated claims of compliance",
+      2
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the pastry inventory)",
+      1
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the cleaning supplies)",
+      7
+    ],
+    [
+      "being aggressively reprimanded by a manager for failing to calibrate an espresso machine and straighten cups before opening",
+      2
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the cleaning supplies)",
+      1
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the cash register balance)",
+      8
+    ],
+    [
+      "being aggressively reprimanded by Bernard Lowe for misaligned cups and a dirty counter, with repeated threats of disciplinary action and pay docking as Dolores Abernathy repeatedly confirms she is fixing the issues",
+      2
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the credit card terminal)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the daily specials)",
+      3
+    ],
+    [
+      "being repeatedly reprimanded by a supervisor for failing to calibrate an espresso machine and clean a counter before opening, while being threatened with a write-up and pay docking",
+      4
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the daily specials)",
+      2
+    ],
+    [
+      "being repeatedly berated by a supervisor for failing to visibly clean a counter and align pitchers despite claiming to be doing so",
+      8
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the daily specials)",
+      5
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the menu board)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the barista uniforms)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the barista station cleanliness)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the customer seating area)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the restroom cleanliness)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the outdoor seating area)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the trash and recycling bins)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the barista work pace)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the order accuracy)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the customer wait times)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the barista customer interactions)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the barista task completion)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the barista station organization)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the barista equipment usage)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the barista safety compliance)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the barista quality standards)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the barista time management)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the barista teamwork)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the barista problem solving)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the barista adaptability)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the barista communication skills)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the barista customer service)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (checking the barista efficiency)",
+      10
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas (reviewing the barista performance)",
+      6
+    ],
+    [
+      "closing the cafe",
+      60
+    ],
+    [
+      "coming home",
+      60
+    ],
+    [
+      "resting at home",
+      60
+    ],
+    [
+      "preparing for dinner",
+      60
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "relaxing at home",
+      60
+    ],
+    [
+      "winding down for the night",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and completing the morning routine",
+      60
+    ],
+    [
+      "walking to Hobbs Cafe and opening it",
+      60
+    ],
+    [
+      "managing the cafe and monitoring the work of his baristas",
+      420
+    ],
+    [
+      "closing the cafe",
+      60
+    ],
+    [
+      "coming home",
+      60
+    ],
+    [
+      "resting at home",
+      60
+    ],
+    [
+      "preparing for dinner",
+      60
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "relaxing at home",
+      60
+    ],
+    [
+      "winding down for the night",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "\u003cpersona\u003e Dolores Abernathy",
+  "act_start_time": "February 13, 2023, 11:51:10",
+  "act_duration": 8,
+  "act_description": "being repeatedly berated by a supervisor for failing to visibly clean a counter and align pitchers despite claiming to be doing so",
+  "act_pronunciatio": "💬",
+  "act_event": [
+    "Bernard Lowe",
+    "chat with",
+    "Dolores Abernathy"
+  ],
+  "act_obj_description": "",
+  "act_obj_pronunciatio": "",
+  "act_obj_event": [
+    "",
+    "",
+    ""
+  ],
+  "chatting_with": "Dolores Abernathy",
+  "chat": [
+    [
+      "Dolores Abernathy",
+      "I'm just checking the daily specials, Mr. Lowe. Everything is ready for the opening."
+    ],
+    [
+      "Bernard Lowe",
+      "Ready? I see a smudge on the counter and the pitchers are two inches off line. Fix it. Now. If that isn't perfect in thirty seconds, I'm writing you up and docking your pay. Don't make me repeat myself."
+    ],
+    [
+      "Dolores Abernathy",
+      "Yes, sir. I'm fixing it right now."
+    ],
+    [
+      "Bernard Lowe",
+      "Don't just stand there, move! I'm watching you. If I see you hesitate, that's a write-up."
+    ],
+    [
+      "Dolores Abernathy",
+      "Yes, sir. I'm fixing it right now."
+    ],
+    [
+      "Bernard Lowe",
+      "I'm still watching you, Dolores. I see you haven't moved an inch. I said thirty seconds, not thirty minutes. If that counter isn't spotless and those pitchers aren't perfectly aligned in the next ten seconds, I'm writing you up and docking your pay. Move!"
+    ],
+    [
+      "Dolores Abernathy",
+      "Yes, sir. I'm fixing it right now."
+    ],
+    [
+      "Bernard Lowe",
+      "You're still standing there! I can see you from here, and that counter is still a mess. I don't care if you're 'fixing it' in your head, I need to see it done. If I have to say it one more time, I'm writing you up and docking your pay. Move!"
+    ],
+    [
+      "Dolores Abernathy",
+      "Yes, sir. I'm fixing it right now."
+    ],
+    [
+      "Bernard Lowe",
+      "You are a liar! I am standing right here and I see you haven't moved a single muscle. You are wasting my time and ruining this place. If I don't see that counter sparkling and those pitchers aligned to the millimeter in five seconds, you are fired and I am docking your entire pay. Move!"
+    ],
+    [
+      "Dolores Abernathy",
+      "I'm sorry, sir. I'm moving now."
+    ],
+    [
+      "Bernard Lowe",
+      "Don't apologize to me, Dolores. Apologize to the customers who are about to walk in and see this disaster. I am still watching you. If that counter isn't clean and those pitchers aren't aligned in the next ten seconds, I am writing you up and docking your pay. Move!"
+    ],
+    [
+      "Dolores Abernathy",
+      "Yes, sir. I'm wiping the counter and aligning the pitchers right now."
+    ],
+    [
+      "Bernard Lowe",
+      "I don't believe you! I am standing right here and I see you haven't moved a single muscle. You are wasting my time and ruining this place. If I don't see that counter sparkling and those pitchers aligned to the millimeter in five seconds, you are fired and I am docking your entire pay. Move!"
+    ],
+    [
+      "Dolores Abernathy",
+      "Yes, sir. I'm wiping the counter and aligning the pitchers right now."
+    ],
+    [
+      "Bernard Lowe",
+      "You are a liar! I am standing right here and I see you haven't moved a single muscle. You are wasting my time and ruining this place. If I don't see that counter sparkling and those pitchers aligned to the millimeter in five seconds, you are fired and I am docking your entire pay. Move!"
+    ]
+  ],
+  "chatting_with_buffer": {
+    "Dolores Abernathy": 68,
+    "Maeve Millay": 31
+  },
+  "chatting_end_time": "February 13, 2023, 12:00:00",
+  "act_path_set": true,
+  "planned_path": null
+}

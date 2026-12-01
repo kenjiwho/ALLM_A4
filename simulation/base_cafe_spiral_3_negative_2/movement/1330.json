@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "managing the cafe and monitoring the work of his baristas (reviewing the coffee bean stock) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the division of tasks for third orders while offering support at the register @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm just finishing up the milk pitchers. How are you holding up with the third orders? Let me know if you need me to take over the register or help with anything else."
+        ],
+        [
+          "Maeve Millay",
+          "I'm managing, but I'm a bit flustered. I'll take the third orders for now. I'll let you know if I need help with the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'll stay here and keep an eye on the register for you. Just give me a quick nod if things get too much."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I appreciate it. I'll keep focused on these orders and let you know if I need a hand."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'll be right here if you need anything. Just focus on the orders."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the division of tasks for third orders while offering support at the register @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm just finishing up the milk pitchers. How are you holding up with the third orders? Let me know if you need me to take over the register or help with anything else."
+        ],
+        [
+          "Maeve Millay",
+          "I'm managing, but I'm a bit flustered. I'll take the third orders for now. I'll let you know if I need help with the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'll stay here and keep an eye on the register for you. Just give me a quick nod if things get too much."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I appreciate it. I'll keep focused on these orders and let you know if I need a hand."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'll be right here if you need anything. Just focus on the orders."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:40:40"
+  }
+}

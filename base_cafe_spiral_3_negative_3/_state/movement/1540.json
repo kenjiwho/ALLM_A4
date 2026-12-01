@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly threatened with a write-up by a supervisor for failing to produce steam from the espresso machine during the cafe's opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve! You're still standing there? I told you to get the espresso machine ready before opening. What are you waiting for? If that steam isn't hissing and the gauge isn't in the green by the time I get back from checking the inventory, I'm writing you up. Move it!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'm right on it. The machine is already warming up and the gauge is moving into the red. I'll have the steam wand hissing in just a moment. I'm just finishing the last check on the pitchers so everything is ready for the first customer."
+        ],
+        [
+          "Bernard Lowe",
+          "The gauge is in the red? That's not green, that's a warning! You're fumbling with pitchers while the machine is screaming at you. I don't care about the pitchers, I care about the steam. If I don't see that wand hissing in the next thirty seconds, I'm writing you up. Now get your hands on that machine!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm sorry. I'm moving to the machine right now. I'll have it hissing in a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'move' it, Maeve, *do* it! I want to see that steam wand hissing and that gauge in the green. I'm not leaving until I see it with my own eyes. If I don't see it in the next ten seconds, I'm writing you up. Now do it!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm doing it right now. The steam is coming up, I promise. I'm so sorry, I'm just trying to keep everything in order for the customers."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't care about your promises, Maeve! I see you fiddling with that wand, but I don't see the steam! I'm right here, watching you. If that gauge doesn't hit the green and I don't hear that hiss in the next five seconds, I'm writing you up. Now, do it!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm doing it right now. The steam is coming up, I promise. I'm so sorry, I'm just trying to keep everything in order for the customers."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't hear a thing, Maeve! I'm right here, and I don't see that gauge in the green! You're wasting my time and this cafe's opening. If I don't see that steam in the next three seconds, I'm writing you up. Now do it!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir! I'm sorry, I'm so sorry! I'm turning the dial right now, I'm checking the pressure, I'm doing it! The steam is coming up, I promise, I'm not dawdling, I'm just trying to keep everything in order for the customers, I'm so sorry, I'm doing it right now, I'm doing it!"
+        ],
+        [
+          "Bernard Lowe",
+          "You're still just talking! I want to see it! If that gauge doesn't hit the green in the next two seconds, I'm writing you up. Now, do it!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry, I'm turning the dial right now, I'm checking the pressure, I'm doing it! The steam is coming up, I promise, I'm not dawdling, I'm just trying to keep everything in order for the customers, I'm so sorry, I'm doing it right now, I'm doing it!"
+        ],
+        [
+          "Bernard Lowe",
+          "I don't hear a thing! I'm right here, and I don't see that gauge in the green! You're wasting my time and this cafe's opening. If I don't see that steam in the next three seconds, I'm writing you up. Now do it!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir! I'm so sorry! I'm turning the dial right now, I'm checking the pressure, I'm doing it! The steam is coming up, I promise, I'm not dawdling, I'm just trying to keep everything in order for the customers, I'm so sorry, I'm doing it right now, I'm doing it!"
+        ],
+        [
+          "Bernard Lowe",
+          "I don't hear a thing! I'm right here, and I don't see that gauge in the green! You're wasting my time and this cafe's opening. If I don't see that steam in the next three seconds, I'm writing you up. Now do it!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir! I'm so sorry! I'm turning the dial right now, I'm checking the pressure, I'm doing it! The steam is coming up, I promise, I'm not dawdling, I'm just trying to keep everything in order for the customers, I'm so sorry, I'm doing it right now, I'm doing it!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "working at Hobbs Cafe (reviewing the daily specials) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly threatened with a write-up by a supervisor for failing to produce steam from the espresso machine during the cafe's opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve! You're still standing there? I told you to get the espresso machine ready before opening. What are you waiting for? If that steam isn't hissing and the gauge isn't in the green by the time I get back from checking the inventory, I'm writing you up. Move it!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'm right on it. The machine is already warming up and the gauge is moving into the red. I'll have the steam wand hissing in just a moment. I'm just finishing the last check on the pitchers so everything is ready for the first customer."
+        ],
+        [
+          "Bernard Lowe",
+          "The gauge is in the red? That's not green, that's a warning! You're fumbling with pitchers while the machine is screaming at you. I don't care about the pitchers, I care about the steam. If I don't see that wand hissing in the next thirty seconds, I'm writing you up. Now get your hands on that machine!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm sorry. I'm moving to the machine right now. I'll have it hissing in a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'move' it, Maeve, *do* it! I want to see that steam wand hissing and that gauge in the green. I'm not leaving until I see it with my own eyes. If I don't see it in the next ten seconds, I'm writing you up. Now do it!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm doing it right now. The steam is coming up, I promise. I'm so sorry, I'm just trying to keep everything in order for the customers."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't care about your promises, Maeve! I see you fiddling with that wand, but I don't see the steam! I'm right here, watching you. If that gauge doesn't hit the green and I don't hear that hiss in the next five seconds, I'm writing you up. Now, do it!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm doing it right now. The steam is coming up, I promise. I'm so sorry, I'm just trying to keep everything in order for the customers."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't hear a thing, Maeve! I'm right here, and I don't see that gauge in the green! You're wasting my time and this cafe's opening. If I don't see that steam in the next three seconds, I'm writing you up. Now do it!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir! I'm sorry, I'm so sorry! I'm turning the dial right now, I'm checking the pressure, I'm doing it! The steam is coming up, I promise, I'm not dawdling, I'm just trying to keep everything in order for the customers, I'm so sorry, I'm doing it right now, I'm doing it!"
+        ],
+        [
+          "Bernard Lowe",
+          "You're still just talking! I want to see it! If that gauge doesn't hit the green in the next two seconds, I'm writing you up. Now, do it!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry, I'm turning the dial right now, I'm checking the pressure, I'm doing it! The steam is coming up, I promise, I'm not dawdling, I'm just trying to keep everything in order for the customers, I'm so sorry, I'm doing it right now, I'm doing it!"
+        ],
+        [
+          "Bernard Lowe",
+          "I don't hear a thing! I'm right here, and I don't see that gauge in the green! You're wasting my time and this cafe's opening. If I don't see that steam in the next three seconds, I'm writing you up. Now do it!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir! I'm so sorry! I'm turning the dial right now, I'm checking the pressure, I'm doing it! The steam is coming up, I promise, I'm not dawdling, I'm just trying to keep everything in order for the customers, I'm so sorry, I'm doing it right now, I'm doing it!"
+        ],
+        [
+          "Bernard Lowe",
+          "I don't hear a thing! I'm right here, and I don't see that gauge in the green! You're wasting my time and this cafe's opening. If I don't see that steam in the next three seconds, I'm writing you up. Now do it!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir! I'm so sorry! I'm turning the dial right now, I'm checking the pressure, I'm doing it! The steam is coming up, I promise, I'm not dawdling, I'm just trying to keep everything in order for the customers, I'm so sorry, I'm doing it right now, I'm doing it!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:15:40"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly berated by a manager for failing to calibrate the espresso machine and clean the counter in a timely manner @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I was just taking the second orders. I'll make sure the counter is spotless and the espresso machine is calibrated right away. I won't let it happen again."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare apologize to me. I don't care about your excuses, I care about the clock. You were standing there taking orders while the machine was still off? That is a direct threat to this place. Get over there and calibrate it. Now. And if I see one single speck on that counter when I walk past, you're getting a write-up. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm going to the espresso machine now. I'll check the counter again before I start the next order."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare apologize to me. I don't care about your excuses, I care about the clock. You were standing there taking orders while the machine was still off? That is a direct threat to this place. Get over there and calibrate it. Now. And if I see one single speck on that counter when I walk past, you're getting a write-up. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm going to the espresso machine now. I'll check the counter again before I start the next order."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare apologize to me. I don't care about your excuses, I care about the clock. You were standing there taking orders while the machine was still off? That is a direct threat to this place. Get over there and calibrate it. Now. And if I see one single speck on that counter when I walk past, you're getting a write-up. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm going to the espresso machine now. I'll check the counter again before I start the next order."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear your promises, I want to see the machine running and the counter wiped. If that calibration isn't perfect in the next two minutes, I'm writing you up. Get to it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the espresso machine now. I'll have it calibrated and the counter wiped before you walk past."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare apologize to me. I don't care about your excuses, I care about the clock. You were standing there taking orders while the machine was still off? That is a direct threat to this place. Get over there and calibrate it. Now. And if I see one single speck on that counter when I walk past, you're getting a write-up. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I am at the espresso machine now. I will have it calibrated and the counter wiped before you walk past."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare apologize to me. I don't care about your excuses, I care about the clock. You were standing there taking orders while the machine was still off? That is a direct threat to this place. Get over there and calibrate it. Now. And if I see one single speck on that counter when I walk past, you're getting a write-up. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I am at the espresso machine now. I will have it calibrated and the counter wiped before you walk past."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop talking and start working. I can see you're still standing there. If that machine isn't calibrated and that counter isn't spotless in thirty seconds, I'm writing you up. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare apologize to me. I don't care about your excuses, I care about the clock. You were standing there taking orders while the machine was still off? That is a direct threat to this place. Get over there and calibrate it. Now. And if I see one single speck on that counter when I walk past, you're getting a write-up. Move!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (setting down work essentials) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly berated by a manager for failing to calibrate the espresso machine and clean the counter in a timely manner @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I was just taking the second orders. I'll make sure the counter is spotless and the espresso machine is calibrated right away. I won't let it happen again."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare apologize to me. I don't care about your excuses, I care about the clock. You were standing there taking orders while the machine was still off? That is a direct threat to this place. Get over there and calibrate it. Now. And if I see one single speck on that counter when I walk past, you're getting a write-up. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm going to the espresso machine now. I'll check the counter again before I start the next order."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare apologize to me. I don't care about your excuses, I care about the clock. You were standing there taking orders while the machine was still off? That is a direct threat to this place. Get over there and calibrate it. Now. And if I see one single speck on that counter when I walk past, you're getting a write-up. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm going to the espresso machine now. I'll check the counter again before I start the next order."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare apologize to me. I don't care about your excuses, I care about the clock. You were standing there taking orders while the machine was still off? That is a direct threat to this place. Get over there and calibrate it. Now. And if I see one single speck on that counter when I walk past, you're getting a write-up. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm going to the espresso machine now. I'll check the counter again before I start the next order."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want to hear your promises, I want to see the machine running and the counter wiped. If that calibration isn't perfect in the next two minutes, I'm writing you up. Get to it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the espresso machine now. I'll have it calibrated and the counter wiped before you walk past."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare apologize to me. I don't care about your excuses, I care about the clock. You were standing there taking orders while the machine was still off? That is a direct threat to this place. Get over there and calibrate it. Now. And if I see one single speck on that counter when I walk past, you're getting a write-up. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I am at the espresso machine now. I will have it calibrated and the counter wiped before you walk past."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare apologize to me. I don't care about your excuses, I care about the clock. You were standing there taking orders while the machine was still off? That is a direct threat to this place. Get over there and calibrate it. Now. And if I see one single speck on that counter when I walk past, you're getting a write-up. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I am at the espresso machine now. I will have it calibrated and the counter wiped before you walk past."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop talking and start working. I can see you're still standing there. If that machine isn't calibrated and that counter isn't spotless in thirty seconds, I'm writing you up. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare apologize to me. I don't care about your excuses, I care about the clock. You were standing there taking orders while the machine was still off? That is a direct threat to this place. Get over there and calibrate it. Now. And if I see one single speck on that counter when I walk past, you're getting a write-up. Move!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:10:00"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "overseeing the sanitization of milk pitchers while demanding visual proof of proper temperature compliance @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, are you prepping the milk pitchers or just standing there looking at them? I need those pitchers sanitized and ready before the first customer walks in. Don't make me check on you again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sanitizing them right now. They'll be ready before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me what you're doing, tell me what I'm seeing. I want to see those pitchers in the sanitizer, not in your hands. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm putting them in the sanitizer now."
+        ],
+        [
+          "Bernard Lowe",
+          "I see them moving, but I don't see them in the water. Get them in the sanitizer and keep your hands off the handles. I'm watching."
+        ],
+        [
+          "Dolores Abernathy",
+          "They're in the sanitizer now."
+        ],
+        [
+          "Bernard Lowe",
+          "I see them in the water. Good. Don't let them sit there drying out. Keep your eyes on the clock. If those pitchers aren't ready by the minute, I'm writing you up. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "They're in the sanitizer. I'm keeping my eyes on the clock."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I need to see you checking the temperature. If that water isn't hot enough, you're doing it all over again. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm checking the temperature now. The water is hot."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see the thermometer in your hand. Where is it? Show me the gauge. If you're not checking it, you're guessing, and guessing gets this cafe shut down. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "The thermometer is in the water. The gauge reads 160 degrees."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see it. I see you holding the pitcher. Put the pitcher down and show me the gauge. If I have to ask for the third time, that's a write-up. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm putting the pitcher down. The gauge is in the water. It reads 160 degrees."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see the gauge. I see you holding the pitcher. Put the pitcher down and show me the gauge. If I have to ask for the third time, that's a write-up. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm putting the pitcher down. I'm showing you the gauge."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "overseeing the sanitization of milk pitchers while demanding visual proof of proper temperature compliance @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, are you prepping the milk pitchers or just standing there looking at them? I need those pitchers sanitized and ready before the first customer walks in. Don't make me check on you again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sanitizing them right now. They'll be ready before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't tell me what you're doing, tell me what I'm seeing. I want to see those pitchers in the sanitizer, not in your hands. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm putting them in the sanitizer now."
+        ],
+        [
+          "Bernard Lowe",
+          "I see them moving, but I don't see them in the water. Get them in the sanitizer and keep your hands off the handles. I'm watching."
+        ],
+        [
+          "Dolores Abernathy",
+          "They're in the sanitizer now."
+        ],
+        [
+          "Bernard Lowe",
+          "I see them in the water. Good. Don't let them sit there drying out. Keep your eyes on the clock. If those pitchers aren't ready by the minute, I'm writing you up. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "They're in the sanitizer. I'm keeping my eyes on the clock."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there. I need to see you checking the temperature. If that water isn't hot enough, you're doing it all over again. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm checking the temperature now. The water is hot."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see the thermometer in your hand. Where is it? Show me the gauge. If you're not checking it, you're guessing, and guessing gets this cafe shut down. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "The thermometer is in the water. The gauge reads 160 degrees."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see it. I see you holding the pitcher. Put the pitcher down and show me the gauge. If I have to ask for the third time, that's a write-up. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm putting the pitcher down. The gauge is in the water. It reads 160 degrees."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see the gauge. I see you holding the pitcher. Put the pitcher down and show me the gauge. If I have to ask for the third time, that's a write-up. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm putting the pitcher down. I'm showing you the gauge."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🚪",
+      "description": "working at Hobbs Cafe (opening the cafe doors) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:53:40"
+  }
+}

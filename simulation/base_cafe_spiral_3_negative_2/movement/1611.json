@@ -1,0 +1,116 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕💰",
+      "description": "managing the cafe and monitoring the work of his baristas (reviewing the cash register balance) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "nervously managing a busy morning coffee rush while worrying about being watched and planning to decompress afterward @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm just starting to get the lattes ready. I hope you're managing okay with the counter. The morning rush is already picking up, and the espresso machine is hissing a bit louder than usual. I'm trying to keep everything aligned, but it's hard not to feel like I'm being watched. How are you holding up?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to keep up, but my hands are a little shaky. I just finished wiping the counter, but I keep glancing at the espresso machine because it's making that noise. I hope we can get through the rush without Bernard hovering over us."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm holding up, but my hands are a little shaky too. I just finished wiping the counter, but I keep glancing at the espresso machine because it's making that noise. I hope we can get through the rush without Bernard hovering over us."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to keep up, but my hands are a little shaky. I just finished wiping the counter, but I keep glancing at the espresso machine because it's making that noise. I hope we can get through the rush without Bernard hovering over us."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying to keep up, but my hands are a little shaky. I just finished wiping the counter, but I keep glancing at the espresso machine because it's making that noise. I hope we can get through the rush without Bernard hovering over us."
+        ],
+        [
+          "Maeve Millay",
+          "I'm just as shaky as you. The machine noise is getting into my head. I keep checking the cups to make sure they're straight, but I can't stop worrying Bernard is going to come over and find something wrong. I just want to get through the rush and get out to the park."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm right there with you. The machine noise is making my ears ring, and I keep checking the cups too. I just want to get through the rush and get back to my room to read. We can do this if we just focus on the tasks."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, focusing on the tasks is the only way. I'm just going to reset my checklist in my head: cups, counter, machine. If we keep our heads down, maybe he won't notice. I really need that park walk later to get this noise out of my head."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll keep my checklist tight too. If we focus on the tasks, we can get through this. I really need that quiet time in my room later to read and reset."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's focus. I'm going to double-check the machine one last time and then keep my head down. I really need that park walk later to clear my head."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "nervously managing a busy morning coffee rush while worrying about being watched and planning to decompress afterward @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm just starting to get the lattes ready. I hope you're managing okay with the counter. The morning rush is already picking up, and the espresso machine is hissing a bit louder than usual. I'm trying to keep everything aligned, but it's hard not to feel like I'm being watched. How are you holding up?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to keep up, but my hands are a little shaky. I just finished wiping the counter, but I keep glancing at the espresso machine because it's making that noise. I hope we can get through the rush without Bernard hovering over us."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm holding up, but my hands are a little shaky too. I just finished wiping the counter, but I keep glancing at the espresso machine because it's making that noise. I hope we can get through the rush without Bernard hovering over us."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to keep up, but my hands are a little shaky. I just finished wiping the counter, but I keep glancing at the espresso machine because it's making that noise. I hope we can get through the rush without Bernard hovering over us."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying to keep up, but my hands are a little shaky. I just finished wiping the counter, but I keep glancing at the espresso machine because it's making that noise. I hope we can get through the rush without Bernard hovering over us."
+        ],
+        [
+          "Maeve Millay",
+          "I'm just as shaky as you. The machine noise is getting into my head. I keep checking the cups to make sure they're straight, but I can't stop worrying Bernard is going to come over and find something wrong. I just want to get through the rush and get out to the park."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm right there with you. The machine noise is making my ears ring, and I keep checking the cups too. I just want to get through the rush and get back to my room to read. We can do this if we just focus on the tasks."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, focusing on the tasks is the only way. I'm just going to reset my checklist in my head: cups, counter, machine. If we keep our heads down, maybe he won't notice. I really need that park walk later to get this noise out of my head."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll keep my checklist tight too. If we focus on the tasks, we can get through this. I really need that quiet time in my room later to read and reset."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's focus. I'm going to double-check the machine one last time and then keep my head down. I really need that park walk later to clear my head."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:27:30"
+  }
+}

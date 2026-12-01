@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly threatened with disciplinary action by a supervisor for failing to promptly clean a counter and calibrate an espresso machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, are you just standing there staring at that register drawer? I told you to get the espresso machine calibrated and the counter spotless before the first customer walks in. I see you checking the cash drawer like you're going to count it twice. Move! I don't pay you to stand around and look busy. Fix the counter and get that machine ready, or I'm going to have to rethink your position here."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'll get the espresso machine calibrated and wipe down the counter right now. I won't let you down."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize. Apologies don't clean counters or calibrate machines. I want to see you moving, not talking. Get the counter spotless and that machine ready before I finish my coffee. If I see you standing there again, you're done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself. I'm watching you. If that counter isn't perfect and the machine isn't calibrated in the next five minutes, I'm writing you up. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the espresso machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I want to see that machine calibrated and the counter spotless before I finish my coffee. If I see you standing there again, you're done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself. I'm watching you. If that counter isn't perfect and the machine isn't calibrated in the next five minutes, I'm writing you up. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the espresso machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself. I'm watching you. If that counter isn't perfect and the machine isn't calibrated in the next five minutes, I'm writing you up. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the espresso machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "I see you moving, but I don't see results. I'm not interested in your intentions, Maeve. I want to see that counter spotless and that machine calibrated. If I have to come over there and do it myself, I'm going to make sure it's documented in your file. Get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm wiping the counter and calibrating the machine now. I'll have it done before you finish your coffee."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself. I'm watching you. If that counter isn't perfect and the machine isn't calibrated in the next five minutes, I'm writing you up. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm wiping the counter and calibrating the machine now. I'll have it done before you finish your coffee."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        98,
+        39
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (walking from the dorm to the main street) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly threatened with disciplinary action by a supervisor for failing to promptly clean a counter and calibrate an espresso machine @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, are you just standing there staring at that register drawer? I told you to get the espresso machine calibrated and the counter spotless before the first customer walks in. I see you checking the cash drawer like you're going to count it twice. Move! I don't pay you to stand around and look busy. Fix the counter and get that machine ready, or I'm going to have to rethink your position here."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'll get the espresso machine calibrated and wipe down the counter right now. I won't let you down."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't apologize. Apologies don't clean counters or calibrate machines. I want to see you moving, not talking. Get the counter spotless and that machine ready before I finish my coffee. If I see you standing there again, you're done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself. I'm watching you. If that counter isn't perfect and the machine isn't calibrated in the next five minutes, I'm writing you up. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the espresso machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I want to see that machine calibrated and the counter spotless before I finish my coffee. If I see you standing there again, you're done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself. I'm watching you. If that counter isn't perfect and the machine isn't calibrated in the next five minutes, I'm writing you up. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the espresso machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself. I'm watching you. If that counter isn't perfect and the machine isn't calibrated in the next five minutes, I'm writing you up. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the espresso machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "I see you moving, but I don't see results. I'm not interested in your intentions, Maeve. I want to see that counter spotless and that machine calibrated. If I have to come over there and do it myself, I'm going to make sure it's documented in your file. Get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm wiping the counter and calibrating the machine now. I'll have it done before you finish your coffee."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself. I'm watching you. If that counter isn't perfect and the machine isn't calibrated in the next five minutes, I'm writing you up. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm wiping the counter and calibrating the machine now. I'll have it done before you finish your coffee."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:22:50"
+  }
+}

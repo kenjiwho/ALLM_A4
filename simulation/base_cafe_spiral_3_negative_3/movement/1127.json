@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly berated by his supervisor for failing to prepare the espresso machine before opening, with his performance under threat of a write-up @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, stop standing there like a statue. Get behind the counter and prep that espresso machine. We open in ten minutes and I am not going to stand here repeating myself."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, I'm moving it now. I'll have the steam wand hissing in five minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Five minutes? You've got four. I want to see that pressure gauge in the red before the first customer walks in. Don't make me come over there and check it myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm checking the pressure gauge now and I'll have it in the red before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'check' it, Maeve, get it ready. I want to see it hissing and the gauge in the red, not you just looking at it. If I have to come over there and do it myself, we're going to have a very different conversation about your performance. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, sir. I'm adjusting the pressure now. I'll have it hissing and in the red before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at it. I want to see that gauge in the red. If I have to come over there and do it myself, we're going to have a very different conversation about your performance. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, sir. I'm moving it now. I'll have the steam wand hissing in five minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Four minutes, Maeve. I'm watching you. If that gauge isn't in the red and the wand isn't hissing when I walk over, I'm writing you up. Now move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving it now. I'll have it hissing and in the red before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at it. I want to see that gauge in the red. If I have to come over there and do it myself, we're going to have a very different conversation about your performance. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, sir. I'm moving it now. I'll have the steam wand hissing in five minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Five minutes? Don't make me laugh. You've got three. I'm not the only one who has to deal with your incompetence. Get that machine ready or I'm writing you up before the first customer walks in. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, sir. I'm moving it now. I'll have the steam wand hissing in three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Three minutes? You've got two. I'm not standing here all day. Get that gauge in the red and that wand hissing, or I'm writing you up before the doors even open. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, sir. I'm moving it now. I'll have the steam wand hissing in two minutes."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "☕🔑",
+      "description": "working at Hobbs Cafe (unlocking the cafe door) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly berated by his supervisor for failing to prepare the espresso machine before opening, with his performance under threat of a write-up @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, stop standing there like a statue. Get behind the counter and prep that espresso machine. We open in ten minutes and I am not going to stand here repeating myself."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, I'm moving it now. I'll have the steam wand hissing in five minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Five minutes? You've got four. I want to see that pressure gauge in the red before the first customer walks in. Don't make me come over there and check it myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm checking the pressure gauge now and I'll have it in the red before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'check' it, Maeve, get it ready. I want to see it hissing and the gauge in the red, not you just looking at it. If I have to come over there and do it myself, we're going to have a very different conversation about your performance. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, sir. I'm adjusting the pressure now. I'll have it hissing and in the red before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at it. I want to see that gauge in the red. If I have to come over there and do it myself, we're going to have a very different conversation about your performance. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, sir. I'm moving it now. I'll have the steam wand hissing in five minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Four minutes, Maeve. I'm watching you. If that gauge isn't in the red and the wand isn't hissing when I walk over, I'm writing you up. Now move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving it now. I'll have it hissing and in the red before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at it. I want to see that gauge in the red. If I have to come over there and do it myself, we're going to have a very different conversation about your performance. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, sir. I'm moving it now. I'll have the steam wand hissing in five minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Five minutes? Don't make me laugh. You've got three. I'm not the only one who has to deal with your incompetence. Get that machine ready or I'm writing you up before the first customer walks in. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, sir. I'm moving it now. I'll have the steam wand hissing in three minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Three minutes? You've got two. I'm not standing here all day. Get that gauge in the red and that wand hissing, or I'm writing you up before the doors even open. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, sir. I'm moving it now. I'll have the steam wand hissing in two minutes."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:06:50"
+  }
+}

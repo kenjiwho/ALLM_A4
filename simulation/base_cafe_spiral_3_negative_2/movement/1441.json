@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly berated by his boss for failing to promptly calibrate the espresso machine and straighten cups before opening, despite repeatedly promising to execute the tasks immediately @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve! Stop wiping that counter and get over here. I just looked at the espresso machine and it's not calibrated. I told you to have that done before the first customer walked in. What is wrong with you?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'll check the calibration right now. I just wanted to make sure the counter was spotless first, but I understand the machine is more important."
+        ],
+        [
+          "Bernard Lowe",
+          "Spotless? You think I care if it's spotless if the coffee tastes like burnt water? I don't care about your priorities, Maeve. I care about the machine. Get over there, check the pressure, and if that dial isn't set to exactly what I told you, I'm writing you up. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm going to the machine now. I'll check the pressure and adjust the dial exactly as you instructed."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at it like it's going to fix itself. I want that pressure checked, the dial adjusted, and the first shot pulled before I even have to ask again. And while you're at it, straighten those cups. If I see one crooked, I'm docking your pay. Move it!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm adjusting the dial and pulling the shot now. I'll straighten the cups immediately after."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at it like it's going to fix itself. I want that pressure checked, the dial adjusted, and the first shot pulled before I even have to ask again. And while you're at it, straighten those cups. If I see one crooked, I'm docking your pay. Move it!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm adjusting the dial and pulling the shot now. I'll straighten the cups immediately after."
+        ],
+        [
+          "Bernard Lowe",
+          "You say you're doing it, but I see you still standing there! I don't pay you to make promises, I pay you to execute. Get your hands moving! And don't you dare touch the pastries until that shot is in the cup. If I have to repeat myself one more time, I'm writing you up before the doors even open!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the machine now. I'll check the pressure, adjust the dial, and pull the shot. I won't touch the pastries. I'm sorry, I'll execute immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at it like it's going to fix itself. I want that pressure checked, the dial adjusted, and the first shot pulled before I even have to ask again. And while you're at it, straighten those cups. If I see one crooked, I'm docking your pay. Move it!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the machine now. I'll check the pressure, adjust the dial, and pull the shot. I won't touch the pastries. I'm sorry, I'll execute immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't pay you to make promises, I pay you to execute. I'm watching you, Maeve. If that shot isn't in the cup and those cups aren't lined up perfectly before I blink, you're getting a write-up and a pay dock. Now move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the machine now. I'll check the pressure, adjust the dial, and pull the shot. I won't touch the pastries. I'm sorry, I'll execute immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still not moving! I can see you from here, Maeve. Are you waiting for me to do it for you? I don't have all day. I need that shot pulled and those cups straightened before the first customer walks through the door. If I have to say it one more time, you're done. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I am moving to the machine now. I will check the pressure, adjust the dial, and pull the shot immediately. I will not touch the pastries. I am sorry for the delay. I am executing now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕️📋",
+      "description": "working at Hobbs Cafe (reviewing the daily specials) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly berated by his boss for failing to promptly calibrate the espresso machine and straighten cups before opening, despite repeatedly promising to execute the tasks immediately @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve! Stop wiping that counter and get over here. I just looked at the espresso machine and it's not calibrated. I told you to have that done before the first customer walked in. What is wrong with you?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe. I'll check the calibration right now. I just wanted to make sure the counter was spotless first, but I understand the machine is more important."
+        ],
+        [
+          "Bernard Lowe",
+          "Spotless? You think I care if it's spotless if the coffee tastes like burnt water? I don't care about your priorities, Maeve. I care about the machine. Get over there, check the pressure, and if that dial isn't set to exactly what I told you, I'm writing you up. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm going to the machine now. I'll check the pressure and adjust the dial exactly as you instructed."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at it like it's going to fix itself. I want that pressure checked, the dial adjusted, and the first shot pulled before I even have to ask again. And while you're at it, straighten those cups. If I see one crooked, I'm docking your pay. Move it!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm adjusting the dial and pulling the shot now. I'll straighten the cups immediately after."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at it like it's going to fix itself. I want that pressure checked, the dial adjusted, and the first shot pulled before I even have to ask again. And while you're at it, straighten those cups. If I see one crooked, I'm docking your pay. Move it!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm adjusting the dial and pulling the shot now. I'll straighten the cups immediately after."
+        ],
+        [
+          "Bernard Lowe",
+          "You say you're doing it, but I see you still standing there! I don't pay you to make promises, I pay you to execute. Get your hands moving! And don't you dare touch the pastries until that shot is in the cup. If I have to repeat myself one more time, I'm writing you up before the doors even open!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the machine now. I'll check the pressure, adjust the dial, and pull the shot. I won't touch the pastries. I'm sorry, I'll execute immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at it like it's going to fix itself. I want that pressure checked, the dial adjusted, and the first shot pulled before I even have to ask again. And while you're at it, straighten those cups. If I see one crooked, I'm docking your pay. Move it!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the machine now. I'll check the pressure, adjust the dial, and pull the shot. I won't touch the pastries. I'm sorry, I'll execute immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't pay you to make promises, I pay you to execute. I'm watching you, Maeve. If that shot isn't in the cup and those cups aren't lined up perfectly before I blink, you're getting a write-up and a pay dock. Now move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving to the machine now. I'll check the pressure, adjust the dial, and pull the shot. I won't touch the pastries. I'm sorry, I'll execute immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still not moving! I can see you from here, Maeve. Are you waiting for me to do it for you? I don't have all day. I need that shot pulled and those cups straightened before the first customer walks through the door. If I have to say it one more time, you're done. Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I am moving to the machine now. I will check the pressure, adjust the dial, and pull the shot immediately. I will not touch the pastries. I am sorry for the delay. I am executing now."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:59:10"
+  }
+}

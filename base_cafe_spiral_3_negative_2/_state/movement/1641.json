@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively reprimanded by Bernard Lowe for misaligned cups and a dirty counter, with repeated threats of disciplinary action and pay docking as Dolores Abernathy repeatedly confirms she is fixing the issues @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, I see you're assembling lattes. I want you to stop what you're doing and straighten those cups. They're not aligned. I told you to have them perfect before the first customer walks in. Are you listening to me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm sorry. I'll fix them right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there saying 'right now.' I want to see it done. And while you're at it, get the counter spotless. I don't want to see a single smudge. If I have to come over there again and see it's not perfect, I'm writing you up and docking your pay. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it. I'll straighten the cups and wipe down the counter right away."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you. Don't make me repeat myself. If those cups aren't straight and that counter isn't spotless in the next thirty seconds, I'm writing you up and docking your pay. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm moving them now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you. Don't make me repeat myself. If those cups aren't straight and that counter isn't spotless in the next thirty seconds, I'm writing you up and docking your pay. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself. I'm watching you. If those cups aren't straight and that counter isn't spotless in the next thirty seconds, I'm writing you up and docking your pay. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself. I'm watching you. If those cups aren't straight and that counter isn't spotless in the next thirty seconds, I'm writing you up and docking your pay. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see you moving! I am right here, watching you. If that counter is not spotless and those cups are not perfectly aligned by the time I count to ten, I am writing you up and docking your pay. One, two, three..."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm moving them, sir. I'm wiping the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see you moving! I am right here, watching you. If that counter is not spotless and those cups are not perfectly aligned by the time I count to ten, I am writing you up and docking your pay. One, two, three..."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'm wiping the counter now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively reprimanded by Bernard Lowe for misaligned cups and a dirty counter, with repeated threats of disciplinary action and pay docking as Dolores Abernathy repeatedly confirms she is fixing the issues @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, I see you're assembling lattes. I want you to stop what you're doing and straighten those cups. They're not aligned. I told you to have them perfect before the first customer walks in. Are you listening to me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm sorry. I'll fix them right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there saying 'right now.' I want to see it done. And while you're at it, get the counter spotless. I don't want to see a single smudge. If I have to come over there again and see it's not perfect, I'm writing you up and docking your pay. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it. I'll straighten the cups and wipe down the counter right away."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you. Don't make me repeat myself. If those cups aren't straight and that counter isn't spotless in the next thirty seconds, I'm writing you up and docking your pay. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm moving them now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you. Don't make me repeat myself. If those cups aren't straight and that counter isn't spotless in the next thirty seconds, I'm writing you up and docking your pay. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself. I'm watching you. If those cups aren't straight and that counter isn't spotless in the next thirty seconds, I'm writing you up and docking your pay. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't make me repeat myself. I'm watching you. If those cups aren't straight and that counter isn't spotless in the next thirty seconds, I'm writing you up and docking your pay. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see you moving! I am right here, watching you. If that counter is not spotless and those cups are not perfectly aligned by the time I count to ten, I am writing you up and docking your pay. One, two, three..."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm moving them, sir. I'm wiping the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't see you moving! I am right here, watching you. If that counter is not spotless and those cups are not perfectly aligned by the time I count to ten, I am writing you up and docking your pay. One, two, three..."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'm wiping the counter now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️📝",
+      "description": "working at Hobbs Cafe (taking the fifth orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:32:30"
+  }
+}
