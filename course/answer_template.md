@@ -311,7 +311,7 @@ Look at Dolores's `scratch.json` file. Find the fields that control these mechan
 
 **Which Bernard personality did you use (from Exercise 1, the one you used in Exercise 2)? Paste his `innate` and `learned` fields.**
 
-Your answer: We used version 3.  
+Your answer: We used version 3.
 **`innate` field:**
 
 > impatient, confrontational, violent, abrasive, hypercritical
@@ -319,7 +319,6 @@ Your answer: We used version 3.
 **`learned` field:**
 
 > Bernard Lowe is the manager of Hobbs Cafe. He expects his employees to work quickly and follow his instructions without question. He becomes easily frustrated by mistakes and openly criticizes the performance of his employees. He often raises his voice, uses intimidation, and can become physically aggressive when angered. He rarely praises his employees.
-
 
 ### 3.1 Valence trajectories
 
@@ -334,10 +333,10 @@ The graphs: Dolores Abernathy and Maeve Millay, are from excercise 2. The graphs
 
 Your answer: The table below shows the valence mean and standard deviation for overall and thought valence of run 1.
 
-| Agent               | Overall valence| Thought valence|
-| ------------------- | -------------- | -------------- |
+| Agent               | Overall valence     | Thought valence     |
+| ------------------- | ------------------- | ------------------- |
 | Dolores (neg. bias) | -1.34 &plusmn; 3.28 | -2.41 &plusmn; 4.72 |
-| Maeve (control)     | -0.55 &plusmn; 2.77 | 0.03 &plusmn; 3.92 |
+| Maeve (control)     | -0.55 &plusmn; 2.77 | 0.03 &plusmn; 3.92  |
 
 **Cohen's d:**
 The Cohen's d is calculated using the overall valence mean and standard deviation of negativity bias enabled run 1.
@@ -390,21 +389,11 @@ Your answer: Simulation was too short to observe off-duty reflections.
 
 ### 3.5 Consistency across runs (if applicable)
 
-<<<<<<< HEAD
-Your answer: The table below shows the valence mean, standard deviation and Cohen's d
-
-| Run   | Dolores valence | Maeve valence | Cohen's d |
-| ----- | --------------- | ------------- | --------- |
-| Run 1 |                 |               |           |
-| Run 2 |                 |               |           |
-| Run 3 |                 |               |           |
-=======
 | Run   | Dolores valence     | Maeve valence       | Cohen's d |
 | ----- | ------------------- | ------------------- | --------- |
 | Run 1 | -1.34 &plusmn; 3.28 | -0.55 &plusmn; 2.77 | -0.26     |
 | Run 2 | -1.29 &plusmn; 3.02 | -1.05 &plusmn; 3.13 | -0.08     |
 | Run 3 | -0.73 &plusmn; 2.75 | -1.80 &plusmn; 2.75 | 0.39      |
->>>>>>> c41e2d23 (3.3-3.5)
 
 ### 3.6 Tracing the mechanism
 
