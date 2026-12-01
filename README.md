@@ -1,5 +1,5 @@
 # The readme:
-The report is in course/answer_template.md 
+The report is in [course/answer_template.md](./course/answer_template.md) 
 
 run settings can be changed in .env
 
