@@ -50,8 +50,9 @@ def add_plot(ax: plt.Axes, name: str, people: list, label: str):
             np.mean(valences_thought),
             np.std(valences_thought),
         )
+        print(f"Thought valence mean and std of {complete_label}: {float(np.mean(valences_thought)):.2f}, {float(np.std(valences_thought)):.2f}")
         mean_std[complete_label] = (np.mean(valences), np.std(valences)) # calculate valence mean and std
-        print(f"Valence mean and std of {complete_label}: {float(np.mean(valences)):.2f}, {float(np.std(valences)):.2f}")
+        print(f"Overall valence mean and std of {complete_label}: {float(np.mean(valences)):.2f}, {float(np.std(valences)):.2f}")
         total_valences[people[i]] = valences
         
         d = cohens_d(mean_std[complete_label + " thought"], mean_std[complete_label]) # calculate cohen's d
